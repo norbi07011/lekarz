@@ -1,0 +1,1136 @@
+{
+  "compounds": [
+    {
+      "id": "pubchem_5284371",
+      "cid": 5284371,
+      "name": "codeine",
+      "category": "Antitussive_CNS",
+      "formula": "C18H21NO3",
+      "molecularWeight": "299.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284569",
+      "cid": 5284569,
+      "name": "hydrocodone",
+      "category": "Antitussive_CNS",
+      "formula": "C18H21NO3",
+      "molecularWeight": "299.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284543",
+      "cid": 5284543,
+      "name": "dihydrocodeine",
+      "category": "Antitussive_CNS",
+      "formula": "C18H23NO3",
+      "molecularWeight": "301.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5360696",
+      "cid": 5360696,
+      "name": "dextromethorphan",
+      "category": "Antitussive_CNS",
+      "formula": "C18H25NO",
+      "molecularWeight": "271.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_275196",
+      "cid": 275196,
+      "name": "noscapine",
+      "category": "Antitussive_CNS",
+      "formula": "C22H23NO7",
+      "molecularWeight": "413.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5311356",
+      "cid": 5311356,
+      "name": "pholcodine",
+      "category": "Antitussive_CNS",
+      "formula": "C23H30N2O4",
+      "molecularWeight": "398.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_28892",
+      "cid": 28892,
+      "name": "butamirate",
+      "category": "Antitussive_CNS",
+      "formula": "C18H29NO3",
+      "molecularWeight": "307.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_26937",
+      "cid": 26937,
+      "name": "clobutinol",
+      "category": "Antitussive_CNS",
+      "formula": "C14H22ClNO",
+      "molecularWeight": "255.78",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_65859",
+      "cid": 65859,
+      "name": "levodropropizine",
+      "category": "Antitussive_CNS",
+      "formula": "C13H20N2O2",
+      "molecularWeight": "236.31",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_7699",
+      "cid": 7699,
+      "name": "benzonatate",
+      "category": "Antitussive_CNS",
+      "formula": "C30H53NO11",
+      "molecularWeight": "603.7",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2562",
+      "cid": 2562,
+      "name": "pentoxyverine",
+      "category": "Antitussive_CNS",
+      "formula": "C20H31NO3",
+      "molecularWeight": "333.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4619",
+      "cid": 4619,
+      "name": "oxeladin",
+      "category": "Antitussive_CNS",
+      "formula": "C20H33NO3",
+      "molecularWeight": "335.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5484",
+      "cid": 5484,
+      "name": "tipepidine",
+      "category": "Antitussive_CNS",
+      "formula": "C15H17NS2",
+      "molecularWeight": "275.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2805",
+      "cid": 2805,
+      "name": "cloperastine",
+      "category": "Antitussive_CNS",
+      "formula": "C20H24ClNO",
+      "molecularWeight": "329.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3169",
+      "cid": 3169,
+      "name": "dropropizine",
+      "category": "Antitussive_CNS",
+      "formula": "C13H20N2O2",
+      "molecularWeight": "236.31",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4771",
+      "cid": 4771,
+      "name": "phentermine",
+      "category": "Appetite_Suppressant",
+      "formula": "C10H15N",
+      "molecularWeight": "149.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_7029",
+      "cid": 7029,
+      "name": "diethylpropion",
+      "category": "Appetite_Suppressant",
+      "formula": "C13H19NO",
+      "molecularWeight": "205.30",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4020",
+      "cid": 4020,
+      "name": "mazindol",
+      "category": "Appetite_Suppressant",
+      "formula": "C16H13ClN2O",
+      "molecularWeight": "284.74",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3337",
+      "cid": 3337,
+      "name": "fenfluramine",
+      "category": "Appetite_Suppressant",
+      "formula": "C12H16F3N",
+      "molecularWeight": "231.26",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_66265",
+      "cid": 66265,
+      "name": "dexfenfluramine",
+      "category": "Appetite_Suppressant",
+      "formula": "C12H16F3N",
+      "molecularWeight": "231.26",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5210",
+      "cid": 5210,
+      "name": "sibutramine",
+      "category": "Appetite_Suppressant",
+      "formula": "C17H26ClN",
+      "molecularWeight": "279.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_104850",
+      "cid": 104850,
+      "name": "rimonabant",
+      "category": "Appetite_Suppressant",
+      "formula": "C22H21Cl3N4O",
+      "molecularWeight": "463.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11658860",
+      "cid": 11658860,
+      "name": "lorcaserin",
+      "category": "Appetite_Suppressant",
+      "formula": "C11H14ClN",
+      "molecularWeight": "195.69",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_444",
+      "cid": 444,
+      "name": "bupropion",
+      "category": "Appetite_Suppressant",
+      "formula": "C13H18ClNO",
+      "molecularWeight": "239.74",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5360515",
+      "cid": 5360515,
+      "name": "naltrexone",
+      "category": "Appetite_Suppressant",
+      "formula": "C20H23NO4",
+      "molecularWeight": "341.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284627",
+      "cid": 5284627,
+      "name": "topiramate",
+      "category": "Appetite_Suppressant",
+      "formula": "C12H21NO8S",
+      "molecularWeight": "339.36",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16134956",
+      "cid": 16134956,
+      "name": "liraglutide",
+      "category": "Appetite_Suppressant",
+      "formula": "C172H265N43O51",
+      "molecularWeight": "3751",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_56843331",
+      "cid": 56843331,
+      "name": "semaglutide",
+      "category": "Appetite_Suppressant",
+      "formula": "C187H291N45O59",
+      "molecularWeight": "4114",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_30487",
+      "cid": 30487,
+      "name": "phendimetrazine",
+      "category": "Appetite_Suppressant",
+      "formula": "C12H17NO",
+      "molecularWeight": "191.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5311017",
+      "cid": 5311017,
+      "name": "benzphetamine",
+      "category": "Appetite_Suppressant",
+      "formula": "C17H21N",
+      "molecularWeight": "239.35",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10836",
+      "cid": 10836,
+      "name": "methamphetamine",
+      "category": "Appetite_Suppressant",
+      "formula": "C10H15N",
+      "molecularWeight": "149.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3007",
+      "cid": 3007,
+      "name": "amphetamine",
+      "category": "Appetite_Suppressant",
+      "formula": "C9H13N",
+      "molecularWeight": "135.21",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9294",
+      "cid": 9294,
+      "name": "ephedrine",
+      "category": "Appetite_Suppressant",
+      "formula": "C10H15NO",
+      "molecularWeight": "165.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2519",
+      "cid": 2519,
+      "name": "caffeine",
+      "category": "Appetite_Suppressant",
+      "formula": "C8H10N4O2",
+      "molecularWeight": "194.19",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_62258",
+      "cid": 62258,
+      "name": "cathinone",
+      "category": "Appetite_Suppressant",
+      "formula": "C9H11NO",
+      "molecularWeight": "149.19",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4236",
+      "cid": 4236,
+      "name": "modafinil",
+      "category": "Cognitive_Enhancer",
+      "formula": "C15H15NO2S",
+      "molecularWeight": "273.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9690109",
+      "cid": 9690109,
+      "name": "armodafinil",
+      "category": "Cognitive_Enhancer",
+      "formula": "C15H15NO2S",
+      "molecularWeight": "273.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3033226",
+      "cid": 3033226,
+      "name": "adrafinil",
+      "category": "Cognitive_Enhancer",
+      "formula": "C15H15NO3S",
+      "molecularWeight": "289.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_13271852",
+      "cid": 13271852,
+      "name": "flmodafinil",
+      "category": "Cognitive_Enhancer",
+      "formula": "C15H13F2NO2S",
+      "molecularWeight": "309.3",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4843",
+      "cid": 4843,
+      "name": "piracetam",
+      "category": "Cognitive_Enhancer",
+      "formula": "C6H10N2O2",
+      "molecularWeight": "142.16",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2196",
+      "cid": 2196,
+      "name": "aniracetam",
+      "category": "Cognitive_Enhancer",
+      "formula": "C12H13NO3",
+      "molecularWeight": "219.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4626",
+      "cid": 4626,
+      "name": "oxiracetam",
+      "category": "Cognitive_Enhancer",
+      "formula": "C6H10N2O3",
+      "molecularWeight": "158.16",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_51712",
+      "cid": 51712,
+      "name": "pramiracetam",
+      "category": "Cognitive_Enhancer",
+      "formula": "C14H27N3O2",
+      "molecularWeight": "269.38",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_132441",
+      "cid": 132441,
+      "name": "phenylpiracetam",
+      "category": "Cognitive_Enhancer",
+      "formula": "C12H14N2O2",
+      "molecularWeight": "218.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_180496",
+      "cid": 180496,
+      "name": "noopept",
+      "category": "Cognitive_Enhancer",
+      "formula": "C17H22N2O4",
+      "molecularWeight": "318.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9811102",
+      "cid": 9811102,
+      "name": "semax",
+      "category": "Cognitive_Enhancer",
+      "formula": "C37H51N9O10S",
+      "molecularWeight": "813.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11765600",
+      "cid": 11765600,
+      "name": "selank",
+      "category": "Cognitive_Enhancer",
+      "formula": "C33H57N11O9",
+      "molecularWeight": "751.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_129010512",
+      "cid": 129010512,
+      "name": "dihexa",
+      "category": "Cognitive_Enhancer",
+      "formula": "C27H44N4O5",
+      "molecularWeight": "504.7",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_50922681",
+      "cid": 50922681,
+      "name": "NSI-189",
+      "category": "Cognitive_Enhancer",
+      "formula": "C22H30N4O",
+      "molecularWeight": "366.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9941957",
+      "cid": 9941957,
+      "name": "BPC-157",
+      "category": "Cognitive_Enhancer",
+      "formula": "C62H98N16O22",
+      "molecularWeight": "1419.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4223812",
+      "cid": 4223812,
+      "name": "sunifiram",
+      "category": "Cognitive_Enhancer",
+      "formula": "C14H18N2O2",
+      "molecularWeight": "246.30",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9861054",
+      "cid": 9861054,
+      "name": "unifiram",
+      "category": "Cognitive_Enhancer",
+      "formula": "C13H15FN2O3S",
+      "molecularWeight": "298.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_214346",
+      "cid": 214346,
+      "name": "coluracetam",
+      "category": "Cognitive_Enhancer",
+      "formula": "C19H23N3O3",
+      "molecularWeight": "341.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_71157",
+      "cid": 71157,
+      "name": "nefiracetam",
+      "category": "Cognitive_Enhancer",
+      "formula": "C14H18N2O2",
+      "molecularWeight": "246.30",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_198695",
+      "cid": 198695,
+      "name": "fasoracetam",
+      "category": "Cognitive_Enhancer",
+      "formula": "C10H16N2O2",
+      "molecularWeight": "196.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_65926",
+      "cid": 65926,
+      "name": "nebracetam",
+      "category": "Cognitive_Enhancer",
+      "formula": "C12H16N2O",
+      "molecularWeight": "204.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5092",
+      "cid": 5092,
+      "name": "rolipram",
+      "category": "Cognitive_Enhancer",
+      "formula": "C16H21NO3",
+      "molecularWeight": "275.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_70700868",
+      "cid": 70700868,
+      "name": "PRL-8-53",
+      "category": "Cognitive_Enhancer",
+      "formula": "C18H22ClNO2",
+      "molecularWeight": "319.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_644019",
+      "cid": 644019,
+      "name": "cannabidiol",
+      "category": "Synthetic_Cannabinoid_2",
+      "formula": "C21H30O2",
+      "molecularWeight": "314.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2543",
+      "cid": 2543,
+      "name": "cannabinol",
+      "category": "Synthetic_Cannabinoid_2",
+      "formula": "C21H26O2",
+      "molecularWeight": "310.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5315659",
+      "cid": 5315659,
+      "name": "cannabigerol",
+      "category": "Synthetic_Cannabinoid_2",
+      "formula": "C21H32O2",
+      "molecularWeight": "316.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_30219",
+      "cid": 30219,
+      "name": "cannabichromene",
+      "category": "Synthetic_Cannabinoid_2",
+      "formula": "C21H30O2",
+      "molecularWeight": "314.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11601669",
+      "cid": 11601669,
+      "name": "cannabidivarin",
+      "category": "Synthetic_Cannabinoid_2",
+      "formula": "C19H26O2",
+      "molecularWeight": "286.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284592",
+      "cid": 5284592,
+      "name": "nabilone",
+      "category": "Synthetic_Cannabinoid_2",
+      "formula": "C24H36O3",
+      "molecularWeight": "372.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16078",
+      "cid": 16078,
+      "name": "dronabinol",
+      "category": "Synthetic_Cannabinoid_2",
+      "formula": "C21H30O2",
+      "molecularWeight": "314.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10382701",
+      "cid": 10382701,
+      "name": "JWH-018",
+      "category": "Synthetic_Cannabinoid_2",
+      "formula": "C24H23NO",
+      "molecularWeight": "341.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10471670",
+      "cid": 10471670,
+      "name": "JWH-073",
+      "category": "Synthetic_Cannabinoid_2",
+      "formula": "C23H21NO",
+      "molecularWeight": "327.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_44397540",
+      "cid": 44397540,
+      "name": "JWH-250",
+      "category": "Synthetic_Cannabinoid_2",
+      "formula": "C22H25NO2",
+      "molecularWeight": "335.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_53393997",
+      "cid": 53393997,
+      "name": "AM-2201",
+      "category": "Synthetic_Cannabinoid_2",
+      "formula": "C24H22FNO",
+      "molecularWeight": "359.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_44626619",
+      "cid": 44626619,
+      "name": "UR-144",
+      "category": "Synthetic_Cannabinoid_2",
+      "formula": "C21H29NO",
+      "molecularWeight": "311.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_57501498",
+      "cid": 57501498,
+      "name": "XLR-11",
+      "category": "Synthetic_Cannabinoid_2",
+      "formula": "C21H28FNO",
+      "molecularWeight": "329.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_71301472",
+      "cid": 71301472,
+      "name": "AB-PINACA",
+      "category": "Synthetic_Cannabinoid_2",
+      "formula": "C18H26N4O2",
+      "molecularWeight": "330.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_58124325",
+      "cid": 58124325,
+      "name": "AB-FUBINACA",
+      "category": "Synthetic_Cannabinoid_2",
+      "formula": "C20H21FN4O2",
+      "molecularWeight": "368.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_155907792",
+      "cid": 155907792,
+      "name": "ADB-BUTINACA",
+      "category": "Synthetic_Cannabinoid_2",
+      "formula": "C18H26N4O2",
+      "molecularWeight": "330.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_155804661",
+      "cid": 155804661,
+      "name": "MDMB-4en-PINACA",
+      "category": "Synthetic_Cannabinoid_2",
+      "formula": "C20H27N3O3",
+      "molecularWeight": "357.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_13373555",
+      "cid": 13373555,
+      "name": "W-18",
+      "category": "Research_Opioid",
+      "formula": "C19H20ClN3O4S",
+      "molecularWeight": "421.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_13373538",
+      "cid": 13373538,
+      "name": "W-15",
+      "category": "Research_Opioid",
+      "formula": "C19H21ClN2O2S",
+      "molecularWeight": "376.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_71719125",
+      "cid": 71719125,
+      "name": "U-47700",
+      "category": "Research_Opioid",
+      "formula": "C16H22Cl2N2O",
+      "molecularWeight": "329.3",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_129392412",
+      "cid": 129392412,
+      "name": "U-49900",
+      "category": "Research_Opioid",
+      "formula": "C18H26Cl2N2O",
+      "molecularWeight": "357.3",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3036289",
+      "cid": 3036289,
+      "name": "U-50488",
+      "category": "Research_Opioid",
+      "formula": "C19H26Cl2N2O",
+      "molecularWeight": "369.3",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_145721979",
+      "cid": 145721979,
+      "name": "isotonitazene",
+      "category": "Research_Opioid",
+      "formula": "C23H30N4O3",
+      "molecularWeight": "410.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_53316366",
+      "cid": 53316366,
+      "name": "metonitazene",
+      "category": "Research_Opioid",
+      "formula": "C21H26N4O3",
+      "molecularWeight": "382.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_156589001",
+      "cid": 156589001,
+      "name": "protonitazene",
+      "category": "Research_Opioid",
+      "formula": "C23H30N4O3",
+      "molecularWeight": "410.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_155804760",
+      "cid": 155804760,
+      "name": "etonitazepyne",
+      "category": "Research_Opioid",
+      "formula": "C22H26N4O3",
+      "molecularWeight": "394.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_145975294",
+      "cid": 145975294,
+      "name": "brorphine",
+      "category": "Research_Opioid",
+      "formula": "C20H22BrN3O",
+      "molecularWeight": "400.3",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_86618",
+      "cid": 86618,
+      "name": "AP-237",
+      "category": "Research_Opioid",
+      "formula": "C17H24N2O",
+      "molecularWeight": "272.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_57483648",
+      "cid": 57483648,
+      "name": "dipyanone",
+      "category": "Research_Opioid",
+      "formula": "C23H29NO",
+      "molecularWeight": "335.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6447699",
+      "cid": 6447699,
+      "name": "2-methyl-AP-237",
+      "category": "Research_Opioid",
+      "formula": "C18H26N2O",
+      "molecularWeight": "286.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3034396",
+      "cid": 3034396,
+      "name": "mitragynine",
+      "category": "Research_Opioid",
+      "formula": "C23H30N2O4",
+      "molecularWeight": "398.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_44301524",
+      "cid": 44301524,
+      "name": "7-hydroxymitragynine",
+      "category": "Research_Opioid",
+      "formula": "C23H30N2O5",
+      "molecularWeight": "414.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3037629",
+      "cid": 3037629,
+      "name": "paynantheine",
+      "category": "Research_Opioid",
+      "formula": "C23H28N2O4",
+      "molecularWeight": "396.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_15560577",
+      "cid": 15560577,
+      "name": "speciogynine",
+      "category": "Research_Opioid",
+      "formula": "C23H30N2O4",
+      "molecularWeight": "398.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_66553195",
+      "cid": 66553195,
+      "name": "oliceridine",
+      "category": "Research_Opioid",
+      "formula": "C22H30N2O2S",
+      "molecularWeight": "386.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_121596705",
+      "cid": 121596705,
+      "name": "PZM21",
+      "category": "Research_Opioid",
+      "formula": "C19H27N3O2S",
+      "molecularWeight": "361.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_130431397",
+      "cid": 130431397,
+      "name": "SR-17018",
+      "category": "Research_Opioid",
+      "formula": "C19H18Cl3N3O",
+      "molecularWeight": "410.7",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_52911279",
+      "cid": 52911279,
+      "name": "methoxetamine",
+      "category": "Dissociative_RC",
+      "formula": "C15H21NO2",
+      "molecularWeight": "247.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_437168",
+      "cid": 437168,
+      "name": "deschloroketamine",
+      "category": "Dissociative_RC",
+      "formula": "C13H17NO",
+      "molecularWeight": "203.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_13771618",
+      "cid": 13771618,
+      "name": "2-fluorodeschloroketamine",
+      "category": "Dissociative_RC",
+      "formula": "C13H16FNO",
+      "molecularWeight": "221.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_133669",
+      "cid": 133669,
+      "name": "hydroxynorketamine",
+      "category": "Dissociative_RC",
+      "formula": "C12H14ClNO2",
+      "molecularWeight": "239.70",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_67833251",
+      "cid": 67833251,
+      "name": "methoxphenidine",
+      "category": "Dissociative_RC",
+      "formula": "C20H25NO",
+      "molecularWeight": "295.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_206666",
+      "cid": 206666,
+      "name": "diphenidine",
+      "category": "Dissociative_RC",
+      "formula": "C19H23N",
+      "molecularWeight": "265.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_110821",
+      "cid": 110821,
+      "name": "ephenidine",
+      "category": "Dissociative_RC",
+      "formula": "C16H19N",
+      "molecularWeight": "225.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_137332216",
+      "cid": 137332216,
+      "name": "fluorolintane",
+      "category": "Dissociative_RC",
+      "formula": "C18H20FN",
+      "molecularWeight": "269.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_133277",
+      "cid": 133277,
+      "name": "3-HO-PCP",
+      "category": "Dissociative_RC",
+      "formula": "C17H25NO",
+      "molecularWeight": "259.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11778080",
+      "cid": 11778080,
+      "name": "3-MeO-PCP",
+      "category": "Dissociative_RC",
+      "formula": "C18H27NO",
+      "molecularWeight": "273.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_57461569",
+      "cid": 57461569,
+      "name": "3-MeO-PCE",
+      "category": "Dissociative_RC",
+      "formula": "C15H23NO",
+      "molecularWeight": "233.35",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_137332171",
+      "cid": 137332171,
+      "name": "3-HO-PCE",
+      "category": "Dissociative_RC",
+      "formula": "C14H21NO",
+      "molecularWeight": "219.32",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_132989542",
+      "cid": 132989542,
+      "name": "O-PCE",
+      "category": "Dissociative_RC",
+      "formula": "C14H19NO",
+      "molecularWeight": "217.31",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_157010705",
+      "cid": 157010705,
+      "name": "DMXE",
+      "category": "Dissociative_RC",
+      "formula": "C15H21NO",
+      "molecularWeight": "231.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_155817932",
+      "cid": 155817932,
+      "name": "MXPr",
+      "category": "Dissociative_RC",
+      "formula": "C16H23NO2",
+      "molecularWeight": "261.36",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_26533",
+      "cid": 26533,
+      "name": "tiletamine",
+      "category": "Dissociative_RC",
+      "formula": "C12H17NOS",
+      "molecularWeight": "223.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_180081",
+      "cid": 180081,
+      "name": "dizocilpine",
+      "category": "Dissociative_RC",
+      "formula": "C16H15N",
+      "molecularWeight": "221.30",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4054",
+      "cid": 4054,
+      "name": "memantine",
+      "category": "Dissociative_RC",
+      "formula": "C12H21N",
+      "molecularWeight": "179.30",
+      "smiles": "",
+      "source": "PubChem"
+    }
+  ],
+  "count": 113,
+  "source": "PubChem"
+}

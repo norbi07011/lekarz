@@ -1,0 +1,30 @@
+{
+  "pathogens": [
+    {
+      "taxId": "629395",
+      "name": "Bacteria Latreille et al. 1825",
+      "commonName": "Bacteria stick insect",
+      "rank": "genus",
+      "type": "bacteria",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "taxId": "2",
+      "name": "Bacteria",
+      "commonName": "bacteria",
+      "rank": "acellular root",
+      "type": "bacteria",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "taxId": "4751",
+      "name": "Fungi",
+      "commonName": "",
+      "rank": "kingdom",
+      "type": "fungus",
+      "source": "NCBI Taxonomy"
+    }
+  ],
+  "count": 3,
+  "source": "NCBI Taxonomy"
+}

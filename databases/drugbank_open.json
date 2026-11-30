@@ -1,0 +1,3374 @@
+{
+  "drugs": [
+    {
+      "id": "fda_ANDA076364",
+      "name": "HYDROCORTISONE BUTYRATE",
+      "generic_name": "HYDROCORTISONE BUTYRATE",
+      "dosage_form": "SOLUTION",
+      "route": "TOPICAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA080225",
+      "name": "POTASSIUM CHLORIDE",
+      "generic_name": "POTASSIUM CHLORIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA080225",
+      "name": "POTASSIUM CHLORIDE",
+      "generic_name": "POTASSIUM CHLORIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA080758",
+      "name": "PROCAINE HYDROCHLORIDE W/ EPINEPHRINE",
+      "generic_name": "EPINEPHRINE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA083140",
+      "name": "HYDROCORTISONE",
+      "generic_name": "HYDROCORTISONE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA083741",
+      "name": "CHLORDIAZEPOXIDE HYDROCHLORIDE",
+      "generic_name": "CHLORDIAZEPOXIDE HYDROCHLORIDE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA076644",
+      "name": "OXYBUTYNIN CHLORIDE",
+      "generic_name": "OXYBUTYNIN CHLORIDE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA076644",
+      "name": "OXYBUTYNIN CHLORIDE",
+      "generic_name": "OXYBUTYNIN CHLORIDE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA076917",
+      "name": "CALCITRIOL",
+      "generic_name": "CALCITRIOL",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA077219",
+      "name": "IRINOTECAN HYDROCHLORIDE",
+      "generic_name": "IRINOTECAN HYDROCHLORIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA077219",
+      "name": "IRINOTECAN HYDROCHLORIDE",
+      "generic_name": "IRINOTECAN HYDROCHLORIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA017670",
+      "name": "SODIUM CHLORIDE 0.45% IN PLASTIC CONTAINER",
+      "generic_name": "SODIUM CHLORIDE",
+      "dosage_form": "SOLUTION",
+      "route": "IRRIGATION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA077525",
+      "name": "GABAPENTIN",
+      "generic_name": "GABAPENTIN",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA077525",
+      "name": "GABAPENTIN",
+      "generic_name": "GABAPENTIN",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA077821",
+      "name": "PROPOXYPHENE NAPSYLATE AND ACETAMINOPHEN",
+      "generic_name": "ACETAMINOPHEN",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA078411",
+      "name": "DIVALPROEX SODIUM",
+      "generic_name": "DIVALPROEX SODIUM",
+      "dosage_form": "TABLET, DELAYED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA017784",
+      "name": "TECHNETIUM TC 99M TSC",
+      "generic_name": "TECHNETIUM TC-99M SULFUR COLLOID KIT",
+      "dosage_form": "SOLUTION",
+      "route": "INJECTION, ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA079016",
+      "name": "ATOMOXETINE HYDROCHLORIDE",
+      "generic_name": "ATOMOXETINE HYDROCHLORIDE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA079016",
+      "name": "ATOMOXETINE HYDROCHLORIDE",
+      "generic_name": "ATOMOXETINE HYDROCHLORIDE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA079016",
+      "name": "ATOMOXETINE HYDROCHLORIDE",
+      "generic_name": "ATOMOXETINE HYDROCHLORIDE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA079016",
+      "name": "ATOMOXETINE HYDROCHLORIDE",
+      "generic_name": "ATOMOXETINE HYDROCHLORIDE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA079016",
+      "name": "ATOMOXETINE HYDROCHLORIDE",
+      "generic_name": "ATOMOXETINE HYDROCHLORIDE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA079016",
+      "name": "ATOMOXETINE HYDROCHLORIDE",
+      "generic_name": "ATOMOXETINE HYDROCHLORIDE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA079016",
+      "name": "ATOMOXETINE HYDROCHLORIDE",
+      "generic_name": "ATOMOXETINE HYDROCHLORIDE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA084331",
+      "name": "METHYLTESTOSTERONE",
+      "generic_name": "METHYLTESTOSTERONE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA084331",
+      "name": "METHYLTESTOSTERONE",
+      "generic_name": "METHYLTESTOSTERONE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA084804",
+      "name": "MEPROBAMATE",
+      "generic_name": "MEPROBAMATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA084804",
+      "name": "MEPROBAMATE",
+      "generic_name": "MEPROBAMATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA085270",
+      "name": "METHYLTESTOSTERONE",
+      "generic_name": "METHYLTESTOSTERONE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA085763",
+      "name": "GLUTETHIMIDE",
+      "generic_name": "GLUTETHIMIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA089443",
+      "name": "METOCURINE IODIDE",
+      "generic_name": "METOCURINE IODIDE",
+      "dosage_form": "Injectable",
+      "route": "Injection",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA089970",
+      "name": "CHLORZOXAZONE",
+      "generic_name": "CHLORZOXAZONE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA090325",
+      "name": "BUPROPION HYDROCHLORIDE",
+      "generic_name": "BUPROPION HYDROCHLORIDE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA090325",
+      "name": "BUPROPION HYDROCHLORIDE",
+      "generic_name": "BUPROPION HYDROCHLORIDE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA090325",
+      "name": "BUPROPION HYDROCHLORIDE",
+      "generic_name": "BUPROPION HYDROCHLORIDE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA087366",
+      "name": "AMITRIPTYLINE HYDROCHLORIDE",
+      "generic_name": "AMITRIPTYLINE HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA087748",
+      "name": "BLEPHAMIDE S.O.P.",
+      "generic_name": "PREDNISOLONE ACETATE",
+      "dosage_form": "OINTMENT",
+      "route": "OPHTHALMIC",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA086166",
+      "name": "ISOSORBIDE DINITRATE",
+      "generic_name": "ISOSORBIDE DINITRATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA086844",
+      "name": "ORLEX HC",
+      "generic_name": "ACETIC ACID, GLACIAL",
+      "dosage_form": "SOLUTION/DROPS",
+      "route": "OTIC",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA088091",
+      "name": "TRIAMCINOLONE ACETONIDE",
+      "generic_name": "TRIAMCINOLONE ACETONIDE",
+      "dosage_form": "OINTMENT",
+      "route": "TOPICAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA088415",
+      "name": "PREDAIR",
+      "generic_name": "PREDNISOLONE SODIUM PHOSPHATE",
+      "dosage_form": "SOLUTION/DROPS",
+      "route": "OPHTHALMIC",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA088731",
+      "name": "METHOCARBAMOL",
+      "generic_name": "METHOCARBAMOL",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA089080",
+      "name": "ACETAMINOPHEN AND CODEINE PHOSPHATE",
+      "generic_name": "ACETAMINOPHEN",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018776",
+      "name": "NORCURON",
+      "generic_name": "VECURONIUM BROMIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018776",
+      "name": "NORCURON",
+      "generic_name": "VECURONIUM BROMIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018814",
+      "name": "HEPARIN SODIUM 25,000 UNITS AND DEXTROSE 5% IN PLASTIC CONTAINER",
+      "generic_name": "HEPARIN SODIUM",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018814",
+      "name": "HEPARIN SODIUM 10,000 UNITS AND DEXTROSE 5% IN PLASTIC CONTAINER",
+      "generic_name": "HEPARIN SODIUM",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018814",
+      "name": "HEPARIN SODIUM 25,000 UNITS AND DEXTROSE 5% IN PLASTIC CONTAINER",
+      "generic_name": "HEPARIN SODIUM",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018814",
+      "name": "HEPARIN SODIUM 20,000 UNITS AND DEXTROSE 5% IN PLASTIC CONTAINER",
+      "generic_name": "HEPARIN SODIUM",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018856",
+      "name": "XYLOSE",
+      "generic_name": "XYLOSE",
+      "dosage_form": "POWDER",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA091644",
+      "name": "LEVOFLOXACIN",
+      "generic_name": "LEVOFLOXACIN",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA091644",
+      "name": "LEVOFLOXACIN",
+      "generic_name": "LEVOFLOXACIN",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA203027",
+      "name": "LEVOCETIRIZINE DIHYDROCHLORIDE",
+      "generic_name": "LEVOCETIRIZINE DIHYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA200327",
+      "name": "TEFLARO",
+      "generic_name": "CEFTAROLINE FOSAMIL",
+      "dosage_form": "POWDER",
+      "route": "INTRAVENOUS",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA200327",
+      "name": "TEFLARO",
+      "generic_name": "CEFTAROLINE FOSAMIL",
+      "dosage_form": "POWDER",
+      "route": "INTRAVENOUS",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA201187",
+      "name": "OXYMORPHONE HYDROCHLORIDE",
+      "generic_name": "OXYMORPHONE HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA201187",
+      "name": "OXYMORPHONE HYDROCHLORIDE",
+      "generic_name": "OXYMORPHONE HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA202331",
+      "name": "EDARBYCLOR",
+      "generic_name": "AZILSARTAN KAMEDOXOMIL",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA202331",
+      "name": "EDARBYCLOR",
+      "generic_name": "AZILSARTAN KAMEDOXOMIL",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA202684",
+      "name": "LEVONORGESTREL",
+      "generic_name": "LEVONORGESTREL",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA201964",
+      "name": "FELODIPINE",
+      "generic_name": "FELODIPINE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA201964",
+      "name": "FELODIPINE",
+      "generic_name": "FELODIPINE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA201964",
+      "name": "FELODIPINE",
+      "generic_name": "FELODIPINE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA213034",
+      "name": "DROSPIRENONE AND ETHINYL ESTRADIOL",
+      "generic_name": "DROSPIRENONE",
+      "dosage_form": "TABLET",
+      "route": "ORAL-28",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA213423",
+      "name": "PREGABALIN",
+      "generic_name": "PREGABALIN",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA213423",
+      "name": "PREGABALIN",
+      "generic_name": "PREGABALIN",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA213423",
+      "name": "PREGABALIN",
+      "generic_name": "PREGABALIN",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA213423",
+      "name": "PREGABALIN",
+      "generic_name": "PREGABALIN",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA213423",
+      "name": "PREGABALIN",
+      "generic_name": "PREGABALIN",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA213423",
+      "name": "PREGABALIN",
+      "generic_name": "PREGABALIN",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA213423",
+      "name": "PREGABALIN",
+      "generic_name": "PREGABALIN",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA213423",
+      "name": "PREGABALIN",
+      "generic_name": "PREGABALIN",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA213811",
+      "name": "BECLOMETHASONE DIPROPIONATE",
+      "generic_name": "BECLOMETHASONE DIPROPIONATE",
+      "dosage_form": "AEROSOL, METERED",
+      "route": "INHALATION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA213811",
+      "name": "BECLOMETHASONE DIPROPIONATE",
+      "generic_name": "BECLOMETHASONE DIPROPIONATE",
+      "dosage_form": "AEROSOL, METERED",
+      "route": "INHALATION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA215064",
+      "name": "FILSUVEZ",
+      "generic_name": "BIRCH TRITERPENES",
+      "dosage_form": "GEL",
+      "route": "TOPICAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA214271",
+      "name": "IODIXANOL",
+      "generic_name": "IODIXANOL",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA214271",
+      "name": "IODIXANOL",
+      "generic_name": "IODIXANOL",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA214655",
+      "name": "CYANOCOBALAMIN",
+      "generic_name": "CYANOCOBALAMIN",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA215516",
+      "name": "CISATRACURIUM BESYLATE",
+      "generic_name": "CISATRACURIUM BESYLATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA215516",
+      "name": "CISATRACURIUM BESYLATE",
+      "generic_name": "CISATRACURIUM BESYLATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA215516",
+      "name": "CISATRACURIUM BESYLATE",
+      "generic_name": "CISATRACURIUM BESYLATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA215935",
+      "name": "TARPEYO",
+      "generic_name": "BUDESONIDE",
+      "dosage_form": "CAPSULE, DELAYED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA216389",
+      "name": "FLUOCINONIDE",
+      "generic_name": "FLUOCINONIDE",
+      "dosage_form": "SOLUTION",
+      "route": "TOPICAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA216820",
+      "name": "TECHNETIUM TC 99M MERTIATIDE KIT",
+      "generic_name": "TECHNETIUM TC-99M MERTIATIDE KIT",
+      "dosage_form": "POWDER",
+      "route": "INTRAVENOUS",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA217281",
+      "name": "LENALIDOMIDE",
+      "generic_name": "LENALIDOMIDE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA217281",
+      "name": "LENALIDOMIDE",
+      "generic_name": "LENALIDOMIDE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA217281",
+      "name": "LENALIDOMIDE",
+      "generic_name": "LENALIDOMIDE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA217281",
+      "name": "LENALIDOMIDE",
+      "generic_name": "LENALIDOMIDE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA217281",
+      "name": "LENALIDOMIDE",
+      "generic_name": "LENALIDOMIDE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA217281",
+      "name": "LENALIDOMIDE",
+      "generic_name": "LENALIDOMIDE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA217722",
+      "name": "RIVIVE",
+      "generic_name": "NALOXONE HYDROCHLORIDE",
+      "dosage_form": "SPRAY, METERED",
+      "route": "NASAL",
+      "marketing_status": "Over-the-counter",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA009627",
+      "name": "RESERPINE",
+      "generic_name": "RESERPINE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA009627",
+      "name": "RESERPINE",
+      "generic_name": "RESERPINE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA203428",
+      "name": "FUROSEMIDE",
+      "generic_name": "FUROSEMIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA203816",
+      "name": "FLUDEOXYGLUCOSE F18",
+      "generic_name": "FLUDEOXYGLUCOSE F-18",
+      "dosage_form": "INJECTABLE",
+      "route": "INTRAVENOUS",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA204189",
+      "name": "GEMFIBROZIL",
+      "generic_name": "GEMFIBROZIL",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA204562",
+      "name": "TOLTERODINE TARTRATE",
+      "generic_name": "TOLTERODINE TARTRATE",
+      "dosage_form": "CAPSULE, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA204562",
+      "name": "TOLTERODINE TARTRATE",
+      "generic_name": "TOLTERODINE TARTRATE",
+      "dosage_form": "CAPSULE, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA204927",
+      "name": "ETOPOSIDE",
+      "generic_name": "ETOPOSIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA205354",
+      "name": "METHOCARBAMOL",
+      "generic_name": "METHOCARBAMOL",
+      "dosage_form": "SOLUTION",
+      "route": "IM-IV",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA205771",
+      "name": "ACYCLOVIR SODIUM",
+      "generic_name": "ACYCLOVIR SODIUM",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA205771",
+      "name": "ACYCLOVIR SODIUM",
+      "generic_name": "ACYCLOVIR SODIUM",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA206112",
+      "name": "MONTELUKAST SODIUM",
+      "generic_name": "MONTELUKAST SODIUM",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA206534",
+      "name": "DILTIAZEM HYDROCHLORIDE",
+      "generic_name": "DILTIAZEM HYDROCHLORIDE",
+      "dosage_form": "CAPSULE, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA206534",
+      "name": "DILTIAZEM HYDROCHLORIDE",
+      "generic_name": "DILTIAZEM HYDROCHLORIDE",
+      "dosage_form": "CAPSULE, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA206534",
+      "name": "DILTIAZEM HYDROCHLORIDE",
+      "generic_name": "DILTIAZEM HYDROCHLORIDE",
+      "dosage_form": "CAPSULE, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA206534",
+      "name": "DILTIAZEM HYDROCHLORIDE",
+      "generic_name": "DILTIAZEM HYDROCHLORIDE",
+      "dosage_form": "CAPSULE, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA206534",
+      "name": "DILTIAZEM HYDROCHLORIDE",
+      "generic_name": "DILTIAZEM HYDROCHLORIDE",
+      "dosage_form": "CAPSULE, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA206935",
+      "name": "IRINOTECAN HYDROCHLORIDE",
+      "generic_name": "IRINOTECAN HYDROCHLORIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA206935",
+      "name": "IRINOTECAN HYDROCHLORIDE",
+      "generic_name": "IRINOTECAN HYDROCHLORIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA207310",
+      "name": "SODIUM CHLORIDE 0.9% IN PLASTIC CONTAINER",
+      "generic_name": "SODIUM CHLORIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA207677",
+      "name": "CELECOXIB",
+      "generic_name": "CELECOXIB",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA207677",
+      "name": "CELECOXIB",
+      "generic_name": "CELECOXIB",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA207677",
+      "name": "CELECOXIB",
+      "generic_name": "CELECOXIB",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA207677",
+      "name": "CELECOXIB",
+      "generic_name": "CELECOXIB",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA208077",
+      "name": "DICLOFENAC SODIUM",
+      "generic_name": "DICLOFENAC SODIUM",
+      "dosage_form": "GEL",
+      "route": "TOPICAL",
+      "marketing_status": "Over-the-counter",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA009115",
+      "name": "SERPASIL",
+      "generic_name": "RESERPINE",
+      "dosage_form": "ELIXIR",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA009115",
+      "name": "SERPASIL",
+      "generic_name": "RESERPINE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA009115",
+      "name": "SERPASIL",
+      "generic_name": "RESERPINE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA009115",
+      "name": "SERPASIL",
+      "generic_name": "RESERPINE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA208813",
+      "name": "TOREMIFENE CITRATE",
+      "generic_name": "TOREMIFENE CITRATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA019972",
+      "name": "OCUPRESS",
+      "generic_name": "CARTEOLOL HYDROCHLORIDE",
+      "dosage_form": "SOLUTION/DROPS",
+      "route": "OPHTHALMIC",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA020015",
+      "name": "AMINOSYN II 10% IN PLASTIC CONTAINER",
+      "generic_name": "AMINO ACIDS",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA210198",
+      "name": "DESONIDE",
+      "generic_name": "DESONIDE",
+      "dosage_form": "CREAM",
+      "route": "TOPICAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA210563",
+      "name": "IMBRUVICA",
+      "generic_name": "IBRUTINIB",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA210563",
+      "name": "IMBRUVICA",
+      "generic_name": "IBRUTINIB",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA210563",
+      "name": "IMBRUVICA",
+      "generic_name": "IBRUTINIB",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA210563",
+      "name": "IMBRUVICA",
+      "generic_name": "IBRUTINIB",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA210906",
+      "name": "CALCIUM GLUCONATE IN SODIUM CHLORIDE",
+      "generic_name": "CALCIUM GLUCONATE",
+      "dosage_form": "SOLUTION",
+      "route": "INTRAVENOUS",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA210906",
+      "name": "CALCIUM GLUCONATE IN SODIUM CHLORIDE",
+      "generic_name": "CALCIUM GLUCONATE",
+      "dosage_form": "SOLUTION",
+      "route": "INTRAVENOUS",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA210906",
+      "name": "CALCIUM GLUCONATE IN SODIUM CHLORIDE",
+      "generic_name": "CALCIUM GLUCONATE",
+      "dosage_form": "SOLUTION",
+      "route": "INTRAVENOUS",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA211247",
+      "name": "ESLICARBAZEPINE ACETATE",
+      "generic_name": "ESLICARBAZEPINE ACETATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA211247",
+      "name": "ESLICARBAZEPINE ACETATE",
+      "generic_name": "ESLICARBAZEPINE ACETATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA211247",
+      "name": "ESLICARBAZEPINE ACETATE",
+      "generic_name": "ESLICARBAZEPINE ACETATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA211247",
+      "name": "ESLICARBAZEPINE ACETATE",
+      "generic_name": "ESLICARBAZEPINE ACETATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA211593",
+      "name": "PREGABALIN",
+      "generic_name": "PREGABALIN",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA211593",
+      "name": "PREGABALIN",
+      "generic_name": "PREGABALIN",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA211593",
+      "name": "PREGABALIN",
+      "generic_name": "PREGABALIN",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA211913",
+      "name": "ABSORICA LD",
+      "generic_name": "ISOTRETINOIN",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA211913",
+      "name": "ABSORICA LD",
+      "generic_name": "ISOTRETINOIN",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA211913",
+      "name": "ABSORICA LD",
+      "generic_name": "ISOTRETINOIN",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA211913",
+      "name": "ABSORICA LD",
+      "generic_name": "ISOTRETINOIN",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA211913",
+      "name": "ABSORICA LD",
+      "generic_name": "ISOTRETINOIN",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA211913",
+      "name": "ABSORICA LD",
+      "generic_name": "ISOTRETINOIN",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA212300",
+      "name": "NALOXONE HYDROCHLORIDE",
+      "generic_name": "NALOXONE HYDROCHLORIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA212300",
+      "name": "NALOXONE HYDROCHLORIDE",
+      "generic_name": "NALOXONE HYDROCHLORIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA212646",
+      "name": "METRONIDAZOLE",
+      "generic_name": "METRONIDAZOLE",
+      "dosage_form": "GEL",
+      "route": "TOPICAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA218745",
+      "name": "CUPRIC SULFATE",
+      "generic_name": "CUPRIC SULFATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA020831",
+      "name": "FORADIL",
+      "generic_name": "FORMOTEROL FUMARATE",
+      "dosage_form": "POWDER",
+      "route": "INHALATION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_BLA761099",
+      "name": "ZIRABEV",
+      "generic_name": "BEVACIZUMAB-BVZR",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_BLA761099",
+      "name": "ZIRABEV",
+      "generic_name": "BEVACIZUMAB-BVZR",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA020949",
+      "name": "ACCUNEB",
+      "generic_name": "ALBUTEROL SULFATE",
+      "dosage_form": "SOLUTION",
+      "route": "INHALATION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA020949",
+      "name": "ACCUNEB",
+      "generic_name": "ALBUTEROL SULFATE",
+      "dosage_form": "SOLUTION",
+      "route": "INHALATION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA021285",
+      "name": "TRILEPTAL",
+      "generic_name": "OXCARBAZEPINE",
+      "dosage_form": "SUSPENSION",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA021624",
+      "name": "METHADONE HYDROCHLORIDE",
+      "generic_name": "METHADONE HYDROCHLORIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA022001",
+      "name": "ACTIVELLA",
+      "generic_name": "ESTRADIOL",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA010997",
+      "name": "DARVON",
+      "generic_name": "PROPOXYPHENE HYDROCHLORIDE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA010997",
+      "name": "DARVON",
+      "generic_name": "PROPOXYPHENE HYDROCHLORIDE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA011265",
+      "name": "PROMETHAZINE HYDROCHLORIDE AND DEXTROMETHORPHAN HYDROBROMIDE",
+      "generic_name": "DEXTROMETHORPHAN HYDROBROMIDE",
+      "dosage_form": "SYRUP",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA011483",
+      "name": "SYNALGOS-DC",
+      "generic_name": "ASPIRIN",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA040759",
+      "name": "EXTENDED PHENYTOIN SODIUM",
+      "generic_name": "PHENYTOIN SODIUM",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA050446",
+      "name": "CEFADYL",
+      "generic_name": "CEPHAPIRIN SODIUM",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA050446",
+      "name": "CEFADYL",
+      "generic_name": "CEPHAPIRIN SODIUM",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA050446",
+      "name": "CEFADYL",
+      "generic_name": "CEPHAPIRIN SODIUM",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA050446",
+      "name": "CEFADYL",
+      "generic_name": "CEPHAPIRIN SODIUM",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA050446",
+      "name": "CEFADYL",
+      "generic_name": "CEPHAPIRIN SODIUM",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA050797",
+      "name": "ZMAX",
+      "generic_name": "AZITHROMYCIN",
+      "dosage_form": "FOR SUSPENSION, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA061716",
+      "name": "GARAMYCIN",
+      "generic_name": "GENTAMICIN SULFATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA061716",
+      "name": "GARAMYCIN",
+      "generic_name": "GENTAMICIN SULFATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA062414",
+      "name": "GENTAMICIN SULFATE IN SODIUM CHLORIDE 0.9% IN PLASTIC CONTAINER",
+      "generic_name": "GENTAMICIN SULFATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA062414",
+      "name": "GENTAMICIN SULFATE IN SODIUM CHLORIDE 0.9% IN PLASTIC CONTAINER",
+      "generic_name": "GENTAMICIN SULFATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA062414",
+      "name": "GENTAMICIN SULFATE IN SODIUM CHLORIDE 0.9% IN PLASTIC CONTAINER",
+      "generic_name": "GENTAMICIN SULFATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA062414",
+      "name": "GENTAMICIN SULFATE IN SODIUM CHLORIDE 0.9% IN PLASTIC CONTAINER",
+      "generic_name": "GENTAMICIN SULFATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA062414",
+      "name": "GENTAMICIN SULFATE IN SODIUM CHLORIDE 0.9% IN PLASTIC CONTAINER",
+      "generic_name": "GENTAMICIN SULFATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA062414",
+      "name": "GENTAMICIN SULFATE IN SODIUM CHLORIDE 0.9% IN PLASTIC CONTAINER",
+      "generic_name": "GENTAMICIN SULFATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA062414",
+      "name": "GENTAMICIN SULFATE IN SODIUM CHLORIDE 0.9% IN PLASTIC CONTAINER",
+      "generic_name": "GENTAMICIN SULFATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA062414",
+      "name": "GENTAMICIN SULFATE IN SODIUM CHLORIDE 0.9% IN PLASTIC CONTAINER",
+      "generic_name": "GENTAMICIN SULFATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA062414",
+      "name": "GENTAMICIN SULFATE IN SODIUM CHLORIDE 0.9% IN PLASTIC CONTAINER",
+      "generic_name": "GENTAMICIN SULFATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA062414",
+      "name": "GENTAMICIN SULFATE IN SODIUM CHLORIDE 0.9% IN PLASTIC CONTAINER",
+      "generic_name": "GENTAMICIN SULFATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA062779",
+      "name": "CEPHALEXIN",
+      "generic_name": "CEPHALEXIN",
+      "dosage_form": "FOR SUSPENSION",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA064052",
+      "name": "TOBRAMYCIN",
+      "generic_name": "TOBRAMYCIN",
+      "dosage_form": "SOLUTION/DROPS",
+      "route": "OPHTHALMIC",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA065182",
+      "name": "DOXYCYCLINE HYCLATE",
+      "generic_name": "DOXYCYCLINE HYCLATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA065443",
+      "name": "CLINDAMYCIN PHOSPHATE AND BENZOYL PEROXIDE",
+      "generic_name": "BENZOYL PEROXIDE",
+      "dosage_form": "GEL",
+      "route": "TOPICAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA070228",
+      "name": "DIAZEPAM",
+      "generic_name": "DIAZEPAM",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA070228",
+      "name": "DIAZEPAM",
+      "generic_name": "DIAZEPAM",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA070228",
+      "name": "DIAZEPAM",
+      "generic_name": "DIAZEPAM",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA070554",
+      "name": "SENSORCAINE",
+      "generic_name": "BUPIVACAINE HYDROCHLORIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA017047",
+      "name": "SETHOTOPE",
+      "generic_name": "SELENOMETHIONINE SE-75",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA017116",
+      "name": "METHADOSE",
+      "generic_name": "METHADONE HYDROCHLORIDE",
+      "dosage_form": "CONCENTRATE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA075969",
+      "name": "METFORMIN HYDROCHLORIDE",
+      "generic_name": "METFORMIN HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA075969",
+      "name": "METFORMIN HYDROCHLORIDE",
+      "generic_name": "METFORMIN HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA075969",
+      "name": "METFORMIN HYDROCHLORIDE",
+      "generic_name": "METFORMIN HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA071200",
+      "name": "DISOPYRAMIDE PHOSPHATE",
+      "generic_name": "DISOPYRAMIDE PHOSPHATE",
+      "dosage_form": "CAPSULE, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA071560",
+      "name": "VINCRISTINE SULFATE",
+      "generic_name": "VINCRISTINE SULFATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA070872",
+      "name": "NITROSTAT",
+      "generic_name": "NITROGLYCERIN",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA071951",
+      "name": "KETAMINE HCL",
+      "generic_name": "KETAMINE HYDROCHLORIDE",
+      "dosage_form": "Injectable",
+      "route": "Injection",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA072387",
+      "name": "DOXEPIN HYDROCHLORIDE",
+      "generic_name": "DOXEPIN HYDROCHLORIDE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA073098",
+      "name": "PEG-LYTE",
+      "generic_name": "POLYETHYLENE GLYCOL 3350",
+      "dosage_form": "FOR SUSPENSION",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA074103",
+      "name": "PIROXICAM",
+      "generic_name": "PIROXICAM",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA074103",
+      "name": "PIROXICAM",
+      "generic_name": "PIROXICAM",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA074449",
+      "name": "SULFACETAMIDE SODIUM AND PREDNISOLONE SODIUM PHOSPHATE",
+      "generic_name": "PREDNISOLONE SODIUM PHOSPHATE",
+      "dosage_form": "SOLUTION/DROPS",
+      "route": "OPHTHALMIC",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA074760",
+      "name": "MICONAZOLE NITRATE",
+      "generic_name": "MICONAZOLE NITRATE",
+      "dosage_form": "CREAM",
+      "route": "VAGINAL",
+      "marketing_status": "Over-the-counter",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA075085",
+      "name": "HYDROCORTISONE VALERATE",
+      "generic_name": "HYDROCORTISONE VALERATE",
+      "dosage_form": "OINTMENT",
+      "route": "TOPICAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA076361",
+      "name": "LEVOFLOXACIN",
+      "generic_name": "LEVOFLOXACIN",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA076361",
+      "name": "LEVOFLOXACIN",
+      "generic_name": "LEVOFLOXACIN",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA076361",
+      "name": "LEVOFLOXACIN",
+      "generic_name": "LEVOFLOXACIN",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA080223",
+      "name": "SERVISONE",
+      "generic_name": "PREDNISONE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA017952",
+      "name": "TRIMPEX 200",
+      "generic_name": "TRIMETHOPRIM",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA017952",
+      "name": "TRIMPEX",
+      "generic_name": "TRIMETHOPRIM",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018008",
+      "name": "POTASSIUM CHLORIDE 30MEQ IN DEXTROSE 5% AND SODIUM CHLORIDE 0.45% IN PLASTIC CONTAINER",
+      "generic_name": "DEXTROSE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018008",
+      "name": "POTASSIUM CHLORIDE 10MEQ IN DEXTROSE 5% AND SODIUM CHLORIDE 0.45% IN PLASTIC CONTAINER",
+      "generic_name": "DEXTROSE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018008",
+      "name": "POTASSIUM CHLORIDE 5MEQ IN DEXTROSE 5% AND SODIUM CHLORIDE 0.45% IN PLASTIC CONTAINER",
+      "generic_name": "DEXTROSE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018008",
+      "name": "DEXTROSE 5%, SODIUM CHLORIDE 0.45% AND POTASSIUM CHLORIDE 20MEQ (K) IN PLASTIC CONTAINER",
+      "generic_name": "DEXTROSE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018008",
+      "name": "DEXTROSE 5%, SODIUM CHLORIDE 0.45% AND POTASSIUM CHLORIDE 5MEQ IN PLASTIC CONTAINER",
+      "generic_name": "DEXTROSE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018008",
+      "name": "POTASSIUM CHLORIDE 40MEQ IN DEXTROSE 5% AND SODIUM CHLORIDE 0.45% IN PLASTIC CONTAINER",
+      "generic_name": "DEXTROSE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018008",
+      "name": "POTASSIUM CHLORIDE 20MEQ IN DEXTROSE 5% AND SODIUM CHLORIDE 0.45% IN PLASTIC CONTAINER",
+      "generic_name": "DEXTROSE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018008",
+      "name": "POTASSIUM CHLORIDE 10MEQ IN DEXTROSE 5% AND SODIUM CHLORIDE 0.45% IN PLASTIC CONTAINER",
+      "generic_name": "DEXTROSE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018008",
+      "name": "DEXTROSE 5%, SODIUM CHLORIDE 0.45% AND POTASSIUM CHLORIDE 15MEQ IN PLASTIC CONTAINER",
+      "generic_name": "DEXTROSE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018008",
+      "name": "DEXTROSE 5%, SODIUM CHLORIDE 0.45% AND POTASSIUM CHLORIDE 20MEQ (K) IN PLASTIC CONTAINER",
+      "generic_name": "DEXTROSE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018047",
+      "name": "DEXTROSE 10% AND SODIUM CHLORIDE 0.9% IN PLASTIC CONTAINER",
+      "generic_name": "DEXTROSE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA076640",
+      "name": "METOPROLOL SUCCINATE",
+      "generic_name": "METOPROLOL SUCCINATE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA076640",
+      "name": "METOPROLOL SUCCINATE",
+      "generic_name": "METOPROLOL SUCCINATE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA076914",
+      "name": "TRAMADOL HYDROCHLORIDE AND ACETAMINOPHEN",
+      "generic_name": "ACETAMINOPHEN",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA077214",
+      "name": "ZOLPIDEM TARTRATE",
+      "generic_name": "ZOLPIDEM TARTRATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA077214",
+      "name": "ZOLPIDEM TARTRATE",
+      "generic_name": "ZOLPIDEM TARTRATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA078115",
+      "name": "CARBAMAZEPINE",
+      "generic_name": "CARBAMAZEPINE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA078115",
+      "name": "CARBAMAZEPINE",
+      "generic_name": "CARBAMAZEPINE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA078115",
+      "name": "CARBAMAZEPINE",
+      "generic_name": "CARBAMAZEPINE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA077522",
+      "name": "TRANDOLAPRIL",
+      "generic_name": "TRANDOLAPRIL",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA077522",
+      "name": "TRANDOLAPRIL",
+      "generic_name": "TRANDOLAPRIL",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA077522",
+      "name": "TRANDOLAPRIL",
+      "generic_name": "TRANDOLAPRIL",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA077818",
+      "name": "SERTRALINE HYDROCHLORIDE",
+      "generic_name": "SERTRALINE HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA077818",
+      "name": "SERTRALINE HYDROCHLORIDE",
+      "generic_name": "SERTRALINE HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA077818",
+      "name": "SERTRALINE HYDROCHLORIDE",
+      "generic_name": "SERTRALINE HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA078409",
+      "name": "LAMOTRIGINE",
+      "generic_name": "LAMOTRIGINE",
+      "dosage_form": "TABLET, FOR SUSPENSION",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA078409",
+      "name": "LAMOTRIGINE",
+      "generic_name": "LAMOTRIGINE",
+      "dosage_form": "TABLET, FOR SUSPENSION",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA078409",
+      "name": "LAMOTRIGINE",
+      "generic_name": "LAMOTRIGINE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA078707",
+      "name": "RISPERIDONE",
+      "generic_name": "RISPERIDONE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA078707",
+      "name": "RISPERIDONE",
+      "generic_name": "RISPERIDONE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA078707",
+      "name": "RISPERIDONE",
+      "generic_name": "RISPERIDONE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA078707",
+      "name": "RISPERIDONE",
+      "generic_name": "RISPERIDONE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA078707",
+      "name": "RISPERIDONE",
+      "generic_name": "RISPERIDONE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA078707",
+      "name": "RISPERIDONE",
+      "generic_name": "RISPERIDONE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA079013",
+      "name": "ALFUZOSIN HYDROCHLORIDE",
+      "generic_name": "ALFUZOSIN HYDROCHLORIDE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA084326",
+      "name": "NITROFURANTOIN",
+      "generic_name": "NITROFURANTOIN",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA084326",
+      "name": "NITROFURANTOIN",
+      "generic_name": "NITROFURANTOIN",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA084801",
+      "name": "CHLORPROMAZINE HYDROCHLORIDE",
+      "generic_name": "CHLORPROMAZINE HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA085264",
+      "name": "BRONKODYL",
+      "generic_name": "THEOPHYLLINE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA085264",
+      "name": "BRONKODYL",
+      "generic_name": "THEOPHYLLINE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA085756",
+      "name": "CAM-METRAZINE",
+      "generic_name": "PHENDIMETRAZINE TARTRATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA089440",
+      "name": "HYDROCORTISONE ACETATE 1% AND PRAMOXINE HYDROCHLORIDE 1%",
+      "generic_name": "HYDROCORTISONE ACETATE",
+      "dosage_form": "AEROSOL, METERED",
+      "route": "TOPICAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA089948",
+      "name": "CHLORZOXAZONE",
+      "generic_name": "CHLORZOXAZONE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA090321",
+      "name": "PROPRANOLOL HYDROCHLORIDE",
+      "generic_name": "PROPRANOLOL HYDROCHLORIDE",
+      "dosage_form": "CAPSULE, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA090321",
+      "name": "PROPRANOLOL HYDROCHLORIDE",
+      "generic_name": "PROPRANOLOL HYDROCHLORIDE",
+      "dosage_form": "CAPSULE, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA090321",
+      "name": "PROPRANOLOL HYDROCHLORIDE",
+      "generic_name": "PROPRANOLOL HYDROCHLORIDE",
+      "dosage_form": "CAPSULE, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA090321",
+      "name": "PROPRANOLOL HYDROCHLORIDE",
+      "generic_name": "PROPRANOLOL HYDROCHLORIDE",
+      "dosage_form": "CAPSULE, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA087362",
+      "name": "POTASSIUM CHLORIDE",
+      "generic_name": "POTASSIUM CHLORIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA087743",
+      "name": "ROXIPRIN",
+      "generic_name": "ASPIRIN",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA086162",
+      "name": "BUTALBITAL, ASPIRIN AND CAFFEINE",
+      "generic_name": "ASPIRIN",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA086840",
+      "name": "HYDROXYZINE PAMOATE",
+      "generic_name": "HYDROXYZINE PAMOATE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA088088",
+      "name": "ISOSORBIDE DINITRATE",
+      "generic_name": "ISOSORBIDE DINITRATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA088088",
+      "name": "ISOSORBIDE DINITRATE",
+      "generic_name": "ISOSORBIDE DINITRATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA088088",
+      "name": "ISOSORBIDE DINITRATE",
+      "generic_name": "ISOSORBIDE DINITRATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA088410",
+      "name": "THIORIDAZINE HYDROCHLORIDE",
+      "generic_name": "THIORIDAZINE HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA088728",
+      "name": "HYDRALAZINE HYDROCHLORIDE",
+      "generic_name": "HYDRALAZINE HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA089072",
+      "name": "HYDROXYZINE HYDROCHLORIDE",
+      "generic_name": "HYDROXYZINE HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA090644",
+      "name": "GEMCITABINE",
+      "generic_name": "GEMCITABINE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "None (Tentative Approval)",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA090968",
+      "name": "BENZPHETAMINE HYDROCHLORIDE",
+      "generic_name": "BENZPHETAMINE HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA091310",
+      "name": "BENZONATATE",
+      "generic_name": "BENZONATATE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA091310",
+      "name": "BENZONATATE",
+      "generic_name": "BENZONATATE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA091640",
+      "name": "MESALAMINE",
+      "generic_name": "MESALAMINE",
+      "dosage_form": "TABLET, DELAYED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA203024",
+      "name": "PANTOPRAZOLE SODIUM",
+      "generic_name": "PANTOPRAZOLE SODIUM",
+      "dosage_form": "TABLET, DELAYED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA200300",
+      "name": "CLONIDINE HYDROCHLORIDE",
+      "generic_name": "CLONIDINE HYDROCHLORIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA200300",
+      "name": "CLONIDINE HYDROCHLORIDE",
+      "generic_name": "CLONIDINE HYDROCHLORIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA018961",
+      "name": "CHROMIC CHLORIDE IN PLASTIC CONTAINER",
+      "generic_name": "CHROMIC CHLORIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA019046",
+      "name": "NORMOZIDE",
+      "generic_name": "HYDROCHLOROTHIAZIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA019046",
+      "name": "NORMOZIDE",
+      "generic_name": "HYDROCHLOROTHIAZIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA019046",
+      "name": "NORMOZIDE",
+      "generic_name": "HYDROCHLOROTHIAZIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA019046",
+      "name": "NORMOZIDE",
+      "generic_name": "HYDROCHLOROTHIAZIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA202679",
+      "name": "SODIUM BICARBONATE",
+      "generic_name": "SODIUM BICARBONATE",
+      "dosage_form": "SOLUTION",
+      "route": "INTRAVENOUS",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA201962",
+      "name": "VARENICLINE TARTRATE",
+      "generic_name": "VARENICLINE TARTRATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA201962",
+      "name": "VARENICLINE TARTRATE",
+      "generic_name": "VARENICLINE TARTRATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA213026",
+      "name": "AMONDYS 45",
+      "generic_name": "CASIMERSEN",
+      "dosage_form": "SOLUTION",
+      "route": "INTRAVENOUS",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA213418",
+      "name": "NORETHINDRONE ACETATE AND ETHINYL ESTRADIOL AND FERROUS FUMARATE",
+      "generic_name": "ETHINYL ESTRADIOL",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA213807",
+      "name": "FOSCARNET SODIUM",
+      "generic_name": "FOSCARNET SODIUM",
+      "dosage_form": "SOLUTION",
+      "route": "INTRAVENOUS",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA215059",
+      "name": "ARSENIC TRIOXIDE",
+      "generic_name": "ARSENIC TRIOXIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA215059",
+      "name": "ARSENIC TRIOXIDE",
+      "generic_name": "ARSENIC TRIOXIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA214264",
+      "name": "TOFACITINIB CITRATE",
+      "generic_name": "TOFACITINIB CITRATE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA214264",
+      "name": "TOFACITINIB CITRATE",
+      "generic_name": "TOFACITINIB CITRATE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA214652",
+      "name": "ATROPINE SULFATE",
+      "generic_name": "ATROPINE SULFATE",
+      "dosage_form": "SOLUTION",
+      "route": "INTRAVENOUS",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA214652",
+      "name": "ATROPINE SULFATE",
+      "generic_name": "ATROPINE SULFATE",
+      "dosage_form": "SOLUTION",
+      "route": "INTRAVENOUS",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA215509",
+      "name": "FLUPHENAZINE DECANOATE",
+      "generic_name": "FLUPHENAZINE DECANOATE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA215931",
+      "name": "VARENICLINE TARTRATE",
+      "generic_name": "VARENICLINE TARTRATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA215931",
+      "name": "VARENICLINE TARTRATE",
+      "generic_name": "VARENICLINE TARTRATE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA216385",
+      "name": "NITROFURANTOIN",
+      "generic_name": "NITROFURANTOIN",
+      "dosage_form": "SUSPENSION",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA216814",
+      "name": "IBUPROFEN AND FAMOTIDINE",
+      "generic_name": "FAMOTIDINE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA217277",
+      "name": "CARBAMAZEPINE",
+      "generic_name": "CARBAMAZEPINE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA217277",
+      "name": "CARBAMAZEPINE",
+      "generic_name": "CARBAMAZEPINE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA217277",
+      "name": "CARBAMAZEPINE",
+      "generic_name": "CARBAMAZEPINE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA217718",
+      "name": "LACOSAMIDE",
+      "generic_name": "LACOSAMIDE",
+      "dosage_form": "SOLUTION",
+      "route": "INTRAVENOUS",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA218191",
+      "name": "DIFLUPREDNATE",
+      "generic_name": "DIFLUPREDNATE",
+      "dosage_form": "EMULSION",
+      "route": "OPHTHALMIC",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA203419",
+      "name": "DONEPEZIL HYDROCHLORIDE",
+      "generic_name": "DONEPEZIL HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA203812",
+      "name": "AMMONIA N 13",
+      "generic_name": "AMMONIA N-13",
+      "dosage_form": "INJECTABLE",
+      "route": "INTRAVENOUS",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA204178",
+      "name": "NIACIN",
+      "generic_name": "NIACIN",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA204558",
+      "name": "POLYETHYLENE GLYCOL 3350 AND ELECTROLYTES",
+      "generic_name": "POLYETHYLENE GLYCOL 3350",
+      "dosage_form": "FOR SOLUTION",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA204921",
+      "name": "LACOSAMIDE",
+      "generic_name": "LACOSAMIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA204921",
+      "name": "LACOSAMIDE",
+      "generic_name": "LACOSAMIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA204921",
+      "name": "LACOSAMIDE",
+      "generic_name": "LACOSAMIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA204921",
+      "name": "LACOSAMIDE",
+      "generic_name": "LACOSAMIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA205348",
+      "name": "MOXIFLOXACIN HYDROCHLORIDE",
+      "generic_name": "MOXIFLOXACIN HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA205767",
+      "name": "OXYGEN, USP",
+      "generic_name": "OXYGEN",
+      "dosage_form": "GAS",
+      "route": "INHALATION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA206107",
+      "name": "ASENAPINE MALEATE",
+      "generic_name": "ASENAPINE MALEATE",
+      "dosage_form": "TABLET",
+      "route": "SUBLINGUAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA206107",
+      "name": "ASENAPINE MALEATE",
+      "generic_name": "ASENAPINE MALEATE",
+      "dosage_form": "TABLET",
+      "route": "SUBLINGUAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA206531",
+      "name": "FAMOTIDINE",
+      "generic_name": "FAMOTIDINE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Over-the-counter",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA206531",
+      "name": "FAMOTIDINE",
+      "generic_name": "FAMOTIDINE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Over-the-counter",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA206928",
+      "name": "GLIPIZIDE",
+      "generic_name": "GLIPIZIDE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA206928",
+      "name": "GLIPIZIDE",
+      "generic_name": "GLIPIZIDE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA206928",
+      "name": "GLIPIZIDE",
+      "generic_name": "GLIPIZIDE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA207306",
+      "name": "ARFORMOTEROL TARTRATE",
+      "generic_name": "ARFORMOTEROL TARTRATE",
+      "dosage_form": "SOLUTION",
+      "route": "INHALATION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA208452",
+      "name": "EMTRICITABINE, RILPIVIRINE AND TENOFOVIR DISOPROXIL FUMARATE",
+      "generic_name": "EMTRICITABINE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA207672",
+      "name": "PARICALCITOL",
+      "generic_name": "PARICALCITOL",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA207672",
+      "name": "PARICALCITOL",
+      "generic_name": "PARICALCITOL",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA207672",
+      "name": "PARICALCITOL",
+      "generic_name": "PARICALCITOL",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA208070",
+      "name": "DABIGATRAN ETEXILATE MESYLATE",
+      "generic_name": "DABIGATRAN ETEXILATE MESYLATE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA208070",
+      "name": "DABIGATRAN ETEXILATE MESYLATE",
+      "generic_name": "DABIGATRAN ETEXILATE MESYLATE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA208070",
+      "name": "DABIGATRAN ETEXILATE MESYLATE",
+      "generic_name": "DABIGATRAN ETEXILATE MESYLATE",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA209180",
+      "name": "ALOSETRON HYDROCHLORIDE",
+      "generic_name": "ALOSETRON HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA209180",
+      "name": "ALOSETRON HYDROCHLORIDE",
+      "generic_name": "ALOSETRON HYDROCHLORIDE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA209528",
+      "name": "CARFILZOMIB",
+      "generic_name": "CARFILZOMIB",
+      "dosage_form": "POWDER",
+      "route": "INTRAVENOUS",
+      "marketing_status": "None (Tentative Approval)",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA209871",
+      "name": "CLOBETASOL PROPIONATE",
+      "generic_name": "CLOBETASOL PROPIONATE",
+      "dosage_form": "SHAMPOO",
+      "route": "TOPICAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA210196",
+      "name": "VIGADRONE",
+      "generic_name": "VIGABATRIN",
+      "dosage_form": "FOR SOLUTION",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA210560",
+      "name": "BROMFENAC SODIUM",
+      "generic_name": "BROMFENAC SODIUM",
+      "dosage_form": "SOLUTION/DROPS",
+      "route": "OPHTHALMIC",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA210901",
+      "name": "OLOPATADINE HYDROCHLORIDE",
+      "generic_name": "OLOPATADINE HYDROCHLORIDE",
+      "dosage_form": "SPRAY, METERED",
+      "route": "NASAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA020179",
+      "name": "DEXTROSE 5% IN PLASTIC CONTAINER",
+      "generic_name": "DEXTROSE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA020179",
+      "name": "DEXTROSE 5% IN PLASTIC CONTAINER",
+      "generic_name": "DEXTROSE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA211591",
+      "name": "GEFITINIB",
+      "generic_name": "GEFITINIB",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA020241",
+      "name": "LAMICTAL",
+      "generic_name": "LAMOTRIGINE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA020241",
+      "name": "LAMICTAL",
+      "generic_name": "LAMOTRIGINE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA020241",
+      "name": "LAMICTAL",
+      "generic_name": "LAMOTRIGINE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA020241",
+      "name": "LAMICTAL",
+      "generic_name": "LAMOTRIGINE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA020241",
+      "name": "LAMICTAL",
+      "generic_name": "LAMOTRIGINE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA020241",
+      "name": "LAMICTAL",
+      "generic_name": "LAMOTRIGINE",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA212297",
+      "name": "TACROLIMUS",
+      "generic_name": "TACROLIMUS",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA212297",
+      "name": "TACROLIMUS",
+      "generic_name": "TACROLIMUS",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA212297",
+      "name": "TACROLIMUS",
+      "generic_name": "TACROLIMUS",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA212642",
+      "name": "GALLIUM GA 68 GOZETOTIDE",
+      "generic_name": "GALLIUM GA-68 GOZETOTIDE",
+      "dosage_form": "SOLUTION",
+      "route": "INTRAVENOUS",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_BLA761094",
+      "name": "OXERVATE",
+      "generic_name": "CENEGERMIN-BKBJ",
+      "dosage_form": "SOLUTION",
+      "route": "OPHTHALMIC",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA020945",
+      "name": "NORVIR",
+      "generic_name": "RITONAVIR",
+      "dosage_form": "CAPSULE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA021282",
+      "name": "MUCINEX",
+      "generic_name": "GUAIFENESIN",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Over-the-counter",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA021282",
+      "name": "MUCINEX",
+      "generic_name": "GUAIFENESIN",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Over-the-counter",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA021620",
+      "name": "MUCINEX DM",
+      "generic_name": "DEXTROMETHORPHAN HYDROBROMIDE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Over-the-counter",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA021620",
+      "name": "MUCINEX DM",
+      "generic_name": "DEXTROMETHORPHAN HYDROBROMIDE",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Over-the-counter",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA021998",
+      "name": "PLAN B ONE-STEP",
+      "generic_name": "LEVONORGESTREL",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Over-the-counter",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA022370",
+      "name": "CONZIP",
+      "generic_name": "TRAMADOL HYDROCHLORIDE",
+      "dosage_form": "CAPSULE, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA022370",
+      "name": "CONZIP",
+      "generic_name": "TRAMADOL HYDROCHLORIDE",
+      "dosage_form": "CAPSULE, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA022370",
+      "name": "CONZIP",
+      "generic_name": "TRAMADOL HYDROCHLORIDE",
+      "dosage_form": "CAPSULE, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_NDA022370",
+      "name": "CONZIP",
+      "generic_name": "TRAMADOL HYDROCHLORIDE",
+      "dosage_form": "CAPSULE, EXTENDED RELEASE",
+      "route": "ORAL",
+      "marketing_status": "Prescription",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA040152",
+      "name": "CARISOPRODOL",
+      "generic_name": "CARISOPRODOL",
+      "dosage_form": "TABLET",
+      "route": "ORAL",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA040454",
+      "name": "PROMETHAZINE HYDROCHLORIDE",
+      "generic_name": "PROMETHAZINE HYDROCHLORIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "fda_ANDA040454",
+      "name": "PROMETHAZINE HYDROCHLORIDE",
+      "generic_name": "PROMETHAZINE HYDROCHLORIDE",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued",
+      "source": "fda_drugsfda"
+    },
+    {
+      "id": "DB00945",
+      "name": "Aspirin",
+      "type": "Small molecule",
+      "groups": [
+        "approved"
+      ],
+      "categories": [
+        "Analgesics",
+        "Anti-inflammatory"
+      ],
+      "source": "drugbank_open"
+    },
+    {
+      "id": "DB00316",
+      "name": "Acetaminophen",
+      "type": "Small molecule",
+      "groups": [
+        "approved"
+      ],
+      "categories": [
+        "Analgesics",
+        "Antipyretics"
+      ],
+      "source": "drugbank_open"
+    },
+    {
+      "id": "DB00563",
+      "name": "Methotrexate",
+      "type": "Small molecule",
+      "groups": [
+        "approved"
+      ],
+      "categories": [
+        "Antineoplastic",
+        "Immunosuppressant"
+      ],
+      "source": "drugbank_open"
+    },
+    {
+      "id": "DB00515",
+      "name": "Cisplatin",
+      "type": "Small molecule",
+      "groups": [
+        "approved"
+      ],
+      "categories": [
+        "Antineoplastic"
+      ],
+      "source": "drugbank_open"
+    },
+    {
+      "id": "DB01050",
+      "name": "Ibuprofen",
+      "type": "Small molecule",
+      "groups": [
+        "approved"
+      ],
+      "categories": [
+        "Anti-inflammatory",
+        "Analgesics"
+      ],
+      "source": "drugbank_open"
+    },
+    {
+      "id": "DB00641",
+      "name": "Simvastatin",
+      "type": "Small molecule",
+      "groups": [
+        "approved"
+      ],
+      "categories": [
+        "Antilipemic",
+        "HMG-CoA Reductase Inhibitors"
+      ],
+      "source": "drugbank_open"
+    },
+    {
+      "id": "DB01076",
+      "name": "Atorvastatin",
+      "type": "Small molecule",
+      "groups": [
+        "approved"
+      ],
+      "categories": [
+        "Antilipemic",
+        "HMG-CoA Reductase Inhibitors"
+      ],
+      "source": "drugbank_open"
+    },
+    {
+      "id": "DB00959",
+      "name": "Methylprednisolone",
+      "type": "Small molecule",
+      "groups": [
+        "approved"
+      ],
+      "categories": [
+        "Glucocorticoids",
+        "Anti-inflammatory"
+      ],
+      "source": "drugbank_open"
+    },
+    {
+      "id": "DB00635",
+      "name": "Prednisone",
+      "type": "Small molecule",
+      "groups": [
+        "approved"
+      ],
+      "categories": [
+        "Glucocorticoids"
+      ],
+      "source": "drugbank_open"
+    },
+    {
+      "id": "DB00997",
+      "name": "Doxorubicin",
+      "type": "Small molecule",
+      "groups": [
+        "approved"
+      ],
+      "categories": [
+        "Antineoplastic",
+        "Antibiotics"
+      ],
+      "source": "drugbank_open"
+    }
+  ],
+  "count": 370,
+  "source": "DrugBank Open + FDA"
+}

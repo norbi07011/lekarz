@@ -1,0 +1,261 @@
+{
+  "enzymes": [
+    {
+      "id": "enz_1",
+      "name": "CYP1A2",
+      "type": "Cytochrome P450",
+      "location": "Liver",
+      "substrates": [
+        "Caffeine",
+        "Theophylline",
+        "Clozapine"
+      ],
+      "inhibitors": [
+        "Fluvoxamine",
+        "Ciprofloxacin"
+      ],
+      "inducers": [
+        "Smoking",
+        "Omeprazole"
+      ],
+      "source": "enzyme_database"
+    },
+    {
+      "id": "enz_2",
+      "name": "CYP2C9",
+      "type": "Cytochrome P450",
+      "location": "Liver",
+      "substrates": [
+        "Warfarin",
+        "Phenytoin",
+        "NSAIDs"
+      ],
+      "inhibitors": [
+        "Fluconazole",
+        "Amiodarone"
+      ],
+      "inducers": [
+        "Rifampin"
+      ],
+      "source": "enzyme_database"
+    },
+    {
+      "id": "enz_3",
+      "name": "CYP2C19",
+      "type": "Cytochrome P450",
+      "location": "Liver",
+      "substrates": [
+        "Clopidogrel",
+        "PPIs",
+        "Diazepam"
+      ],
+      "inhibitors": [
+        "Omeprazole",
+        "Fluconazole"
+      ],
+      "inducers": [
+        "Rifampin"
+      ],
+      "source": "enzyme_database"
+    },
+    {
+      "id": "enz_4",
+      "name": "CYP2D6",
+      "type": "Cytochrome P450",
+      "location": "Liver",
+      "substrates": [
+        "Codeine",
+        "Tamoxifen",
+        "Beta-blockers"
+      ],
+      "inhibitors": [
+        "Fluoxetine",
+        "Paroxetine",
+        "Quinidine"
+      ],
+      "inducers": [
+        "Dexamethasone"
+      ],
+      "source": "enzyme_database"
+    },
+    {
+      "id": "enz_5",
+      "name": "CYP3A4",
+      "type": "Cytochrome P450",
+      "location": "Liver, GI",
+      "substrates": [
+        "Statins",
+        "Cyclosporine",
+        "HIV drugs"
+      ],
+      "inhibitors": [
+        "Ketoconazole",
+        "Grapefruit",
+        "Clarithromycin"
+      ],
+      "inducers": [
+        "Rifampin",
+        "Phenytoin",
+        "St. John's Wort"
+      ],
+      "source": "enzyme_database"
+    },
+    {
+      "id": "enz_6",
+      "name": "CYP2B6",
+      "type": "Cytochrome P450",
+      "location": "Liver",
+      "substrates": [
+        "Bupropion",
+        "Efavirenz",
+        "Cyclophosphamide"
+      ],
+      "inhibitors": [
+        "Ticlopidine",
+        "Clopidogrel"
+      ],
+      "inducers": [
+        "Rifampin",
+        "Phenobarbital"
+      ],
+      "source": "enzyme_database"
+    },
+    {
+      "id": "enz_7",
+      "name": "CYP2E1",
+      "type": "Cytochrome P450",
+      "location": "Liver",
+      "substrates": [
+        "Ethanol",
+        "Acetaminophen",
+        "Isoniazid"
+      ],
+      "inhibitors": [
+        "Disulfiram"
+      ],
+      "inducers": [
+        "Ethanol (chronic)",
+        "Isoniazid"
+      ],
+      "source": "enzyme_database"
+    },
+    {
+      "id": "enz_8",
+      "name": "P-glycoprotein (P-gp)",
+      "type": "Efflux transporter",
+      "location": "GI, BBB, Kidney",
+      "substrates": [
+        "Digoxin",
+        "Cyclosporine",
+        "HIV drugs"
+      ],
+      "inhibitors": [
+        "Verapamil",
+        "Quinidine"
+      ],
+      "inducers": [
+        "Rifampin"
+      ],
+      "source": "enzyme_database"
+    },
+    {
+      "id": "enz_9",
+      "name": "OATP1B1",
+      "type": "Uptake transporter",
+      "location": "Liver",
+      "substrates": [
+        "Statins",
+        "Repaglinide"
+      ],
+      "inhibitors": [
+        "Cyclosporine",
+        "Rifampin"
+      ],
+      "inducers": [],
+      "source": "enzyme_database"
+    },
+    {
+      "id": "enz_10",
+      "name": "OAT1/3",
+      "type": "Uptake transporter",
+      "location": "Kidney",
+      "substrates": [
+        "Methotrexate",
+        "NSAIDs",
+        "Antivirals"
+      ],
+      "inhibitors": [
+        "Probenecid"
+      ],
+      "inducers": [],
+      "source": "enzyme_database"
+    },
+    {
+      "id": "enz_11",
+      "name": "BCRP",
+      "type": "Efflux transporter",
+      "location": "GI, Liver",
+      "substrates": [
+        "Rosuvastatin",
+        "Topotecan"
+      ],
+      "inhibitors": [
+        "Elacridar"
+      ],
+      "inducers": [],
+      "source": "enzyme_database"
+    },
+    {
+      "id": "enz_12",
+      "name": "UGT1A1",
+      "type": "Glucuronosyltransferase",
+      "location": "Liver",
+      "substrates": [
+        "Bilirubin",
+        "Irinotecan"
+      ],
+      "inhibitors": [
+        "Atazanavir"
+      ],
+      "inducers": [
+        "Phenobarbital"
+      ],
+      "source": "enzyme_database"
+    },
+    {
+      "id": "enz_13",
+      "name": "MAO-A",
+      "type": "Monoamine oxidase",
+      "location": "GI, Liver, Brain",
+      "substrates": [
+        "Serotonin",
+        "Norepinephrine",
+        "Tyramine"
+      ],
+      "inhibitors": [
+        "Moclobemide",
+        "Phenelzine"
+      ],
+      "inducers": [],
+      "source": "enzyme_database"
+    },
+    {
+      "id": "enz_14",
+      "name": "MAO-B",
+      "type": "Monoamine oxidase",
+      "location": "Brain, Platelets",
+      "substrates": [
+        "Dopamine",
+        "Phenylethylamine"
+      ],
+      "inhibitors": [
+        "Selegiline",
+        "Rasagiline"
+      ],
+      "inducers": [],
+      "source": "enzyme_database"
+    }
+  ],
+  "count": 14,
+  "source": "Enzyme Database"
+}

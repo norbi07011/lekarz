@@ -1,0 +1,485 @@
+{
+  "herbs": [
+    {
+      "id": "herb_1",
+      "name": "Cannabis sativa",
+      "common_name": "Marijuana",
+      "active_compounds": [
+        "THC",
+        "CBD",
+        "CBN",
+        "CBG"
+      ],
+      "effects": [
+        "Euphoria",
+        "Relaxation",
+        "Altered perception",
+        "Analgesia"
+      ],
+      "medical_uses": [
+        "Chronic pain",
+        "Nausea (chemotherapy)",
+        "Spasticity (MS)",
+        "Epilepsy (CBD)"
+      ],
+      "interactions": [
+        "CNS depressants",
+        "CYP450 substrates"
+      ],
+      "category": "psychoactive",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_2",
+      "name": "Papaver somniferum",
+      "common_name": "Opium Poppy",
+      "active_compounds": [
+        "Morphine",
+        "Codeine",
+        "Thebaine",
+        "Papaverine"
+      ],
+      "effects": [
+        "Analgesia",
+        "Euphoria",
+        "Sedation",
+        "Respiratory depression"
+      ],
+      "medical_uses": [
+        "Severe pain",
+        "Cough suppression (codeine)",
+        "Antispasmodic"
+      ],
+      "interactions": [
+        "CNS depressants",
+        "MAOIs"
+      ],
+      "category": "psychoactive",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_3",
+      "name": "Erythroxylum coca",
+      "common_name": "Coca",
+      "active_compounds": [
+        "Cocaine",
+        "Ecgonine"
+      ],
+      "effects": [
+        "Stimulation",
+        "Local anesthesia",
+        "Vasoconstriction",
+        "Euphoria"
+      ],
+      "medical_uses": [
+        "Local anesthesia (historical)",
+        "Nasal surgery (topical)"
+      ],
+      "interactions": [
+        "MAOIs",
+        "Beta-blockers"
+      ],
+      "category": "psychoactive",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_4",
+      "name": "Psilocybe cubensis",
+      "common_name": "Magic Mushrooms",
+      "active_compounds": [
+        "Psilocybin",
+        "Psilocin",
+        "Baeocystin"
+      ],
+      "effects": [
+        "Visual hallucinations",
+        "Altered time perception",
+        "Mystical experiences"
+      ],
+      "medical_uses": [
+        "Treatment-resistant depression (research)",
+        "End-of-life anxiety"
+      ],
+      "interactions": [
+        "SSRIs (reduced effect)",
+        "Lithium (seizure risk)"
+      ],
+      "category": "psychoactive",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_5",
+      "name": "Coffea arabica",
+      "common_name": "Coffee",
+      "active_compounds": [
+        "Caffeine",
+        "Chlorogenic acid"
+      ],
+      "effects": [
+        "Alertness",
+        "Reduced fatigue",
+        "Enhanced cognition"
+      ],
+      "medical_uses": [
+        "Apnea of prematurity",
+        "Headache (with analgesics)",
+        "Fatigue"
+      ],
+      "interactions": [
+        "Adenosine",
+        "CYP1A2 substrates"
+      ],
+      "category": "stimulant",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_6",
+      "name": "Camellia sinensis",
+      "common_name": "Tea",
+      "active_compounds": [
+        "Caffeine",
+        "L-theanine",
+        "EGCG",
+        "Catechins"
+      ],
+      "effects": [
+        "Alertness",
+        "Relaxation (L-theanine)",
+        "Antioxidant"
+      ],
+      "medical_uses": [
+        "Cognitive enhancement",
+        "Weight management",
+        "Cardiovascular health"
+      ],
+      "interactions": [
+        "Iron absorption",
+        "Warfarin"
+      ],
+      "category": "stimulant",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_7",
+      "name": "Nicotiana tabacum",
+      "common_name": "Tobacco",
+      "active_compounds": [
+        "Nicotine",
+        "Harmala alkaloids (MAOIs)"
+      ],
+      "effects": [
+        "Stimulation",
+        "Relaxation",
+        "Appetite suppression",
+        "Addiction"
+      ],
+      "medical_uses": [
+        "Smoking cessation (NRT)",
+        "Ulcerative colitis (controversial)"
+      ],
+      "interactions": [
+        "CYP1A2 induction",
+        "Insulin",
+        "Theophylline"
+      ],
+      "category": "stimulant",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_8",
+      "name": "Mitragyna speciosa",
+      "common_name": "Kratom",
+      "active_compounds": [
+        "Mitragynine",
+        "7-hydroxymitragynine"
+      ],
+      "effects": [
+        "Opioid-like analgesia",
+        "Stimulation (low dose)",
+        "Sedation (high dose)"
+      ],
+      "medical_uses": [
+        "Pain management",
+        "Opioid withdrawal (self-treatment)"
+      ],
+      "interactions": [
+        "Opioids",
+        "CNS depressants"
+      ],
+      "category": "psychoactive",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_9",
+      "name": "Salvia divinorum",
+      "common_name": "Diviner's Sage",
+      "active_compounds": [
+        "Salvinorin A"
+      ],
+      "effects": [
+        "Intense hallucinations",
+        "Dissociation",
+        "Time distortion"
+      ],
+      "medical_uses": [
+        "Research only"
+      ],
+      "interactions": [
+        "Unknown - short duration"
+      ],
+      "category": "psychoactive",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_10",
+      "name": "Hypericum perforatum",
+      "common_name": "St. John's Wort",
+      "active_compounds": [
+        "Hypericin",
+        "Hyperforin"
+      ],
+      "effects": [
+        "Antidepressant",
+        "Anti-inflammatory",
+        "Antiviral"
+      ],
+      "medical_uses": [
+        "Mild-moderate depression",
+        "Wound healing"
+      ],
+      "interactions": [
+        "CYP3A4/P-gp INDUCTION - reduces many drugs!",
+        "SSRIs (serotonin syndrome)"
+      ],
+      "category": "antidepressant",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_11",
+      "name": "Valeriana officinalis",
+      "common_name": "Valerian",
+      "active_compounds": [
+        "Valerenic acid",
+        "Isovaleric acid"
+      ],
+      "effects": [
+        "Sedation",
+        "Anxiolytic",
+        "Muscle relaxation"
+      ],
+      "medical_uses": [
+        "Insomnia",
+        "Anxiety"
+      ],
+      "interactions": [
+        "CNS depressants",
+        "Benzodiazepines"
+      ],
+      "category": "sedative",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_12",
+      "name": "Ginkgo biloba",
+      "common_name": "Ginkgo",
+      "active_compounds": [
+        "Ginkgolides",
+        "Bilobalide",
+        "Flavonoids"
+      ],
+      "effects": [
+        "Cognitive enhancement",
+        "Vasodilation",
+        "Antioxidant"
+      ],
+      "medical_uses": [
+        "Dementia",
+        "Claudication",
+        "Tinnitus"
+      ],
+      "interactions": [
+        "Anticoagulants",
+        "Antiplatelet drugs",
+        "Seizure threshold"
+      ],
+      "category": "nootropic",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_13",
+      "name": "Panax ginseng",
+      "common_name": "Ginseng",
+      "active_compounds": [
+        "Ginsenosides"
+      ],
+      "effects": [
+        "Adaptogenic",
+        "Cognitive enhancement",
+        "Immunomodulation"
+      ],
+      "medical_uses": [
+        "Fatigue",
+        "Cognitive function",
+        "Erectile dysfunction"
+      ],
+      "interactions": [
+        "Warfarin",
+        "MAOIs",
+        "Diabetic medications"
+      ],
+      "category": "adaptogen",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_14",
+      "name": "Curcuma longa",
+      "common_name": "Turmeric",
+      "active_compounds": [
+        "Curcumin"
+      ],
+      "effects": [
+        "Anti-inflammatory",
+        "Antioxidant",
+        "Anticancer (research)"
+      ],
+      "medical_uses": [
+        "Osteoarthritis",
+        "Inflammatory conditions",
+        "GI disorders"
+      ],
+      "interactions": [
+        "Anticoagulants",
+        "Chemotherapy drugs"
+      ],
+      "category": "anti_inflammatory",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_15",
+      "name": "Allium sativum",
+      "common_name": "Garlic",
+      "active_compounds": [
+        "Allicin",
+        "Ajoene",
+        "S-allyl cysteine"
+      ],
+      "effects": [
+        "Antimicrobial",
+        "Antiplatelet",
+        "Lipid-lowering"
+      ],
+      "medical_uses": [
+        "Hypercholesterolemia",
+        "Hypertension",
+        "Infections"
+      ],
+      "interactions": [
+        "Anticoagulants",
+        "HIV protease inhibitors",
+        "CYP2E1"
+      ],
+      "category": "antimicrobial",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_16",
+      "name": "Echinacea purpurea",
+      "common_name": "Echinacea",
+      "active_compounds": [
+        "Alkamides",
+        "Polysaccharides",
+        "Chicoric acid"
+      ],
+      "effects": [
+        "Immunostimulant",
+        "Anti-inflammatory"
+      ],
+      "medical_uses": [
+        "Common cold prevention/treatment",
+        "Wound healing"
+      ],
+      "interactions": [
+        "Immunosuppressants",
+        "CYP3A4 substrates"
+      ],
+      "category": "immunostimulant",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_17",
+      "name": "Silybum marianum",
+      "common_name": "Milk Thistle",
+      "active_compounds": [
+        "Silymarin (silybin)"
+      ],
+      "effects": [
+        "Hepatoprotective",
+        "Antioxidant",
+        "Anti-inflammatory"
+      ],
+      "medical_uses": [
+        "Liver disorders",
+        "Hepatotoxicity prevention"
+      ],
+      "interactions": [
+        "CYP2C9 substrates",
+        "UGT substrates"
+      ],
+      "category": "hepatoprotective",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_18",
+      "name": "Zingiber officinale",
+      "common_name": "Ginger",
+      "active_compounds": [
+        "Gingerols",
+        "Shogaols"
+      ],
+      "effects": [
+        "Antiemetic",
+        "Anti-inflammatory",
+        "Carminative"
+      ],
+      "medical_uses": [
+        "Nausea (pregnancy, chemotherapy)",
+        "Motion sickness",
+        "Osteoarthritis"
+      ],
+      "interactions": [
+        "Anticoagulants",
+        "Antidiabetic drugs"
+      ],
+      "category": "antiemetic",
+      "source": "extended_herbal_database"
+    },
+    {
+      "id": "herb_19",
+      "name": "Glycyrrhiza glabra",
+      "common_name": "Licorice",
+      "active_compounds": [
+        "Glycyrrhizin",
+        "Glabridin"
+      ],
+      "effects": [
+        "Anti-inflammatory",
+        "Expectorant",
+        "Mineralocorticoid-like"
+      ],
+      "medical_uses": [
+        "Peptic ulcers",
+        "Upper respiratory infections",
+        "Adrenal insufficiency"
+      ],
+      "interactions": [
+        "Diuretics",
+        "Antihypertensives",
+        "Corticosteroids (hypokalemia!)"
+      ],
+      "category": "anti_inflammatory",
+      "source": "extended_herbal_database"
+    }
+  ],
+  "count": 19,
+  "source": "Extended Herbal Medicine Database"
+}

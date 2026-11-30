@@ -1,0 +1,9 @@
+
+{
+  "name": "ChemLab AI Studio",
+  "description": "Profesjonalne studio chemiczne z analizą multimodalną i generowaniem raportów naukowych.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

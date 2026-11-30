@@ -1,0 +1,1136 @@
+{
+  "compounds": [
+    {
+      "id": "pubchem_15227511",
+      "cid": 15227511,
+      "name": "AL-LAD",
+      "category": "Research_Psychedelic",
+      "formula": "C22H27N3O",
+      "molecularWeight": "349.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_44457783",
+      "cid": 44457783,
+      "name": "ETH-LAD",
+      "category": "Research_Psychedelic",
+      "formula": "C21H27N3O",
+      "molecularWeight": "337.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_44457803",
+      "cid": 44457803,
+      "name": "PRO-LAD",
+      "category": "Research_Psychedelic",
+      "formula": "C22H29N3O",
+      "molecularWeight": "351.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_71301249",
+      "cid": 71301249,
+      "name": "LSZ",
+      "category": "Research_Psychedelic",
+      "formula": "C21H25N3O",
+      "molecularWeight": "335.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_199507",
+      "cid": 199507,
+      "name": "LSM-775",
+      "category": "Research_Psychedelic",
+      "formula": "C20H23N3O2",
+      "molecularWeight": "337.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_21786582",
+      "cid": 21786582,
+      "name": "4-HO-MET",
+      "category": "Research_Psychedelic",
+      "formula": "C13H18N2O",
+      "molecularWeight": "218.29",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_15429212",
+      "cid": 15429212,
+      "name": "4-AcO-DMT",
+      "category": "Research_Psychedelic",
+      "formula": "C14H18N2O2",
+      "molecularWeight": "246.30",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10082683",
+      "cid": 10082683,
+      "name": "4-HO-MiPT",
+      "category": "Research_Psychedelic",
+      "formula": "C14H20N2O",
+      "molecularWeight": "232.32",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_21854225",
+      "cid": 21854225,
+      "name": "4-HO-DiPT",
+      "category": "Research_Psychedelic",
+      "formula": "C16H24N2O",
+      "molecularWeight": "260.37",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_21854223",
+      "cid": 21854223,
+      "name": "4-HO-DPT",
+      "category": "Research_Psychedelic",
+      "formula": "C16H24N2O",
+      "molecularWeight": "260.37",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_1832",
+      "cid": 1832,
+      "name": "5-MeO-DMT",
+      "category": "Research_Psychedelic",
+      "formula": "C13H18N2O",
+      "molecularWeight": "218.29",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2763156",
+      "cid": 2763156,
+      "name": "5-MeO-MiPT",
+      "category": "Research_Psychedelic",
+      "formula": "C15H22N2O",
+      "molecularWeight": "246.35",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_151182",
+      "cid": 151182,
+      "name": "5-MeO-DiPT",
+      "category": "Research_Psychedelic",
+      "formula": "C17H26N2O",
+      "molecularWeight": "274.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_14011047",
+      "cid": 14011047,
+      "name": "5-MeO-DPT",
+      "category": "Research_Psychedelic",
+      "formula": "C17H26N2O",
+      "molecularWeight": "274.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_50878551",
+      "cid": 50878551,
+      "name": "5-MeO-DALT",
+      "category": "Research_Psychedelic",
+      "formula": "C17H22N2O",
+      "molecularWeight": "270.37",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_26903",
+      "cid": 26903,
+      "name": "DiPT",
+      "category": "Research_Psychedelic",
+      "formula": "C16H24N2",
+      "molecularWeight": "244.37",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_29935323",
+      "cid": 29935323,
+      "name": "MiPT",
+      "category": "Research_Psychedelic",
+      "formula": "C14H20N2",
+      "molecularWeight": "216.32",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6137",
+      "cid": 6137,
+      "name": "MET",
+      "category": "Research_Psychedelic",
+      "formula": "C5H11NO2S",
+      "molecularWeight": "149.21",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6088",
+      "cid": 6088,
+      "name": "methyltryptamine",
+      "category": "Research_Psychedelic",
+      "formula": "C11H14N2",
+      "molecularWeight": "174.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6092",
+      "cid": 6092,
+      "name": "ethyltryptamine",
+      "category": "Research_Psychedelic",
+      "formula": "C12H16N2",
+      "molecularWeight": "188.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_8367",
+      "cid": 8367,
+      "name": "alpha-ethyltryptamine",
+      "category": "Research_Psychedelic",
+      "formula": "C12H16N2",
+      "molecularWeight": "188.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9794343",
+      "cid": 9794343,
+      "name": "6-APB",
+      "category": "Research_Empathogen",
+      "formula": "C11H13NO",
+      "molecularWeight": "175.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9837232",
+      "cid": 9837232,
+      "name": "5-APB",
+      "category": "Research_Empathogen",
+      "formula": "C11H13NO",
+      "molecularWeight": "175.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10130546",
+      "cid": 10130546,
+      "name": "4-APB",
+      "category": "Research_Empathogen",
+      "formula": "C11H13NO",
+      "molecularWeight": "175.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_102336592",
+      "cid": 102336592,
+      "name": "5-MAPB",
+      "category": "Research_Empathogen",
+      "formula": "C12H15NO",
+      "molecularWeight": "189.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_122202866",
+      "cid": 122202866,
+      "name": "6-MAPB",
+      "category": "Research_Empathogen",
+      "formula": "C12H15NO",
+      "molecularWeight": "189.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_102336590",
+      "cid": 102336590,
+      "name": "5-EAPB",
+      "category": "Research_Empathogen",
+      "formula": "C13H17NO",
+      "molecularWeight": "203.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_102336591",
+      "cid": 102336591,
+      "name": "6-EAPB",
+      "category": "Research_Empathogen",
+      "formula": "C13H17NO",
+      "molecularWeight": "203.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_125558",
+      "cid": 125558,
+      "name": "MDAI",
+      "category": "Research_Empathogen",
+      "formula": "C10H11NO2",
+      "molecularWeight": "177.20",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_131575",
+      "cid": 131575,
+      "name": "MMAI",
+      "category": "Research_Empathogen",
+      "formula": "C11H15NO",
+      "molecularWeight": "177.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_36483",
+      "cid": 36483,
+      "name": "MDAT",
+      "category": "Research_Empathogen",
+      "formula": "C11H13NO2",
+      "molecularWeight": "191.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_7767",
+      "cid": 7767,
+      "name": "MDEA",
+      "category": "Research_Empathogen",
+      "formula": "C5H13NO2",
+      "molecularWeight": "119.16",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_124844",
+      "cid": 124844,
+      "name": "MBDB",
+      "category": "Research_Empathogen",
+      "formula": "C12H17NO2",
+      "molecularWeight": "207.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_129870",
+      "cid": 129870,
+      "name": "BDB",
+      "category": "Research_Empathogen",
+      "formula": "C11H15NO2",
+      "molecularWeight": "193.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_45789647",
+      "cid": 45789647,
+      "name": "methylone",
+      "category": "Research_Empathogen",
+      "formula": "C11H13NO3",
+      "molecularWeight": "207.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_56843046",
+      "cid": 56843046,
+      "name": "butylone",
+      "category": "Research_Empathogen",
+      "formula": "C12H15NO3",
+      "molecularWeight": "221.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_57252245",
+      "cid": 57252245,
+      "name": "ethylone",
+      "category": "Research_Empathogen",
+      "formula": "C12H15NO3",
+      "molecularWeight": "221.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_60208608",
+      "cid": 60208608,
+      "name": "pentylone",
+      "category": "Research_Empathogen",
+      "formula": "C13H17NO3",
+      "molecularWeight": "235.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_57360686",
+      "cid": 57360686,
+      "name": "eutylone",
+      "category": "Research_Empathogen",
+      "formula": "C13H17NO3",
+      "molecularWeight": "235.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_54673723",
+      "cid": 54673723,
+      "name": "3-FPM",
+      "category": "Research_Stimulant",
+      "formula": "C11H14FNO",
+      "molecularWeight": "195.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_43350789",
+      "cid": 43350789,
+      "name": "4-FPM",
+      "category": "Research_Stimulant",
+      "formula": "C11H14FNO",
+      "molecularWeight": "195.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_24257263",
+      "cid": 24257263,
+      "name": "2-FMA",
+      "category": "Research_Stimulant",
+      "formula": "C10H14FN",
+      "molecularWeight": "167.22",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_58216164",
+      "cid": 58216164,
+      "name": "3-FMA",
+      "category": "Research_Stimulant",
+      "formula": "C10H14FN",
+      "molecularWeight": "167.22",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11745017",
+      "cid": 11745017,
+      "name": "4-FMA",
+      "category": "Research_Stimulant",
+      "formula": "C10H14FN",
+      "molecularWeight": "167.22",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_121531",
+      "cid": 121531,
+      "name": "2-FA",
+      "category": "Research_Stimulant",
+      "formula": "C9H12FN",
+      "molecularWeight": "153.20",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_121501",
+      "cid": 121501,
+      "name": "3-FA",
+      "category": "Research_Stimulant",
+      "formula": "C9H12FN",
+      "molecularWeight": "153.20",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9986",
+      "cid": 9986,
+      "name": "4-FA",
+      "category": "Research_Stimulant",
+      "formula": "C9H12FN",
+      "molecularWeight": "153.20",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_20027466",
+      "cid": 20027466,
+      "name": "2-FEA",
+      "category": "Research_Stimulant",
+      "formula": "C11H16FN",
+      "molecularWeight": "181.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_57458869",
+      "cid": 57458869,
+      "name": "3-FEA",
+      "category": "Research_Stimulant",
+      "formula": "C11H16FN",
+      "molecularWeight": "181.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_18352720",
+      "cid": 18352720,
+      "name": "4-FEA",
+      "category": "Research_Stimulant",
+      "formula": "C11H16FN",
+      "molecularWeight": "181.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_134822125",
+      "cid": 134822125,
+      "name": "hexen",
+      "category": "Research_Stimulant",
+      "formula": "C14H21NO",
+      "molecularWeight": "219.32",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_102107923",
+      "cid": 102107923,
+      "name": "alpha-PHP",
+      "category": "Research_Stimulant",
+      "formula": "C16H23NO",
+      "molecularWeight": "245.36",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11148955",
+      "cid": 11148955,
+      "name": "alpha-PVP",
+      "category": "Research_Stimulant",
+      "formula": "C15H21NO",
+      "molecularWeight": "231.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_119057580",
+      "cid": 119057580,
+      "name": "MDPHP",
+      "category": "Research_Stimulant",
+      "formula": "C17H23NO3",
+      "molecularWeight": "289.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_20111961",
+      "cid": 20111961,
+      "name": "MDPV",
+      "category": "Research_Stimulant",
+      "formula": "C16H21NO3",
+      "molecularWeight": "275.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_14373",
+      "cid": 14373,
+      "name": "pyrovalerone",
+      "category": "Research_Stimulant",
+      "formula": "C16H23NO",
+      "molecularWeight": "245.36",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_14592",
+      "cid": 14592,
+      "name": "prolintane",
+      "category": "Research_Stimulant",
+      "formula": "C15H23N",
+      "molecularWeight": "217.35",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_71741532",
+      "cid": 71741532,
+      "name": "3-MMC",
+      "category": "Research_Stimulant",
+      "formula": "C11H15NO",
+      "molecularWeight": "177.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_45266826",
+      "cid": 45266826,
+      "name": "4-MMC",
+      "category": "Research_Stimulant",
+      "formula": "C11H15NO",
+      "molecularWeight": "177.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_50999285",
+      "cid": 50999285,
+      "name": "3-CMC",
+      "category": "Research_Stimulant",
+      "formula": "C10H12ClNO",
+      "molecularWeight": "197.66",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_82100418",
+      "cid": 82100418,
+      "name": "4-CMC",
+      "category": "Research_Stimulant",
+      "formula": "C10H12ClNO",
+      "molecularWeight": "197.66",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_57501499",
+      "cid": 57501499,
+      "name": "pentedrone",
+      "category": "Research_Stimulant",
+      "formula": "C12H17NO",
+      "molecularWeight": "191.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3307",
+      "cid": 3307,
+      "name": "etizolam",
+      "category": "Research_Depressant",
+      "formula": "C17H15ClN4S",
+      "molecularWeight": "342.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_12317881",
+      "cid": 12317881,
+      "name": "clonazolam",
+      "category": "Research_Depressant",
+      "formula": "C17H12ClN5O2",
+      "molecularWeight": "353.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10359044",
+      "cid": 10359044,
+      "name": "flualprazolam",
+      "category": "Research_Depressant",
+      "formula": "C17H12ClFN4",
+      "molecularWeight": "326.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_21930924",
+      "cid": 21930924,
+      "name": "flubromazolam",
+      "category": "Research_Depressant",
+      "formula": "C17H12BrFN4",
+      "molecularWeight": "371.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_137700379",
+      "cid": 137700379,
+      "name": "flunitrazolam",
+      "category": "Research_Depressant",
+      "formula": "C17H12FN5O2",
+      "molecularWeight": "337.31",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4540",
+      "cid": 4540,
+      "name": "norfludiazepam",
+      "category": "Research_Depressant",
+      "formula": "C15H10ClFN2O",
+      "molecularWeight": "288.70",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_76168",
+      "cid": 76168,
+      "name": "diclazepam",
+      "category": "Research_Depressant",
+      "formula": "C16H12Cl2N2O",
+      "molecularWeight": "319.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3033985",
+      "cid": 3033985,
+      "name": "meclonazepam",
+      "category": "Research_Depressant",
+      "formula": "C16H12ClN3O3",
+      "molecularWeight": "329.74",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3058221",
+      "cid": 3058221,
+      "name": "nifoxipam",
+      "category": "Research_Depressant",
+      "formula": "C15H10FN3O4",
+      "molecularWeight": "315.26",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_12562546",
+      "cid": 12562546,
+      "name": "bromazolam",
+      "category": "Research_Depressant",
+      "formula": "C17H13BrN4",
+      "molecularWeight": "353.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_12434325",
+      "cid": 12434325,
+      "name": "metizolam",
+      "category": "Research_Depressant",
+      "formula": "C16H13ClN4S",
+      "molecularWeight": "328.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_827322",
+      "cid": 827322,
+      "name": "deschloroetizolam",
+      "category": "Research_Depressant",
+      "formula": "C17H16N4S",
+      "molecularWeight": "308.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_20317278",
+      "cid": 20317278,
+      "name": "nitrazolam",
+      "category": "Research_Depressant",
+      "formula": "C17H13N5O2",
+      "molecularWeight": "319.32",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10413",
+      "cid": 10413,
+      "name": "GHB",
+      "category": "Research_Depressant",
+      "formula": "C4H8O3",
+      "molecularWeight": "104.10",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_7302",
+      "cid": 7302,
+      "name": "GBL",
+      "category": "Research_Depressant",
+      "formula": "C4H6O2",
+      "molecularWeight": "86.09",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_8064",
+      "cid": 8064,
+      "name": "1,4-butanediol",
+      "category": "Research_Depressant",
+      "formula": "C4H10O2",
+      "molecularWeight": "90.12",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_14113",
+      "cid": 14113,
+      "name": "phenibut",
+      "category": "Research_Depressant",
+      "formula": "C10H13NO2",
+      "molecularWeight": "179.22",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2284",
+      "cid": 2284,
+      "name": "baclofen",
+      "category": "Research_Depressant",
+      "formula": "C10H12ClNO2",
+      "molecularWeight": "213.66",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_130310079",
+      "cid": 130310079,
+      "name": "danavorexton",
+      "category": "Novel_Therapeutic",
+      "formula": "C21H32N2O5S",
+      "molecularWeight": "424.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_86278359",
+      "cid": 86278359,
+      "name": "seltorexant",
+      "category": "Novel_Therapeutic",
+      "formula": "C21H22FN7O",
+      "molecularWeight": "407.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_25128145",
+      "cid": 25128145,
+      "name": "filorexant",
+      "category": "Novel_Therapeutic",
+      "formula": "C24H25FN4O2",
+      "molecularWeight": "420.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_169492940",
+      "cid": 169492940,
+      "name": "TAK-994",
+      "category": "Novel_Therapeutic",
+      "formula": "C22H27F3N2O5S",
+      "molecularWeight": "488.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_154617563",
+      "cid": 154617563,
+      "name": "TAK-861",
+      "category": "Novel_Therapeutic",
+      "formula": "C23H25F5N2O4S",
+      "molecularWeight": "520.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_86290953",
+      "cid": 86290953,
+      "name": "LY3154207",
+      "category": "Novel_Therapeutic",
+      "formula": "C24H29Cl2NO3",
+      "molecularWeight": "450.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_15983287",
+      "cid": 15983287,
+      "name": "LY03005",
+      "category": "Novel_Therapeutic",
+      "formula": "C24H31NO3",
+      "molecularWeight": "381.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_68254185",
+      "cid": 68254185,
+      "name": "JNJ-54861911",
+      "category": "Novel_Therapeutic",
+      "formula": "C18H14FN5OS",
+      "molecularWeight": "367.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_90111638",
+      "cid": 90111638,
+      "name": "BPN14770",
+      "category": "Novel_Therapeutic",
+      "formula": "C21H15ClF3NO2",
+      "molecularWeight": "405.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_155259577",
+      "cid": 155259577,
+      "name": "BI-425809",
+      "category": "Novel_Therapeutic",
+      "formula": "C20H18F6N2O5S",
+      "molecularWeight": "512.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11338749",
+      "cid": 11338749,
+      "name": "T-817MA",
+      "category": "Novel_Therapeutic",
+      "formula": "C20H25NO6S",
+      "molecularWeight": "407.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_12219623",
+      "cid": 12219623,
+      "name": "CTP-692",
+      "category": "Novel_Therapeutic",
+      "formula": "C3H7NO3",
+      "molecularWeight": "106.10",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_25052519",
+      "cid": 25052519,
+      "name": "AVP-786",
+      "category": "Novel_Therapeutic",
+      "formula": "C18H25NO",
+      "molecularWeight": "277.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11978813",
+      "cid": 11978813,
+      "name": "OPC-34712",
+      "category": "Novel_Therapeutic",
+      "formula": "C25H27N3O2S",
+      "molecularWeight": "433.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_67116280",
+      "cid": 67116280,
+      "name": "MIN-202",
+      "category": "Novel_Therapeutic",
+      "formula": "C21H22FN7O",
+      "molecularWeight": "407.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_46913817",
+      "cid": 46913817,
+      "name": "ASP2905",
+      "category": "Novel_Therapeutic",
+      "formula": "C20H17FN8",
+      "molecularWeight": "388.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_53495160",
+      "cid": 53495160,
+      "name": "GS-5759",
+      "category": "Novel_Therapeutic",
+      "formula": "C47H42N6O8S",
+      "molecularWeight": "850.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_441278",
+      "cid": 441278,
+      "name": "pentazocine",
+      "category": "Sigma_Modulator",
+      "formula": "C19H27NO",
+      "molecularWeight": "285.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5360696",
+      "cid": 5360696,
+      "name": "dextromethorphan",
+      "category": "Sigma_Modulator",
+      "formula": "C18H25NO",
+      "molecularWeight": "271.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3821",
+      "cid": 3821,
+      "name": "ketamine",
+      "category": "Sigma_Modulator",
+      "formula": "C13H16ClNO",
+      "molecularWeight": "237.72",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9417",
+      "cid": 9417,
+      "name": "opipramol",
+      "category": "Sigma_Modulator",
+      "formula": "C23H29N3O",
+      "molecularWeight": "363.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5324346",
+      "cid": 5324346,
+      "name": "fluvoxamine",
+      "category": "Sigma_Modulator",
+      "formula": "C15H21F3N2O2",
+      "molecularWeight": "318.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_68617",
+      "cid": 68617,
+      "name": "sertraline",
+      "category": "Sigma_Modulator",
+      "formula": "C17H17Cl2N",
+      "molecularWeight": "306.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3559",
+      "cid": 3559,
+      "name": "haloperidol",
+      "category": "Sigma_Modulator",
+      "formula": "C21H23ClFNO2",
+      "molecularWeight": "375.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_53389",
+      "cid": 53389,
+      "name": "rimcazole",
+      "category": "Sigma_Modulator",
+      "formula": "C21H27N3",
+      "molecularWeight": "321.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_188914",
+      "cid": 188914,
+      "name": "BD-1047",
+      "category": "Sigma_Modulator",
+      "formula": "C13H20Cl2N2",
+      "molecularWeight": "275.21",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_574780",
+      "cid": 574780,
+      "name": "BD-1063",
+      "category": "Sigma_Modulator",
+      "formula": "C13H18Cl2N2",
+      "molecularWeight": "273.20",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_126402",
+      "cid": 126402,
+      "name": "PRE-084",
+      "category": "Sigma_Modulator",
+      "formula": "C19H27NO3",
+      "molecularWeight": "317.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9954941",
+      "cid": 9954941,
+      "name": "SA4503",
+      "category": "Sigma_Modulator",
+      "formula": "C23H34Cl2N2O2",
+      "molecularWeight": "441.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9907323",
+      "cid": 9907323,
+      "name": "cutamesine",
+      "category": "Sigma_Modulator",
+      "formula": "C23H32N2O2",
+      "molecularWeight": "368.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9882189",
+      "cid": 9882189,
+      "name": "ANAVEX2-73",
+      "category": "Sigma_Modulator",
+      "formula": "C19H23NO",
+      "molecularWeight": "281.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9795739",
+      "cid": 9795739,
+      "name": "pridopidine",
+      "category": "Sigma_Modulator",
+      "formula": "C15H23NO2S",
+      "molecularWeight": "281.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9799284",
+      "cid": 9799284,
+      "name": "roluperidone",
+      "category": "Sigma_Modulator",
+      "formula": "C22H23FN2O2",
+      "molecularWeight": "366.4",
+      "smiles": "",
+      "source": "PubChem"
+    }
+  ],
+  "count": 113,
+  "source": "PubChem"
+}

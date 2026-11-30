@@ -1,0 +1,9 @@
+flask
+flask-cors
+rdkit
+pandas
+duckdb
+sentence-transformers
+faiss-cpu
+numpy
+scikit-learn

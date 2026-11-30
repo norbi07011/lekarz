@@ -1,0 +1,346 @@
+6. Krystalizacja
+Mirosław Tupaj
+6.1
+Wprowadzenie
+Zmianę stanu skupienia z ciekłego w stały nazywamy krzepnięciem.
+Zmianie tej towarzyszy tworzenie się struktur krystalicznych, cha-
+rakteryzujących się uporządkowaniem dalekiego zasięgu cząsteczek
+(regularne uporządkowanie atomów na dużych odległościach – wielo-
+krotnie większych od rozmiarów atomów) lub struktur amorficznych,
+gdzie występują tylko lokalne obszary o regularnym uporządkowaniu
+atomów – nazywa się to uporządkowaniem bliskiego zasięgu (rys. 6.1).
+Natomiast proces powstawania ciał stałych, najczęściej z fazy ciekłej
+(sporadycznie z gazowej), charakteryzujących się budową krystaliczną,
+nazywamy krystalizacją. Zachodzi ona w określonych warunkach
+ciśnienia i temperatury. Jest to proces samorzutny i stosuje się wiele
+różnych metod celem uzyskania krystalizacji. Na przykład poprzez
+schłodzenie cieczy, sublimację gazów (przejście gazów w stan stały
+z pominięciem stanu pośredniego jakim jest ciecz), odparowanie roz-
+puszczalników, czy reakcja strącania.
+Definicja 6.1 — Krystalizacja. Jest to proces powstawania ciał sta-
+łych z fazy ciekłej lub gazowej. Najczęściej procesowi temu ulegają
+ciecze (w określonych warunkach ciśnienia i temperatury). Przy-
+kładem krystalizacji jest tworzenie się kamieni szlachetnych i złóż
+88
+Rozdział 6. Krystalizacja
+minerałów, takich jak szmaragd, szafir, rubin itd.
+W zależności od metody krystalizacji i zastosowanych parametrów
+procesu, możliwe jest uzyskanie różnych odmian polimorficznych/a-
+lotropowych danej substancji, różniących się właściwościami fizyko-
+chemicznymi, wynikającymi ze zdolności do przegrupowania swoich
+atomów i tworzenia odmiennych sieci krystalograficznych.
+a
+b
+Rysunek 6.1: Schemat struktury krystalicznej (a) i amorficznej (b)
+Definicja 6.2 — Polimorfizm. Zjawisko występowania różnych od-
+mian krystalograficznych tej samej substancji chemicznej. Wystę-
+puje ono wtedy, gdy ta sama substancja może występować w dwóch
+lub nawet kilku formach krystalicznych.
+Definicja 6.3 — Alotropia. Zjawisko występowania w tym samym sta-
+nie skupienia różnych odmian tego samego pierwiastka chemicznego,
+różniących się właściwościami fizycznymi i chemicznymi. Odmiany
+alotropowe pierwiastka mogą różnić się między sobą strukturą kry-
+staliczną lub liczbą atomów w cząsteczce. Alotropia jest szczególnym
+przypadkiem polimorfizmu, czyli różnopostaciowości substancji.
+Przykładem takich substancji są żelazo, nikiel, kobalt, wolfram,
+tytan, wapń, lit, mangan, w których występuje kilka odmian alotropo-
+wych. Najwięcej odmian alotropowych ma węgiel i są to grafit, diament,
+grafen, fullereny, nanorurki węglowe oraz cyklokarbon, który w postaci
+stałej został opracowany w 2019 roku.
+Najprostszą i powszechnie stosowaną metodą krystalizacji jest obni-
+żanie temperatury cieczy. Aby proces krystalizacji miał miejsce, musi
+być spełniony warunek: temperatura danej substancji musi być niższa
+od jej temperatury krzepnięcia.
+A więc substancje nieposiadające
+budowy krystalicznej (gazy i ciecze) w wyniku obniżania temperatury
+6.1 Wprowadzenie
+89
+zmieniają swój stan skupienia w stały, o charakterystycznej budowie
+krystalicznej. Naturalne procesy krystalizacji zachodzą w przyrodzie
+cały czas i są nieodłączną częścią naszego życia. Przykładami tego
+zjawiska są płatki śniegu, tworzące się naturalne minerały czy chociażby
+krystalizacja miodu. Znajomość procesu krystalizacji jest szeroko wyko-
+rzystywana w licznych obszarach działalności człowieka. Między innymi
+w procesach wytwarzania nowych materiałów (nanomateriały, kompo-
+zyty, gazary), biologii i medycynie (odlewy protez, wirusy w postaci
+krystalicznej), w przemyśle elektroniczno-informatycznym (kryształy
+półprzewodników), spożywczym (krystalizacja cukru, soli kuchennej,
+masła kakaowego, zamrażanie żywności), farmaceutycznym (oczyszcza-
+nie produktów za pomocą procesu krystalizacji), a w takich technikach
+wytwarzania jak odlewnictwo, spawalnictwo oraz przy wytwarzaniu
+warstw ochronnych, stanowi ich podstawę (rys. 6.2).
+Rysunek 6.2: Obszary działalności człowieka wykorzystujące znajomość
+procesu krystalizacji
+Proces krystalizacji jest dosyć skomplikowany, ponieważ wiele zja-
+wisk fizycznych przebiega równocześnie, a procesy zachodzące na po-
+wierzchni styku cieczy z fazą stałą (froncie krystalizacji) są rozpatry-
+wane w skali atomowej. Faza ciekła (ciecz) cechuje się dużą ruchliwo-
+ścią atomów i ma większą energię wewnętrzną niż faza stała. Metale
+po roztopieniu rozszerzają się o 3-5%, a ich przejście w stan ciekły
+powoduje częściowe rozerwanie połączeń między atomami. Cechą cha-
+rakterystyczną ciekłych metali jest bliski porządek ułożenia atomów,
+a kryształów – daleki porządek ich ułożenia. Ciekłe metale nie wyka-
+zują sprężystości postaci i mają przeważnie większą objętość właściwą
+niż metale. Efektem przejścia ciekłego metalu w stan stały jest wystę-
+pujący przy krzepnięciu skurcz, w zakresie od 1 do 5%. Na rysunku
+6.3 przedstawiono modelowe ułożenie atomów w cieczy i w fazie stałej.
+90
+Rozdział 6. Krystalizacja
+Rysunek 6.3: Modelowe ułożenie atomów w cieczy i w fazie stałej
+6.2
+Przemiana fazowa
+Przemiana ciekłego metalu w stan stały, w zależności od zastosowanej
+szybkości chłodzenia, może odbywać się na dwa sposoby. Stosując małe
+wartości szybkości chłodzenia, uzyskuje się ciało stałe o strukturze
+krystalicznej, a więc ich atomy charakteryzują się uporządkowaniem
+dalekiego zasięgu. Stosując bardzo duże wartości prędkości chłodzenia
+możliwe jest uzyskanie postaci amorficznej metali i ich stopów, gdzie
+atomy charakteryzują się uporządkowaniem bliskiego zasięgu. Takie
+metale i ich stopy o postaci amorficznej, nazywa się szkłami meta-
+licznymi. Każdy stan skupienia (gazowy, ciekły i stały) jest trwały
+dla danego pierwiastka metalicznego w określonych zakresach wartości
+temperatury i ciśnienia (rys. 6.4).
+Rysunek 6.4: Schematyczne przedstawienie trwałości stanu skupienia
+pierwiastka metalicznego w zależności od ciśnienia i temperatury
+6.2 Przemiana fazowa
+91
+W przypadku czystych metali, krystalizacja zachodzi w stałej tem-
+peraturze. Jeśli chodzi o stopy, to proces krystalizacji przebiega w za-
+kresie temperatur likwidus (krzywa początku krystalizacji) – solidus
+(krzywa końca krystalizacji). W przypadku materiałów amorficznych
+nie obserwuje się na krzywej chłodzenia przystanków temperaturo-
+wych. Przykładowe krzywe chłodzenia dla czystych metali, stopów
+oraz materiałów amorficznych, przedstawiono na rysunku 6.5.
+Rysunek 6.5: Przykładowe krzywe chłodzenia dla czystych metali,
+stopów oraz materiałów amorficznych
+Składniki stopowe najczęściej różnią się temperaturą krzepnięcia
+i mogą podwyższać lub obniżać temperaturę krzepnięcia odlewu. Na
+rysunku 6.6 przedstawiono wykres równowagi fazowej układu dwuskład-
+nikowego o całkowitej rozpuszczalności składników A i B, w którym
+składnik B obniża temperaturę krzepnięcia stopu a kryształy będą
+pojawiać się w cieczy w zakresie temperatur likwidus-solidus. Po ochło-
+dzeniu stopu poniżej temperatury solidus, cała objętość stopu będzie
+w stanie stałym.
+Krzywe chłodzenia, przedstawione na rysunku 6.5, mają charakter
+teoretyczny i nie odzwierciedlają rzeczywistego przebiegu krystaliza-
+cji. W czasie nieskończenie wolnego chłodzenia cieczy metalicznej
+w temperaturze krystalizacji, odpowiadającej temperaturze równo-
+wagowej przemiany TR, występuje przystanek temperatury. Jest to
+efekt wydzielania się utajonego ciepła krystalizacji, uniemożliwiają-
+cego dalsze obniżanie temperatury (rys. 6.7a). Następuje ona dopiero
+po całkowitym zakrzepnięciu metalu. W rzeczywistych warunkach,
+przy dosyć znacznej szybkości chłodzenia, występuje tzw. przechło-
+dzenie.
+Krzepnięcie metalu rozpoczyna się w temperaturze o ∆T
+niższej od równowagowej temperatury przemiany TR. Przy nieznacz-
+92
+Rozdział 6. Krystalizacja
+Rysunek 6.6: Układ równowagi fazowej składników A i B o nieograni-
+czonej rozpuszczalności
+nym przechłodzeniu (małej szybkości chłodzenia), wydzielające się
+ciepło krystalizacji podnosi temperaturę krystalizacji metalu do równo-
+wagowej temperatury przemiany TR, w której występuje przystanek
+temperatury (rys. 6.7b). Przy dużym przechłodzeniu (dużej szybkości
+chłodzenia), przystanek temperatury występuje w temperaturze niższej
+od równowagowej temperatury przemiany TR (rys. 6.7c).
+a
+b
+c
+Rysunek 6.7: Schemat budowy: a) monokryształu, b) polikryształu z
+tego samego materiału
+6.3
+Zarodkowanie kryształów
+Przebieg krystalizacji opisują dwa procesy, które obejmują zarodko-
+wanie (nukleacja) i wzrost kryształów. Proces zarodkowania określa
+się jako proces stochastyczny (jest to funkcja zależna od czasu, któ-
+6.3 Zarodkowanie kryształów
+93
+rej wartości w każdym momencie czasowym są zmiennymi losowymi),
+w trakcie którego w cieczy pojawiają się tzw. klastery, składające się
+z różnej ilości atomów (rys. 6.8). Jednak nie wszystkie klastery są
+zarodkami krystalizacji. Aby klaster stał się zarodkiem, na którym bę-
+dzie wzrastał kryształ, jego promień musi przekroczyć wielkość zwaną
+promieniem krytycznym.
+Rysunek 6.8: Przykłady klasterów pojawiających się w cieczy
+Zarodkowanie może być homogeniczne (jednorodne) lub heteroge-
+niczne (niejednorodne).
+Przy zarodkowaniu homogenicznym zarodek powstaje z ato-
+mów tej samej substancji i prawdopodobieństwo jego powstania jest
+jednakowe w dowolnym miejscu układu. Taki mechanizm zarodkowa-
+nia może występować tylko w idealnie czystych fazach ciekłych, bez
+kontaktu powierzchni ciał stałych.
+Przy zarodkowaniu heterogenicznym zarodek krystalizacji po-
+wstaje na powierzchniach nierozpuszczonych w cieczy cząstek faz sta-
+łych (np. zanieczyszczenia). Takie cząstki nazywa się inicjatorami
+krystalizacji i zjawisko to powszechnie stosuje się w procesach meta-
+lurgicznych. Im więcej zarodków krystalizacji pojawi się w określonej
+objętości cieczy, tym więcej powstanie drobnych kryształów. W przy-
+padku krystalizacji metali i ich stopów, czym bardziej rozdrobniona
+mikrostruktura, tym wyższe będą ich właściwości mechaniczne. Na
+rysunku 6.9 schematycznie przedstawiono proces zarodkowania homo-
+genicznego oraz heterogenicznego.
+94
+Rozdział 6. Krystalizacja
+a
+b
+Rysunek 6.9: Schematyczne przedstawienie procesu zarodkowania ho-
+mogenicznego (a) oraz heterogenicznego (b)
+6.4
+Wzrost kryształów jako proces atomowy
+Proces topienia odbywa się wskutek odrywania od powierzchni krysz-
+tału jego atomów i przechodzenia ich do fazy ciekłej. Natomiast proces
+krystalizacji polega na przejściu atomów z cieczy i trwałym przyłą-
+czeniu do powierzchni kryształu, czyli frontu krystalizacji. Łatwość
+przyłączenia atomów danego pierwiastka do frontu lub oderwanie od
+niego zależy od topografii frontu krystalizacji, którego charakter może
+mieć przebieg atomowo szorstki lub atomowo gładki.
+a
+b
+Rysunek 6.10: Front krystalizacji atomowo szorstki (a) i atomowo
+gładki (b)
+Front atomowo szorstki charakteryzuje się nierównomierną po-
+wierzchnią. Przejście od cieczy do kryształu obejmuje kilka warstw
+atomowych n o średnicy da. W tym obszarze stopień uporządkowa-
+nia atomów powiększa się w miarę zbliżania do wnętrza kryształu,
+6.4 Wzrost kryształów jako proces atomowy
+95
+w którym wszystkie atomy znajdują się w jego sieci krystalograficznej.
+Z kolei front atomowo gładki charakteryzuje się gładką powierzchnią ze
+skokowym przejściem od fazy ciekłej do stałej. Na rysunku 6.10 schema-
+tycznie przedstawiono front krystalizacji atomowo szorstki i atomowo
+gładki.
+a
+b
+Rysunek 6.11: Schematyczne przedstawienie kształtu kryształu ściano-
+wego (a) oraz nieścianowego (b)
+a
+b
+Rysunek 6.12: Kryształ ścianowy węglika (Mo,Fe)6C (a) oraz kryształ
+nieścianowy (tzw. dendryt) czterobromku węgla (b)
+W zależności od charakteru przebiegu frontu krystalizacji (jego
+topografii), powstają kryształy ścianowe oraz nieścianowe (rys. 6.11).
+Kryształy ścianowe są ograniczone płaskimi powierzchniami i zawsze
+krystalizują z atomowo gładkim frontem krystalizacji.
+Natomiast
+kryształy nieścianowe krystalizują z atomowo szorstkim frontem kry-
+stalizacji a ich kontur jest ograniczony powierzchniami zaokrąglonymi.
+96
+Rozdział 6. Krystalizacja
+Na rysunku 6.12 przedstawiono przykłady kryształu ścianowego i nie-
+ścianowego.
+6.5
+Krystalizacja obj ˛eto´sciowa i kierunkowa
+Proces krystalizacji, w zależności od warunków odprowadzania ciepła,
+może przebiegać objętościowo lub kierunkowo.
+Definicja 6.4 — Krystalizacja obj˛eto´sciowa (endogeniczna). Cha-
+rakteryzuje się pojawiającymi się kryształami w objętości cieczy,
+które tworzą nieciągły front krystalizacji. Ciepło z frontu krystaliza-
+cji odprowadzane jest do otoczenia przez ciecz. Kryształy wzrastają
+w różnych kierunkach, mniej lub bardziej równomiernie. Ich wzrost
+zostaje zakończony, gdy zetkną się ze sobą oraz gdy ciecz wypeł-
+niająca przestrzenie między nimi zostanie wyczerpana. Powstające
+kryształy nazywamy równoosiowymi.
+Na rysunku 6.13 schematycznie przedstawiono proces krystalizacji
+objętościowej.
+Rysunek 6.13: Schematyczne przedstawianie krystalizacji objętościowej
+stopu
+Definicja 6.5 — Krystalizacja kierunkowa (egzogeniczna). Polega
+na stopniowym przemieszczaniu się ciągłego frontu krystalizacji
+poprzez krystalizującą ciecz. Kryształy wzrastają od powierzchni
+podłoża (np. od ścianki formy odlewniczej) ku środkowi. W tym
+przypadku ciepło z frontu krystalizacji odprowadzane jest do otocze-
+nia przez powstające kryształy i materiał podłoża (ściankę formy).
+Takie procesy realizowane są poprzez np. zastosowanie urządzeń do
+ciągłego chłodzenia (ciągłe przemieszczanie się frontu krystalizacji)
+lub tzw. ochładzalników. Przy zastosowaniu tej metody krystali-
+6.6 Monokrystalizacja
+97
+zacji otrzymuje się wydłużone kryształy, zwane kolumnowymi lub
+słupkowymi oraz monokryształy.
+Na rysunku 6.14 schematycznie przedstawiono proces krystalizacji
+kierunkowej.
+Rysunek 6.14: Schematyczne przedstawianie krystalizacji kierunkowej
+stopu
+6.6
+Monokrystalizacja
+Większość metali i stopów, z których wytwarzane są części maszyn
+z wykorzystaniem klasycznych technik wytwarzania, mają budowę poli-
+krystaliczną. Idealny pojedynczy kryształ (monokryształ) ma strukturę
+powtarzającą się okresowo w całej swojej objętości. Polikrystaliczny
+materiał składa się z wielu pojedynczych monokryształów, przylegają-
+cych do siebie w sposób przypadkowy. Każdy monokryształ wzrasta
+z jednego zarodka krystalizacji. Obszary krystaliczne, które nazywamy
+ziarnami, przedzielone są od siebie tzw. granicami ziaren, czyli obsza-
+rami, w których brakuje uporządkowania (struktura krystaliczna jest
+zaburzona). Schemat budowy monokryształu oraz polikryształy tego
+samego materiału, przedstawiono na rysunku 6.15.
+Pomimo, że każdy kryształ charakteryzuje się właściwościami anizo-
+tropowymi (w zależności od kierunku krystalograficznego, jego właści-
+wości będą różne), to w wyniku przypadkowego ich ułożenia, cały ma-
+teriał polikrystaliczny charakteryzuje się właściwościami izotropowymi
+(w przybliżeniu jednakowymi, niezależnie od kierunku ich badania).
+Jednak w przypadku pracy w warunkach jednoosiowego rozciągania, np.
+98
+Rozdział 6. Krystalizacja
+a
+b
+Rysunek 6.15: Schemat budowy: a) monokryształu, b) polikryształu
+z tego samego materiału
+odlewy łopatek turbin w silnikach lotniczych, od materiałów wymagane
+są dobre właściwości w kierunku działania obciążenia. Takie wyma-
+gania spełniają monokryształy. Wynika to z faktu, że monokryształy
+charakteryzują się właściwościami anizotropowymi, czyli w zależności
+od kierunku krystalograficznego, jego właściwości będą różne.
+Monokrystalizacja polega na „hodowaniu” jednego zarodka krysta-
+lizacji o określonej orientacji krystalograficznej i jego wzroście (rys.
+6.16a) lub poprzez odpowiednią konstrukcję spiralnego kanału, w któ-
+rym stopniowo eliminowane są ziarna równoosiowe, aż do wzrostu tylko
+jednego ziarna o wymaganej orientacji krystalograficznej (rys. 6.16b),
+otrzymując monokryształ łopatki lotniczej (rys. 6.16c).
+a
+b
+c
+Rysunek 6.16: Schemat „hodowania” monokryształu z jednego zarodka
+(b), z wielu zarodków (b), monokryształ łopatki lotniczej (c)
+6.6 Monokrystalizacja
+99
+Ponieważ wyhodowanie monokryształu wymaga zapewnienia ściśle
+określonych warunków technologicznych, do ich wytwarzania stosuje
+się specjalistyczne urządzenia. Zapewniają one pełną kontrolę nad
+procesem krystalizacji kierunkowej monokryształu. Na rysunku 6.17
+schematycznie przedstawiono sposób otrzymywania monokrystalicz-
+nych odlewów łopatek turbinowych silników lotniczych. Wykonaną
+formę odlewniczą łopatki (forma jest ceramiczna) umieszcza się w piecu
+grzewczym i mocuje do podstawy pręta wyciągowego. Następnie formę
+wypełnia się ciekłym metalem i uruchamia urządzenie wyciągowe, prze-
+mieszczające formę odlewniczą z ciekłym metalem z pieca grzewczego
+do chłodnicy. W spiralnym kanale powstają ziarna równoosiowe, które
+są stopniowo eliminowane, aż do wzrostu tylko jednego ziarna. Na
+uzyskanym taką metodą zarodku, w sposób ciągły krystalizuje ciekły
+metal. Po zakończeniu krystalizacji, ceramiczna forma odlewnicza jest
+rozbijana, spiralne przewężenie obcinane i otrzymuje się odlew łopatki
+lotniczej w postaci monokryształu.
+Rysunek 6.17: Schemat otrzymywania monokrystalicznej łopatki tur-
+binowej silnika lotniczego
+100
+Rozdział 6. Krystalizacja
+6.7
+Jak w warunkach domowych wyhodowa´c krysz-
+tał?
+´Cwiczenie 6.1 Do metalowego naczynia wlej trzy szklanki wody,
+którą następnie należy zagotować. Do gotującej się wody dodaj sól
+kuchenną, mieszając roztwór. Sól dodawaj do momentu, kiedy prze-
+stanie rozpuszczać się w wodzie. Będzie to oznaczało, że roztwór jest
+nasycony. Następnie gorący roztwór przelej do słoika o pojemności
+około 1 litra. Do słoika z roztworem włóż nitkę, najlepiej włochatą,
+bawełnianą, tak aby sięgała jego dna. Drugi koniec nitki zamocuj
+na przetyczce położonej na górze słoika (rys. 6.18). Całość odłóż
+w takie miejsce, gdzie nie będzie możliwości poruszania naczynia
+(np. parapet). Po kilku dniach na nitce powinny pojawić się małe
+kryształki soli. Jeśli eksperyment powtórzymy drugi raz z użyciem
+nitki z wykrystalizowanym, najładniejszym kryształem soli, posłuży
+on jako zarodek krystalizacji. W ten sposób będziemy w stanie
+wyhodować większy kryształ soli.
+Rysunek 6.18: Schemat przygotowania eksperymentu, celem wyho-
+dowania kryształów soli w warunkach domowych
+■

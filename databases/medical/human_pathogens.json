@@ -1,0 +1,566 @@
+{
+  "pathogens": [
+    {
+      "nameLatin": "Staphylococcus aureus",
+      "namePL": "Gronkowiec z\u0142ocisty",
+      "type": "bacteria",
+      "taxId": "1280",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Streptococcus pyogenes",
+      "namePL": "Paciorkowiec ropotw\u00f3rczy",
+      "type": "bacteria",
+      "taxId": "1314",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Streptococcus pneumoniae",
+      "namePL": "Pneumokok",
+      "type": "bacteria",
+      "taxId": "1313",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Escherichia coli",
+      "namePL": "Pa\u0142eczka okr\u0119\u017cnicy",
+      "type": "bacteria",
+      "taxId": "562",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Salmonella enterica",
+      "namePL": "Salmonella",
+      "type": "bacteria",
+      "taxId": "28901",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Helicobacter pylori",
+      "namePL": "Helicobacter",
+      "type": "bacteria",
+      "taxId": "210",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Mycobacterium tuberculosis",
+      "namePL": "Pr\u0105tek gru\u017alicy",
+      "type": "bacteria",
+      "taxId": "1773",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Clostridioides difficile",
+      "namePL": "C. difficile",
+      "type": "bacteria",
+      "taxId": "1496",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Klebsiella pneumoniae",
+      "namePL": "Klebsiella",
+      "type": "bacteria",
+      "taxId": "573",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Pseudomonas aeruginosa",
+      "namePL": "Pa\u0142eczka ropy b\u0142\u0119kitnej",
+      "type": "bacteria",
+      "taxId": "287",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Neisseria gonorrhoeae",
+      "namePL": "Dwoinka rze\u017c\u0105czki",
+      "type": "bacteria",
+      "taxId": "485",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Neisseria meningitidis",
+      "namePL": "Meningokok",
+      "type": "bacteria",
+      "taxId": "487",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Haemophilus influenzae",
+      "namePL": "Haemophilus",
+      "type": "bacteria",
+      "taxId": "727",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Bordetella pertussis",
+      "namePL": "Pa\u0142eczka krztu\u015bca",
+      "type": "bacteria",
+      "taxId": "520",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Borrelia burgdorferi",
+      "namePL": "Borrelia",
+      "type": "bacteria",
+      "taxId": "139",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Treponema pallidum",
+      "namePL": "Kr\u0119tek blady",
+      "type": "bacteria",
+      "taxId": "160",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Chlamydia trachomatis",
+      "namePL": "Chlamydia",
+      "type": "bacteria",
+      "taxId": "813",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Legionella pneumophila",
+      "namePL": "Legionella",
+      "type": "bacteria",
+      "taxId": "446",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Listeria monocytogenes",
+      "namePL": "Listeria",
+      "type": "bacteria",
+      "taxId": "1639",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Campylobacter jejuni",
+      "namePL": "Campylobacter",
+      "type": "bacteria",
+      "taxId": "197",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Vibrio cholerae",
+      "namePL": "Przecinkowiec cholery",
+      "type": "bacteria",
+      "taxId": "666",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Yersinia pestis",
+      "namePL": "Pa\u0142eczka d\u017cumy",
+      "type": "bacteria",
+      "taxId": "632",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Bacillus anthracis",
+      "namePL": "Laseczka w\u0105glika",
+      "type": "bacteria",
+      "taxId": "1392",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Corynebacterium diphtheriae",
+      "namePL": "Maczugowiec b\u0142onicy",
+      "type": "bacteria",
+      "taxId": "1717",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Enterococcus faecalis",
+      "namePL": "Enterococcus",
+      "type": "bacteria",
+      "taxId": "1351",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Acinetobacter baumannii",
+      "namePL": "Acinetobacter",
+      "type": "bacteria",
+      "taxId": "470",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Proteus mirabilis",
+      "namePL": "Proteus",
+      "type": "bacteria",
+      "taxId": "584",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Serratia marcescens",
+      "namePL": "Serratia",
+      "type": "bacteria",
+      "taxId": "615",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Shigella dysenteriae",
+      "namePL": "Shigella",
+      "type": "bacteria",
+      "taxId": "622",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "SARS-CoV-2",
+      "namePL": "Koronawirus COVID-19",
+      "type": "virus",
+      "taxId": "2697049",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Influenza A virus",
+      "namePL": "Wirus grypy A",
+      "type": "virus",
+      "taxId": "11320",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Influenza B virus",
+      "namePL": "Wirus grypy B",
+      "type": "virus",
+      "taxId": "11520",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Human immunodeficiency virus 1",
+      "namePL": "HIV-1",
+      "type": "virus",
+      "taxId": "11676",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Hepatitis B virus",
+      "namePL": "Wirus zapalenia w\u0105troby B",
+      "type": "virus",
+      "taxId": "10407",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Hepatitis C virus",
+      "namePL": "Wirus zapalenia w\u0105troby C",
+      "type": "virus",
+      "taxId": "3052230",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Human papillomavirus",
+      "namePL": "Wirus brodawczaka ludzkiego",
+      "type": "virus",
+      "taxId": "10566",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Herpes simplex virus 1",
+      "namePL": "Wirus opryszczki HSV-1",
+      "type": "virus",
+      "taxId": "10298",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Herpes simplex virus 2",
+      "namePL": "Wirus opryszczki HSV-2",
+      "type": "virus",
+      "taxId": "10310",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Varicella-zoster virus",
+      "namePL": "Wirus ospy wietrznej",
+      "type": "virus",
+      "taxId": "10335",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Epstein-Barr virus",
+      "namePL": "Wirus Epsteina-Barr",
+      "type": "virus",
+      "taxId": "10376",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Cytomegalovirus",
+      "namePL": "Cytomegalowirus",
+      "type": "virus",
+      "taxId": "10358",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Respiratory syncytial virus",
+      "namePL": "RSV",
+      "type": "virus",
+      "taxId": "12814",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Measles morbillivirus",
+      "namePL": "Wirus odry",
+      "type": "virus",
+      "taxId": "11234",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Mumps orthorubulavirus",
+      "namePL": "Wirus \u015bwinki",
+      "type": "virus",
+      "taxId": "2560602",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Rubella virus",
+      "namePL": "Wirus r\u00f3\u017cyczki",
+      "type": "virus",
+      "taxId": "11041",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Rabies lyssavirus",
+      "namePL": "Wirus w\u015bcieklizny",
+      "type": "virus",
+      "taxId": "11292",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Dengue virus",
+      "namePL": "Wirus dengi",
+      "type": "virus",
+      "taxId": "12637",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Zika virus",
+      "namePL": "Wirus Zika",
+      "type": "virus",
+      "taxId": "64320",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Yellow fever virus",
+      "namePL": "Wirus \u017c\u00f3\u0142tej gor\u0105czki",
+      "type": "virus",
+      "taxId": "11089",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Ebola virus",
+      "namePL": "Wirus Ebola",
+      "type": "virus",
+      "taxId": "1570291",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Norovirus",
+      "namePL": "Norowirus",
+      "type": "virus",
+      "taxId": "142786",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Rotavirus",
+      "namePL": "Rotawirus",
+      "type": "virus",
+      "taxId": "10912",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Adenovirus",
+      "namePL": "Adenowirus",
+      "type": "virus",
+      "taxId": "10535",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Rhinovirus",
+      "namePL": "Rinowirus",
+      "type": "virus",
+      "taxId": "12059",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Poliovirus",
+      "namePL": "Wirus polio",
+      "type": "virus",
+      "taxId": "138950",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Candida albicans",
+      "namePL": "Candida",
+      "type": "fungus",
+      "taxId": "5476",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Candida auris",
+      "namePL": "Candida auris",
+      "type": "fungus",
+      "taxId": "498019",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Aspergillus fumigatus",
+      "namePL": "Aspergillus",
+      "type": "fungus",
+      "taxId": "746128",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Cryptococcus neoformans",
+      "namePL": "Cryptococcus",
+      "type": "fungus",
+      "taxId": "5207",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Pneumocystis jirovecii",
+      "namePL": "Pneumocystis",
+      "type": "fungus",
+      "taxId": "42068",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Histoplasma capsulatum",
+      "namePL": "Histoplasma",
+      "type": "fungus",
+      "taxId": "5037",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Coccidioides immitis",
+      "namePL": "Coccidioides",
+      "type": "fungus",
+      "taxId": "5501",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Blastomyces dermatitidis",
+      "namePL": "Blastomyces",
+      "type": "fungus",
+      "taxId": "5039",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Trichophyton rubrum",
+      "namePL": "Trichophyton",
+      "type": "fungus",
+      "taxId": "5551",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Microsporum canis",
+      "namePL": "Microsporum",
+      "type": "fungus",
+      "taxId": "63405",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Malassezia furfur",
+      "namePL": "Malassezia",
+      "type": "fungus",
+      "taxId": "55194",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Plasmodium falciparum",
+      "namePL": "Zarodziec malarii",
+      "type": "parasite",
+      "taxId": "5833",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Plasmodium vivax",
+      "namePL": "Zarodziec malarii",
+      "type": "parasite",
+      "taxId": "5855",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Toxoplasma gondii",
+      "namePL": "Toxoplasma",
+      "type": "parasite",
+      "taxId": "5811",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Giardia lamblia",
+      "namePL": "Lamblia",
+      "type": "parasite",
+      "taxId": "5741",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Entamoeba histolytica",
+      "namePL": "Pe\u0142zak czerwonki",
+      "type": "parasite",
+      "taxId": "5759",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Cryptosporidium parvum",
+      "namePL": "Cryptosporidium",
+      "type": "parasite",
+      "taxId": "5807",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Trichomonas vaginalis",
+      "namePL": "Rz\u0119sistek pochwowy",
+      "type": "parasite",
+      "taxId": "5722",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Leishmania donovani",
+      "namePL": "Leishmania",
+      "type": "parasite",
+      "taxId": "5661",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Trypanosoma cruzi",
+      "namePL": "Trypanosoma",
+      "type": "parasite",
+      "taxId": "5693",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Schistosoma mansoni",
+      "namePL": "Przywra krwi",
+      "type": "parasite",
+      "taxId": "6183",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Ascaris lumbricoides",
+      "namePL": "Glista ludzka",
+      "type": "parasite",
+      "taxId": "6252",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Enterobius vermicularis",
+      "namePL": "Owsik",
+      "type": "parasite",
+      "taxId": "51028",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Taenia solium",
+      "namePL": "Tasiemiec uzbrojony",
+      "type": "parasite",
+      "taxId": "6204",
+      "source": "NCBI Taxonomy"
+    },
+    {
+      "nameLatin": "Echinococcus granulosus",
+      "namePL": "B\u0105blowiec",
+      "type": "parasite",
+      "taxId": "6210",
+      "source": "NCBI Taxonomy"
+    }
+  ],
+  "count": 80,
+  "source": "NCBI + Manual"
+}

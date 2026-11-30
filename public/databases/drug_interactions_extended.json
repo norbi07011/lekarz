@@ -1,0 +1,326 @@
+{
+  "interactions": [
+    {
+      "id": "interaction_1",
+      "drug1": "Opioids (all)",
+      "drug2": "Benzodiazepines",
+      "severity": "CONTRAINDICATED",
+      "effect": "Respiratory depression, death",
+      "mechanism": "Additive CNS depression",
+      "category": "opioid",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_2",
+      "drug1": "Opioids (all)",
+      "drug2": "Alcohol",
+      "severity": "CONTRAINDICATED",
+      "effect": "Respiratory depression, death",
+      "mechanism": "Additive CNS depression",
+      "category": "opioid",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_3",
+      "drug1": "Opioids",
+      "drug2": "MAOIs",
+      "severity": "CONTRAINDICATED",
+      "effect": "Serotonin syndrome, hyperpyrexia",
+      "mechanism": "Serotonergic excess (meperidine, tramadol)",
+      "category": "opioid",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_4",
+      "drug1": "Methadone",
+      "drug2": "CYP3A4 inhibitors",
+      "severity": "Major",
+      "effect": "QT prolongation, opioid toxicity",
+      "mechanism": "Increased methadone levels",
+      "category": "opioid",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_5",
+      "drug1": "Codeine",
+      "drug2": "CYP2D6 inhibitors (fluoxetine)",
+      "severity": "Major",
+      "effect": "Reduced analgesia",
+      "mechanism": "Blocked conversion to morphine",
+      "category": "opioid",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_6",
+      "drug1": "Codeine",
+      "drug2": "CYP2D6 ultra-rapid metabolizers",
+      "severity": "Major",
+      "effect": "Opioid toxicity, death in children",
+      "mechanism": "Excessive morphine production",
+      "category": "opioid",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_7",
+      "drug1": "Benzodiazepines",
+      "drug2": "Opioids",
+      "severity": "CONTRAINDICATED",
+      "effect": "Respiratory depression",
+      "mechanism": "Additive CNS depression",
+      "category": "benzodiazepine",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_8",
+      "drug1": "Alprazolam/Midazolam",
+      "drug2": "CYP3A4 inhibitors (ketoconazole)",
+      "severity": "Major",
+      "effect": "Excessive sedation",
+      "mechanism": "Increased benzodiazepine levels",
+      "category": "benzodiazepine",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_9",
+      "drug1": "Benzodiazepines",
+      "drug2": "Rifampin",
+      "severity": "Major",
+      "effect": "Reduced efficacy, withdrawal",
+      "mechanism": "CYP3A4 induction",
+      "category": "benzodiazepine",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_10",
+      "drug1": "SSRIs",
+      "drug2": "MAOIs",
+      "severity": "CONTRAINDICATED",
+      "effect": "Serotonin syndrome (fatal)",
+      "mechanism": "Serotonin excess",
+      "category": "antidepressant",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_11",
+      "drug1": "SSRIs",
+      "drug2": "Tramadol",
+      "severity": "Major",
+      "effect": "Serotonin syndrome, seizures",
+      "mechanism": "Serotonergic + seizure threshold",
+      "category": "antidepressant",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_12",
+      "drug1": "SSRIs",
+      "drug2": "Triptans",
+      "severity": "Major",
+      "effect": "Serotonin syndrome",
+      "mechanism": "Serotonergic excess",
+      "category": "antidepressant",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_13",
+      "drug1": "Fluoxetine/Paroxetine",
+      "drug2": "CYP2D6 substrates",
+      "severity": "Major",
+      "effect": "Increased toxicity of substrate",
+      "mechanism": "CYP2D6 inhibition",
+      "category": "antidepressant",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_14",
+      "drug1": "Bupropion",
+      "drug2": "MAOIs",
+      "severity": "CONTRAINDICATED",
+      "effect": "Hypertensive crisis",
+      "mechanism": "Increased catecholamines",
+      "category": "antidepressant",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_15",
+      "drug1": "QT-prolonging antipsychotics",
+      "drug2": "Other QT drugs",
+      "severity": "Major",
+      "effect": "Torsades de pointes",
+      "mechanism": "Additive QT prolongation",
+      "category": "antipsychotic",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_16",
+      "drug1": "Clozapine",
+      "drug2": "CYP1A2 inhibitors (fluvoxamine)",
+      "severity": "Major",
+      "effect": "Clozapine toxicity, seizures",
+      "mechanism": "Increased clozapine levels",
+      "category": "antipsychotic",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_17",
+      "drug1": "Clozapine",
+      "drug2": "Smoking cessation",
+      "severity": "Major",
+      "effect": "Clozapine toxicity",
+      "mechanism": "CYP1A2 no longer induced",
+      "category": "antipsychotic",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_18",
+      "drug1": "Amphetamines",
+      "drug2": "MAOIs",
+      "severity": "CONTRAINDICATED",
+      "effect": "Hypertensive crisis, death",
+      "mechanism": "Catecholamine release + blocked breakdown",
+      "category": "stimulant",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_19",
+      "drug1": "MDMA",
+      "drug2": "SSRIs",
+      "severity": "Major",
+      "effect": "Serotonin syndrome OR reduced MDMA effect",
+      "mechanism": "SERT competition",
+      "category": "stimulant",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_20",
+      "drug1": "Cocaine",
+      "drug2": "Beta-blockers",
+      "severity": "Major",
+      "effect": "Unopposed alpha stimulation, hypertension",
+      "mechanism": "Beta blockade + alpha agonism",
+      "category": "stimulant",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_21",
+      "drug1": "Cannabis/THC",
+      "drug2": "CNS depressants",
+      "severity": "Moderate",
+      "effect": "Enhanced sedation, impairment",
+      "mechanism": "Additive CNS depression",
+      "category": "cannabis",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_22",
+      "drug1": "CBD",
+      "drug2": "CYP2C19 substrates (clobazam)",
+      "severity": "Major",
+      "effect": "Increased substrate levels",
+      "mechanism": "CYP2C19 inhibition",
+      "category": "cannabis",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_23",
+      "drug1": "Cannabis",
+      "drug2": "Warfarin",
+      "severity": "Major",
+      "effect": "Increased INR, bleeding",
+      "mechanism": "CYP inhibition",
+      "category": "cannabis",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_24",
+      "drug1": "Alcohol",
+      "drug2": "Metronidazole",
+      "severity": "Major",
+      "effect": "Disulfiram-like reaction",
+      "mechanism": "ALDH inhibition",
+      "category": "alcohol",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_25",
+      "drug1": "Alcohol",
+      "drug2": "Acetaminophen (chronic)",
+      "severity": "Major",
+      "effect": "Hepatotoxicity",
+      "mechanism": "CYP2E1 induction \u2192 more NAPQI",
+      "category": "alcohol",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_26",
+      "drug1": "Alcohol",
+      "drug2": "Benzodiazepines",
+      "severity": "Major",
+      "effect": "Respiratory depression",
+      "mechanism": "Additive GABA potentiation",
+      "category": "alcohol",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_27",
+      "drug1": "Fluoroquinolones",
+      "drug2": "NSAIDs",
+      "severity": "Major",
+      "effect": "Seizures",
+      "mechanism": "Additive seizure threshold lowering",
+      "category": "antibiotic",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_28",
+      "drug1": "Macrolides",
+      "drug2": "QT-prolonging drugs",
+      "severity": "Major",
+      "effect": "Torsades de pointes",
+      "mechanism": "Additive QT prolongation",
+      "category": "antibiotic",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_29",
+      "drug1": "Rifampin",
+      "drug2": "Almost everything",
+      "severity": "Major",
+      "effect": "Reduced efficacy of co-administered drugs",
+      "mechanism": "Potent CYP3A4/PXR inducer",
+      "category": "antibiotic",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_30",
+      "drug1": "Warfarin",
+      "drug2": "NSAIDs",
+      "severity": "Major",
+      "effect": "Bleeding",
+      "mechanism": "Platelet inhibition + anticoagulation",
+      "category": "cardiovascular",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_31",
+      "drug1": "Digoxin",
+      "drug2": "Amiodarone",
+      "severity": "Major",
+      "effect": "Digoxin toxicity",
+      "mechanism": "P-gp inhibition, reduced clearance",
+      "category": "cardiovascular",
+      "source": "extended_drug_interactions"
+    },
+    {
+      "id": "interaction_32",
+      "drug1": "Statins",
+      "drug2": "CYP3A4 inhibitors",
+      "severity": "Major",
+      "effect": "Myopathy, rhabdomyolysis",
+      "mechanism": "Increased statin levels",
+      "category": "cardiovascular",
+      "source": "extended_drug_interactions"
+    }
+  ],
+  "count": 32,
+  "source": "Extended Drug Interactions Database"
+}

@@ -1,0 +1,313 @@
+{
+  "version": "1.0",
+  "source": "Wyekstrahowano z PDF-ów: 6cw-krystalizacja.pdf, MONOGRAFIA_05_2021.pdf",
+  "last_updated": "2026-01-21",
+  
+  "crystallization_basics": {
+    "definition": "Krystalizacja to wydzielenie się fazy stałej przy krzepnięciu substancji z roztworu lub stopu. Opiera się na różnicy rozpuszczalności substancji w danym rozpuszczalniku w różnych temperaturach.",
+    
+    "principle": "Substancja musi rozpuszczać się dobrze na gorąco i źle na zimno. Roztwór musi być przesycony aby zaczęły tworzyć się zarodki krystalizacyjne.",
+    
+    "purity_indicator": "Temperatura topnienia - substancje czyste mają ściśle określoną temp. topnienia, zanieczyszczone topią się w szerokim zakresie temperatury."
+  },
+  
+  "solvent_selection": {
+    "main_rule": "Similia similibus solvuntur - Podobne rozpuszcza się w podobnym. Substancje polarne w rozpuszczalnikach polarnych, niepolarne w niepolarnych.",
+    
+    "requirements": [
+      "Nie może reagować chemicznie z oczyszczaną substancją",
+      "Powinien dobrze rozpuszczać substancję na gorąco, źle na zimno",
+      "Różnica rozpuszczalności substancji i zanieczyszczeń powinna być jak największa",
+      "Powinien mieć niską temperaturę wrzenia i być łatwy do usunięcia z kryształów"
+    ],
+    
+    "polarity_order": {
+      "description": "Rozpuszczalniki od najbardziej lipofilnych (niepolarnych) do hydrofilnych (polarnych)",
+      "order": [
+        "eter naftowy (najbardziej niepolarny)",
+        "heksan",
+        "cykloheksan",
+        "benzen, toluen, ksylen",
+        "dwusiarczek węgla",
+        "czterochlorek węgla",
+        "chloroform",
+        "chlorek metylenu",
+        "eter",
+        "cykloheksanon",
+        "aceton, metyloetyloketon",
+        "octan etylu",
+        "etanol",
+        "metanol",
+        "kwas octowy lodowaty",
+        "kwas mrówkowy",
+        "woda (najbardziej polarny)"
+      ],
+      "note": "Rozpuszczalniki w środku szeregu rozpuszczają największą ilość związków organicznych"
+    },
+    
+    "common_solvents": [
+      "aceton",
+      "eter etylowy",
+      "chloroform",
+      "metanol",
+      "etanol",
+      "czterochlorek węgla",
+      "octan etylu",
+      "benzen",
+      "eter naftowy",
+      "woda"
+    ],
+    
+    "boiling_point_rule": "W grupie rozpuszczalników o podobnym charakterze, większą zdolność rozpuszczania ma rozpuszczalnik o wyższej temperaturze wrzenia (np. propanol > etanol > metanol)"
+  },
+  
+  "crystallization_factors": {
+    "promoting_crystallization": [
+      {
+        "factor": "Powierzchnia",
+        "effect": "Na płaszczyznach granicznych (ściany naczynia, powierzchnia cieczy) krystalizacja następuje szybciej"
+      },
+      {
+        "factor": "Skrobanie i tarcie",
+        "effect": "Skrobanie wewnętrznej ściany naczynia pręcikiem o ostrej krawędzi - najczęstszy sposób wywoływania krystalizacji"
+      },
+      {
+        "factor": "Mieszanie i wytrząsanie",
+        "effect": "Często wywołują krystalizację lub ją przyspieszają"
+      },
+      {
+        "factor": "Ruchliwość cieczy",
+        "effect": "Lepiej krystalizują rzadkie i ruchliwe ciecze niż gęste"
+      },
+      {
+        "factor": "Szczepienie",
+        "effect": "Wprowadzenie małej ilości substancji krystalizującej do roztworu przesyconego prawie zawsze powoduje krystalizację"
+      },
+      {
+        "factor": "Działanie rozpuszczalników",
+        "effect": "Dla substancji w postaci oleju - podziałać rozpuszczalnikiem który wyekstrahuje zanieczyszczenia hamujące krystalizację"
+      },
+      {
+        "factor": "Ciśnienie",
+        "effect": "Zwiększenie ciśnienia zwiększa prędkość powstawania ośrodków krystalizacyjnych"
+      },
+      {
+        "factor": "Ultradźwięki",
+        "effect": "Zwiększają ilość ośrodków krystalicznych w roztworach przechłodzonych"
+      },
+      {
+        "factor": "Czas",
+        "effect": "Bardzo ważny czynnik - konieczna jest cierpliwość"
+      }
+    ],
+    
+    "if_crystallization_fails": [
+      "Potarcie szklaną bagietką o ściankę naczynia (efekt szczepienia)",
+      "Dodanie zarodka krystalizacyjnego",
+      "Odparowanie nadmiaru rozpuszczalnika",
+      "Schłodzenie roztworu w mieszaninie lodu z solą",
+      "Dodanie kilku kawałków stałego dwutlenku węgla",
+      "Dodanie rozpuszczalnika w którym związek ma mniejszą rozpuszczalność",
+      "Pozostawienie w lodówce na dłuższy czas"
+    ]
+  },
+  
+  "crystal_size_factors": {
+    "small_crystals_cause": [
+      "Szybkie studzenie",
+      "Energiczne mieszanie",
+      "Mały ciężar cząsteczkowy substancji"
+    ],
+    "large_crystals_cause": [
+      "Powolne studzenie",
+      "Mała liczba zarodków",
+      "Spokojne warunki"
+    ],
+    "optimal": "Dąży się do otrzymania kryształów średniej wielkości - są stosunkowo najczystsze"
+  },
+  
+  "procedure_steps": {
+    "step1_preparation": {
+      "name": "Przygotowanie roztworu nasyconego",
+      "instructions": [
+        "Odważyć substancję na wadze laboratoryjnej",
+        "Wsypać do kolby, dodać kawałki porcelanki (zapobiega gwałtownemu wrzeniu)",
+        "Dodać obliczoną ilość rozpuszczalnika",
+        "Roztwory wodne - ogrzewać na siatce azbestowej",
+        "Roztwory w rozpuszczalnikach organicznych - tylko na łaźniach, najlepiej elektrycznych",
+        "Dla substancji lotnych - użyć chłodnicy zwrotnej",
+        "Mieszać przez poruszanie kolbą ruchem wirowym",
+        "Utrzymywać łagodne wrzenie aż do zupełnego rozpuszczenia",
+        "Jeśli część substancji nie rozpuszczalna - dodać kilka cm³ rozpuszczalnika"
+      ]
+    },
+    "step2_purification": {
+      "name": "Usuwanie zanieczyszczeń",
+      "instructions": [
+        "Jeśli roztwór mętny - przesączyć na gorąco przez sączek karbowany",
+        "Dodać węgiel aktywny (ok. 0.1% w stosunku do cieczy) do CHŁODNEGO roztworu",
+        "UWAGA: Dodanie węgla do gorącego roztworu powoduje silne pienienie!",
+        "Ogrzewać przez 5-20 minut",
+        "Przesączyć gorąco - gorące roztwory sączyć szybko!"
+      ]
+    },
+    "step3_crystallization": {
+      "name": "Wykrystalizowanie substancji",
+      "instructions": [
+        "Pozostawić do ochłodzenia samorzutnego (wolne chłodzenie = duże kryształy)",
+        "Lub ochłodzić aktywnie (szybkie chłodzenie = drobne kryształy)",
+        "Można przyspieszyć przez szczepienie lub pocieranie ścianek",
+        "Po wykrystalizowaniu pozostawić w spokoju - wzrost kryształów trwa",
+        "Dla zwiększenia wydajności - wstawić do kąpieli wodnej z lodem"
+      ]
+    },
+    "step4_filtration": {
+      "name": "Oddzielanie kryształów",
+      "instructions": [
+        "Sączyć pod zmniejszonym ciśnieniem (lejek Buchnera)",
+        "Substancje trudno rozpuszczalne - odsączać natychmiast",
+        "Substancje łatwo rozpuszczalne - odczekać 12-24 godziny",
+        "Roztwór przed sączeniem musi być chłodniejszy od temperatury pokojowej",
+        "Po odessaniu roztworu - ubić kryształy łopatką"
+      ]
+    },
+    "step5_washing": {
+      "name": "Przemywanie kryształów",
+      "instructions": [
+        "Najlepiej użyć nasyconego roztworu czystej substancji",
+        "Lub czysty rozpuszczalnik który usuwa ług pokrystaliczny ale nie rozpuszcza substancji",
+        "Odłączyć próżnię, nalać rozpuszczalnik na kryształy",
+        "Ostrożnie mieszać łopatką",
+        "Podłączyć próżnię i odsączyć",
+        "Dwukrotne przemywanie zazwyczaj wystarcza"
+      ]
+    },
+    "step6_drying": {
+      "name": "Suszenie produktu",
+      "instructions": [
+        "Dla lotnych rozpuszczalników - przepuszczać powietrze przez warstwę kryształów",
+        "Substancje odporne na wilgoć - suszyć na powietrzu lub w suszarce (temp. niższa niż temp. topnienia!)",
+        "Substancje wrażliwe na wilgoć - suszyć w eksykatorze z odpowiednim środkiem osuszającym"
+      ],
+      "drying_agents": {
+        "for_water": ["chlorek wapniowy bezwodny", "żel krzemionkowy", "tlenek wapniowy", "wodorotlenek potasowy", "kwas siarkowy stężony", "pięciotlenek fosforu"],
+        "for_basic_substances": ["CaO", "KOH"],
+        "for_acidic_substances": ["H2SO4", "P2O5", "CaCl2"],
+        "for_alcohols": "chlorek wapniowy",
+        "for_ether": "kwas siarkowy",
+        "for_hydrocarbons": "parafina"
+      }
+    }
+  },
+  
+  "yield_calculation": {
+    "formula": "Uzysk (%) = (masa_produktu / masa_teoretyczna) × 100",
+    "factors_reducing_yield": [
+      "Rozpuszczalność substancji w zimnym rozpuszczalniku (pozostaje w ługu)",
+      "Straty przy sączeniu i przemywaniu",
+      "Straty przy suszeniu",
+      "Wielokrotna krystalizacja (każda obniża uzysk)"
+    ],
+    "typical_losses": {
+      "in_mother_liquor": "Główna strata - substancja rozpuszczona w zimnym ługu pokrystalicznym",
+      "mechanical": "Straty przy przenoszeniu, sączeniu, przemywaniu"
+    }
+  },
+  
+  "quality_indicators": {
+    "color": {
+      "white": "Substancja czysta, prawidłowy proces",
+      "off_white": "Drobne zanieczyszczenia lub lekkie utlenienie",
+      "yellow": {
+        "causes": [
+          "Zanieczyszczenia organiczne",
+          "Produkty uboczne reakcji",
+          "Utlenienie",
+          "Obecność związków aromatycznych"
+        ],
+        "solution": "Dodać węgiel aktywny i ponownie krystalizować"
+      },
+      "brown": {
+        "causes": [
+          "Za wysoka temperatura procesu",
+          "Termiczny rozkład substancji",
+          "Długi czas w wysokiej temperaturze",
+          "Karamelizacja (dla cukrów)"
+        ],
+        "solution": "Obniżyć temperaturę, skrócić czas ogrzewania"
+      }
+    },
+    "consistency": {
+      "powder": "Szybkie chłodzenie, dużo zarodków - drobny proszek",
+      "small_crystals": "Umiarkowane warunki - małe kryształy",
+      "large_crystals": "Wolne chłodzenie, mało zarodków - duże, czyste kryształy",
+      "gel": "Za dużo rozpuszczalnika lub substancja koloidalna",
+      "solid_mass": "Za mało rozpuszczalnika, krystalizacja z zagęszczonego roztworu",
+      "oily": "Substancja nie chce krystalizować - wymaga szczepienia lub zmiany rozpuszczalnika"
+    },
+    "melting_point": {
+      "sharp": "Czysta substancja - topnieje w wąskim zakresie (0.5-1°C)",
+      "broad": "Zanieczyszczona substancja - topnieje w szerokim zakresie (>2°C)",
+      "lower_than_expected": "Zanieczyszczenia obniżają temperaturę topnienia"
+    }
+  },
+  
+  "troubleshooting": {
+    "no_crystallization": {
+      "problem": "Substancja nie krystalizuje",
+      "solutions": [
+        "Potrzeć bagietką o ścianki naczynia",
+        "Dodać zarodek krystalizacyjny (szczep)",
+        "Odparować część rozpuszczalnika",
+        "Schłodzić głębiej (lód z solą)",
+        "Zmienić rozpuszczalnik",
+        "Pozostawić na dłużej (nawet dni)"
+      ]
+    },
+    "oiling_out": {
+      "problem": "Substancja wydziela się w postaci oleju zamiast kryształów",
+      "solutions": [
+        "Dodać mniej polarny rozpuszczalnik",
+        "Wyekstrahować zanieczyszczenia innym rozpuszczalnikiem",
+        "Energicznie mieszać podczas chłodzenia",
+        "Stosować bardzo wolne chłodzenie"
+      ]
+    },
+    "low_yield": {
+      "problem": "Mała wydajność",
+      "causes": [
+        "Substancja zbyt rozpuszczalna w zimnym rozpuszczalniku",
+        "Za dużo rozpuszczalnika",
+        "Straty przy sączeniu"
+      ],
+      "solutions": [
+        "Użyć mniej rozpuszczalnika",
+        "Głębiej schłodzić (kąpiel lodowa)",
+        "Zmienić rozpuszczalnik na taki gdzie substancja gorzej rozpuszcza się na zimno",
+        "Odparować część ługu pokrystalicznego i ponownie ochłodzić"
+      ]
+    },
+    "impure_product": {
+      "problem": "Produkt nadal zanieczyszczony",
+      "indicators": [
+        "Zabarwienie",
+        "Niska temperatura topnienia",
+        "Szeroki zakres topnienia"
+      ],
+      "solutions": [
+        "Powtórzyć krystalizację (rekrystalizacja)",
+        "Dodać węgiel aktywny przed filtracją",
+        "Użyć innego rozpuszczalnika",
+        "Zastosować mieszaninę rozpuszczalników"
+      ]
+    }
+  },
+  
+  "safety_notes": [
+    "Rozpuszczalniki organiczne - tylko łaźnia wodna/elektryczna, NIGDY otwarty płomień!",
+    "Węgiel aktywny dodawać tylko do CHŁODNEGO roztworu",
+    "Gorące roztwory sączyć szybko - mogą zacząć krystalizować w lejku",
+    "Przy suszeniu w suszarce - temperatura musi być niższa od temperatury topnienia",
+    "Używać okularów ochronnych przy pracy z próżnią"
+  ]
+}

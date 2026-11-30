@@ -1,0 +1,886 @@
+{
+  "compounds": [
+    {
+      "id": "pubchem_92786",
+      "cid": 92786,
+      "name": "allopregnanolone",
+      "category": "Neurosteroid",
+      "formula": "C21H34O2",
+      "molecularWeight": "318.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_8955",
+      "cid": 8955,
+      "name": "pregnenolone",
+      "category": "Neurosteroid",
+      "formula": "C21H32O2",
+      "molecularWeight": "316.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5881",
+      "cid": 5881,
+      "name": "DHEA",
+      "category": "Neurosteroid",
+      "formula": "C19H28O2",
+      "molecularWeight": "288.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_31402",
+      "cid": 31402,
+      "name": "pregnanolone",
+      "category": "Neurosteroid",
+      "formula": "C21H34O2",
+      "molecularWeight": "318.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9974162",
+      "cid": 9974162,
+      "name": "tetrahydrodeoxycorticosterone",
+      "category": "Neurosteroid",
+      "formula": "C21H34O3",
+      "molecularWeight": "334.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10634",
+      "cid": 10634,
+      "name": "androstenediol",
+      "category": "Neurosteroid",
+      "formula": "C19H30O2",
+      "molecularWeight": "290.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_104845",
+      "cid": 104845,
+      "name": "alfaxalone",
+      "category": "Neurosteroid",
+      "formula": "C21H32O3",
+      "molecularWeight": "332.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6918305",
+      "cid": 6918305,
+      "name": "ganaxolone",
+      "category": "Neurosteroid",
+      "formula": "C22H36O2",
+      "molecularWeight": "332.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_71553591",
+      "cid": 71553591,
+      "name": "SGE-516",
+      "category": "Neurosteroid",
+      "formula": "C23H35N3O2",
+      "molecularWeight": "385.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_86294073",
+      "cid": 86294073,
+      "name": "zuranolone",
+      "category": "Neurosteroid",
+      "formula": "C25H35N3O2",
+      "molecularWeight": "409.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_135413553",
+      "cid": 135413553,
+      "name": "etifoxine",
+      "category": "Neurosteroid",
+      "formula": "C17H17ClN2O",
+      "molecularWeight": "300.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9798416",
+      "cid": 9798416,
+      "name": "alfadolone",
+      "category": "Neurosteroid",
+      "formula": "C21H32O4",
+      "molecularWeight": "348.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_439302",
+      "cid": 439302,
+      "name": "oxytocin",
+      "category": "Hypothalamic_Hormone",
+      "formula": "C43H66N12O12S2",
+      "molecularWeight": "1007.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5311065",
+      "cid": 5311065,
+      "name": "desmopressin",
+      "category": "Hypothalamic_Hormone",
+      "formula": "C46H64N14O12S2",
+      "molecularWeight": "1069.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_72081",
+      "cid": 72081,
+      "name": "terlipressin",
+      "category": "Hypothalamic_Hormone",
+      "formula": "C52H74N16O15S2",
+      "molecularWeight": "1227.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_14257660",
+      "cid": 14257660,
+      "name": "ornipressin",
+      "category": "Hypothalamic_Hormone",
+      "formula": "C45H63N13O12S2",
+      "molecularWeight": "1042.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5311128",
+      "cid": 5311128,
+      "name": "goserelin",
+      "category": "Hypothalamic_Hormone",
+      "formula": "C59H84N18O14",
+      "molecularWeight": "1269.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_50225",
+      "cid": 50225,
+      "name": "buserelin",
+      "category": "Hypothalamic_Hormone",
+      "formula": "C60H86N16O13",
+      "molecularWeight": "1239.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_25077405",
+      "cid": 25077405,
+      "name": "nafarelin",
+      "category": "Hypothalamic_Hormone",
+      "formula": "C66H83N17O13",
+      "molecularWeight": "1322.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_25077993",
+      "cid": 25077993,
+      "name": "histrelin",
+      "category": "Hypothalamic_Hormone",
+      "formula": "C66H86N18O12",
+      "molecularWeight": "1323.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_657181",
+      "cid": 657181,
+      "name": "leuprorelin",
+      "category": "Hypothalamic_Hormone",
+      "formula": "C59H84N16O12",
+      "molecularWeight": "1209.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_638793",
+      "cid": 638793,
+      "name": "gonadorelin",
+      "category": "Hypothalamic_Hormone",
+      "formula": "C55H75N17O13",
+      "molecularWeight": "1182.3",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_188304",
+      "cid": 188304,
+      "name": "fertirelin",
+      "category": "Hypothalamic_Hormone",
+      "formula": "C55H76N16O12",
+      "molecularWeight": "1153.3",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_25077495",
+      "cid": 25077495,
+      "name": "deslorelin",
+      "category": "Hypothalamic_Hormone",
+      "formula": "C64H83N17O12",
+      "molecularWeight": "1282.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_25074470",
+      "cid": 25074470,
+      "name": "triptorelin",
+      "category": "Hypothalamic_Hormone",
+      "formula": "C64H82N18O13",
+      "molecularWeight": "1311.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16131215",
+      "cid": 16131215,
+      "name": "abarelix",
+      "category": "Hypothalamic_Hormone",
+      "formula": "C72H95ClN14O14",
+      "molecularWeight": "1416.1",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4076",
+      "cid": 4076,
+      "name": "mescaline",
+      "category": "Psychedelic_PEA",
+      "formula": "C11H17NO3",
+      "molecularWeight": "211.26",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_98527",
+      "cid": 98527,
+      "name": "2C-B",
+      "category": "Psychedelic_PEA",
+      "formula": "C10H14BrNO2",
+      "molecularWeight": "260.13",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10267191",
+      "cid": 10267191,
+      "name": "2C-I",
+      "category": "Psychedelic_PEA",
+      "formula": "C10H14INO2",
+      "molecularWeight": "307.13",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_24729233",
+      "cid": 24729233,
+      "name": "2C-E",
+      "category": "Psychedelic_PEA",
+      "formula": "C12H19NO2",
+      "molecularWeight": "209.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_29979100",
+      "cid": 29979100,
+      "name": "2C-C",
+      "category": "Psychedelic_PEA",
+      "formula": "C10H14ClNO2",
+      "molecularWeight": "215.67",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_12074193",
+      "cid": 12074193,
+      "name": "2C-T-2",
+      "category": "Psychedelic_PEA",
+      "formula": "C12H19NO2S",
+      "molecularWeight": "241.35",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_24728635",
+      "cid": 24728635,
+      "name": "2C-T-7",
+      "category": "Psychedelic_PEA",
+      "formula": "C13H21NO2S",
+      "molecularWeight": "255.38",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_62065",
+      "cid": 62065,
+      "name": "DOB",
+      "category": "Psychedelic_PEA",
+      "formula": "C11H16BrNO2",
+      "molecularWeight": "274.15",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_1229",
+      "cid": 1229,
+      "name": "DOI",
+      "category": "Psychedelic_PEA",
+      "formula": "C11H16INO2",
+      "molecularWeight": "321.15",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_85875",
+      "cid": 85875,
+      "name": "DOM",
+      "category": "Psychedelic_PEA",
+      "formula": "C12H19NO2",
+      "molecularWeight": "209.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6166",
+      "cid": 6166,
+      "name": "DOC",
+      "category": "Psychedelic_PEA",
+      "formula": "C21H30O3",
+      "molecularWeight": "330.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_27402",
+      "cid": 27402,
+      "name": "DOET",
+      "category": "Psychedelic_PEA",
+      "formula": "C13H21NO2",
+      "molecularWeight": "223.31",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_31014",
+      "cid": 31014,
+      "name": "TMA-2",
+      "category": "Psychedelic_PEA",
+      "formula": "C12H19NO3",
+      "molecularWeight": "225.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_31015",
+      "cid": 31015,
+      "name": "TMA-6",
+      "category": "Psychedelic_PEA",
+      "formula": "C12H19NO3",
+      "molecularWeight": "225.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_38240",
+      "cid": 38240,
+      "name": "escaline",
+      "category": "Psychedelic_PEA",
+      "formula": "C12H19NO3",
+      "molecularWeight": "225.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_15102790",
+      "cid": 15102790,
+      "name": "proscaline",
+      "category": "Psychedelic_PEA",
+      "formula": "C13H21NO3",
+      "molecularWeight": "239.31",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_15102787",
+      "cid": 15102787,
+      "name": "isoproscaline",
+      "category": "Psychedelic_PEA",
+      "formula": "C13H21NO3",
+      "molecularWeight": "239.31",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_44719469",
+      "cid": 44719469,
+      "name": "allylescaline",
+      "category": "Psychedelic_PEA",
+      "formula": "C13H19NO3",
+      "molecularWeight": "237.29",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_44350127",
+      "cid": 44350127,
+      "name": "methallylescaline",
+      "category": "Psychedelic_PEA",
+      "formula": "C14H21NO3",
+      "molecularWeight": "251.32",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11288812",
+      "cid": 11288812,
+      "name": "bk-2C-B",
+      "category": "Psychedelic_PEA",
+      "formula": "C10H12BrNO3",
+      "molecularWeight": "274.11",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10251906",
+      "cid": 10251906,
+      "name": "25I-NBOMe",
+      "category": "Psychedelic_PEA",
+      "formula": "C18H22INO3",
+      "molecularWeight": "427.3",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_46856354",
+      "cid": 46856354,
+      "name": "25C-NBOMe",
+      "category": "Psychedelic_PEA",
+      "formula": "C18H22ClNO3",
+      "molecularWeight": "335.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9977044",
+      "cid": 9977044,
+      "name": "25B-NBOMe",
+      "category": "Psychedelic_PEA",
+      "formula": "C18H22BrNO3",
+      "molecularWeight": "380.3",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10624",
+      "cid": 10624,
+      "name": "psilocybin",
+      "category": "Entheogen",
+      "formula": "C12H17N2O4P",
+      "molecularWeight": "284.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4980",
+      "cid": 4980,
+      "name": "psilocin",
+      "category": "Entheogen",
+      "formula": "C12H16N2O",
+      "molecularWeight": "204.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_161359",
+      "cid": 161359,
+      "name": "baeocystin",
+      "category": "Entheogen",
+      "formula": "C11H15N2O4P",
+      "molecularWeight": "270.22",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9795063",
+      "cid": 9795063,
+      "name": "norbaeocystin",
+      "category": "Entheogen",
+      "formula": "C10H13N2O4P",
+      "molecularWeight": "256.19",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_60208480",
+      "cid": 60208480,
+      "name": "aeruginascin",
+      "category": "Entheogen",
+      "formula": "C13H20N2O4P+",
+      "molecularWeight": "299.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_197060",
+      "cid": 197060,
+      "name": "ibogaine",
+      "category": "Entheogen",
+      "formula": "C20H26N2O",
+      "molecularWeight": "310.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3083548",
+      "cid": 3083548,
+      "name": "noribogaine",
+      "category": "Entheogen",
+      "formula": "C19H24N2O",
+      "molecularWeight": "296.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6326116",
+      "cid": 6326116,
+      "name": "tabernanthine",
+      "category": "Entheogen",
+      "formula": "C20H26N2O",
+      "molecularWeight": "310.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_73489",
+      "cid": 73489,
+      "name": "coronaridine",
+      "category": "Entheogen",
+      "formula": "C21H26N2O2",
+      "molecularWeight": "338.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_73255",
+      "cid": 73255,
+      "name": "voacangine",
+      "category": "Entheogen",
+      "formula": "C22H28N2O3",
+      "molecularWeight": "368.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10257",
+      "cid": 10257,
+      "name": "bufotenin",
+      "category": "Entheogen",
+      "formula": "C12H16N2O",
+      "molecularWeight": "204.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3083591",
+      "cid": 3083591,
+      "name": "bufotenidine",
+      "category": "Entheogen",
+      "formula": "C13H18N2O",
+      "molecularWeight": "218.29",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_65370",
+      "cid": 65370,
+      "name": "glatiramer",
+      "category": "MS_Drug",
+      "formula": "C23H41N5O11",
+      "molecularWeight": "563.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_107970",
+      "cid": 107970,
+      "name": "fingolimod",
+      "category": "MS_Drug",
+      "formula": "C19H33NO2",
+      "molecularWeight": "307.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_54684141",
+      "cid": 54684141,
+      "name": "teriflunomide",
+      "category": "MS_Drug",
+      "formula": "C12H9F3N2O2",
+      "molecularWeight": "270.21",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_44599207",
+      "cid": 44599207,
+      "name": "siponimod",
+      "category": "MS_Drug",
+      "formula": "C29H35F3N2O3",
+      "molecularWeight": "516.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_52938427",
+      "cid": 52938427,
+      "name": "ozanimod",
+      "category": "MS_Drug",
+      "formula": "C23H24N4O3",
+      "molecularWeight": "404.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_20279",
+      "cid": 20279,
+      "name": "cladribine",
+      "category": "MS_Drug",
+      "formula": "C10H12ClN5O3",
+      "molecularWeight": "285.69",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4212",
+      "cid": 4212,
+      "name": "mitoxantrone",
+      "category": "MS_Drug",
+      "formula": "C22H28N4O6",
+      "molecularWeight": "444.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_1727",
+      "cid": 1727,
+      "name": "dalfampridine",
+      "category": "MS_Drug",
+      "formula": "C5H6N2",
+      "molecularWeight": "94.11",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2284",
+      "cid": 2284,
+      "name": "baclofen",
+      "category": "MS_Drug",
+      "formula": "C10H12ClNO2",
+      "molecularWeight": "213.66",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5487",
+      "cid": 5487,
+      "name": "tizanidine",
+      "category": "MS_Drug",
+      "formula": "C9H8ClN5S",
+      "molecularWeight": "253.71",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6914273",
+      "cid": 6914273,
+      "name": "dantrolene",
+      "category": "MS_Drug",
+      "formula": "C14H10N4O5",
+      "molecularWeight": "314.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_644019",
+      "cid": 644019,
+      "name": "cannabidiol",
+      "category": "MS_Drug",
+      "formula": "C21H30O2",
+      "molecularWeight": "314.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9852188",
+      "cid": 9852188,
+      "name": "nabiximols",
+      "category": "MS_Drug",
+      "formula": "C42H60O4",
+      "molecularWeight": "628.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_68748835",
+      "cid": 68748835,
+      "name": "ubrogepant",
+      "category": "CGRP_Migraine",
+      "formula": "C29H26F3N5O3",
+      "molecularWeight": "549.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_51049968",
+      "cid": 51049968,
+      "name": "rimegepant",
+      "category": "CGRP_Migraine",
+      "formula": "C28H28F2N6O3",
+      "molecularWeight": "534.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_72163100",
+      "cid": 72163100,
+      "name": "atogepant",
+      "category": "CGRP_Migraine",
+      "formula": "C29H23F6N5O3",
+      "molecularWeight": "603.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_53472683",
+      "cid": 53472683,
+      "name": "zavegepant",
+      "category": "CGRP_Migraine",
+      "formula": "C36H46N8O3",
+      "molecularWeight": "638.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11610526",
+      "cid": 11610526,
+      "name": "lasmiditan",
+      "category": "CGRP_Migraine",
+      "formula": "C19H18F3N3O2",
+      "molecularWeight": "377.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5358",
+      "cid": 5358,
+      "name": "sumatriptan",
+      "category": "CGRP_Migraine",
+      "formula": "C14H21N3O2S",
+      "molecularWeight": "295.40",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5078",
+      "cid": 5078,
+      "name": "rizatriptan",
+      "category": "CGRP_Migraine",
+      "formula": "C15H19N5",
+      "molecularWeight": "269.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_123606",
+      "cid": 123606,
+      "name": "almotriptan",
+      "category": "CGRP_Migraine",
+      "formula": "C17H25N3O2S",
+      "molecularWeight": "335.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_77993",
+      "cid": 77993,
+      "name": "eletriptan",
+      "category": "CGRP_Migraine",
+      "formula": "C22H26N2O2S",
+      "molecularWeight": "382.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_77992",
+      "cid": 77992,
+      "name": "frovatriptan",
+      "category": "CGRP_Migraine",
+      "formula": "C14H17N3O",
+      "molecularWeight": "243.30",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4440",
+      "cid": 4440,
+      "name": "naratriptan",
+      "category": "CGRP_Migraine",
+      "formula": "C17H25N3O2S",
+      "molecularWeight": "335.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_60857",
+      "cid": 60857,
+      "name": "zolmitriptan",
+      "category": "CGRP_Migraine",
+      "formula": "C16H21N3O2",
+      "molecularWeight": "287.36",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10531",
+      "cid": 10531,
+      "name": "dihydroergotamine",
+      "category": "CGRP_Migraine",
+      "formula": "C33H37N5O5",
+      "molecularWeight": "583.7",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_8223",
+      "cid": 8223,
+      "name": "ergotamine",
+      "category": "CGRP_Migraine",
+      "formula": "C33H35N5O5",
+      "molecularWeight": "581.7",
+      "smiles": "",
+      "source": "PubChem"
+    }
+  ],
+  "count": 88,
+  "source": "PubChem"
+}

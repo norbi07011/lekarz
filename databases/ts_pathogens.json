@@ -1,0 +1,416 @@
+[
+  {
+    "id": "helicobacter_pylori",
+    "name": "Helicobacter pylori",
+    "nameLatin": "Helicobacter pylori",
+    "type": "bacteria",
+    "description": "Gram-ujemna bakteria kolonizująca żołądek. Główna przyczyna wrzodów żołądka i dwunastnicy. Czynnik ryzyka raka żołądka.",
+    "diseases": [
+      "peptic_ulcer",
+      "gastritis",
+      "stomach_cancer"
+    ],
+    "weaknesses": [
+      "Niskie pH < 2 (paradoksalnie - produkuje ureazę dla ochrony)",
+      "Antybiotyki: klarytromycyna, amoksycylina, metronidazol",
+      "Związki bizmutowe",
+      "Laktoferyna",
+      "Sulforafan (brokuły)"
+    ],
+    "resistances": [
+      "Kwas żołądkowy (dzięki ureazie)",
+      "Niektóre antybiotyki (narastająca oporność)"
+    ],
+    "naturalEnemies": [
+      "Sulforafan (brokuły) - udowodnione działanie bakteriobójcze",
+      "Allicyna (czosnek) - hamuje wzrost",
+      "Olej z czarnuszki - działanie anty-H.pylori",
+      "Miód Manuka - działanie bakteriostatyczne",
+      "Żurawina - zapobiega adhezji",
+      "Probiotyki Lactobacillus - konkurencja",
+      "Kurkumina - hamuje ureazę",
+      "Ekstrakt z lukrecji (DGL)"
+    ],
+    "syntheticEnemies": [
+      "Klarytromycyna",
+      "Amoksycylina",
+      "Metronidazol",
+      "Levofloksacyna",
+      "Sole bizmutu"
+    ],
+    "optimalConditions": {
+      "pH": "6.0-7.0 (mikroaerofilna)",
+      "oxygen": "facultative"
+    },
+    "_source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "staphylococcus_aureus",
+    "name": "Gronkowiec złocisty",
+    "nameLatin": "Staphylococcus aureus",
+    "type": "bacteria",
+    "description": "Gram-dodatnia bakteria, częsty patogen skóry i tkanek miękkich. Szczepy MRSA są oporne na metycylinę.",
+    "diseases": [
+      "skin_infections",
+      "pneumonia",
+      "sepsis",
+      "endocarditis"
+    ],
+    "weaknesses": [
+      "Wankomycyna",
+      "Daptomycyna",
+      "Linezolid",
+      "Temperatury > 60°C",
+      "Niektóre olejki eteryczne"
+    ],
+    "resistances": [
+      "MRSA - oporny na beta-laktamy",
+      "Penicylina (większość szczepów)"
+    ],
+    "naturalEnemies": [
+      "Olejek z drzewa herbacianego (Tea Tree Oil)",
+      "Allicyna (czosnek)",
+      "Miód Manuka (metyloglioksal)",
+      "Oregano (karwakrol, tymol)",
+      "Eukaliptus",
+      "Propolis",
+      "Berberyna",
+      "Olejek cynamonowy"
+    ],
+    "syntheticEnemies": [
+      "Wankomycyna",
+      "Daptomycyna",
+      "Linezolid",
+      "Kloksacylina (nie-MRSA)"
+    ],
+    "optimalConditions": {
+      "temperature": "30-37°C",
+      "pH": "7.0-7.5",
+      "oxygen": "facultative"
+    },
+    "_source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "escherichia_coli",
+    "name": "Pałeczka okrężnicy",
+    "nameLatin": "Escherichia coli",
+    "type": "bacteria",
+    "description": "Gram-ujemna bakteria, część normalnej flory jelitowej, ale patogenne szczepy powodują infekcje.",
+    "diseases": [
+      "uti",
+      "travelers_diarrhea",
+      "sepsis",
+      "meningitis_neonatal"
+    ],
+    "weaknesses": [
+      "Fluorochinolony",
+      "Aminoglikozydy",
+      "Cefalosporyny III generacji",
+      "Środowisko kwaśne"
+    ],
+    "resistances": [
+      "ESBL - oporność na cefalosporyny",
+      "Narastająca oporność na fluorochinolony"
+    ],
+    "naturalEnemies": [
+      "Żurawina (proantocyjanidyny) - zapobiega adhezji",
+      "D-mannoza - blokuje adhezję",
+      "Berberyna",
+      "Oregano (karwakrol)",
+      "Czosnek (allicyna)",
+      "Imbir"
+    ],
+    "syntheticEnemies": [
+      "Nitrofurantoina",
+      "Fosfomycyna",
+      "Ciprofloksacyna",
+      "Trimetoprim/sulfametoksazol"
+    ],
+    "optimalConditions": {
+      "temperature": "37°C",
+      "pH": "6.0-7.0",
+      "oxygen": "facultative"
+    },
+    "_source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "candida_albicans",
+    "name": "Candida albicans",
+    "nameLatin": "Candida albicans",
+    "type": "fungus",
+    "description": "Drożdżak oportunistyczny, część normalnej flory. Przyczyna kandydozy przy osłabionej odporności.",
+    "diseases": [
+      "oral_thrush",
+      "vaginal_candidiasis",
+      "systemic_candidiasis"
+    ],
+    "weaknesses": [
+      "Azole (flukonazol, itrakonazol)",
+      "Amfoterycyna B",
+      "Echinokandyny",
+      "Środowisko kwaśne",
+      "Konkurencja z Lactobacillus"
+    ],
+    "resistances": [
+      "Narastająca oporność na flukonazol",
+      "Biofilm - ochrona przed lekami"
+    ],
+    "naturalEnemies": [
+      "Kwas kaprylowy (olej kokosowy)",
+      "Oregano (karwakrol)",
+      "Czosnek (allicyna, ajoene)",
+      "Olejek z drzewa herbacianego",
+      "Propolis",
+      "Berberyna",
+      "Kwas undecylenowy",
+      "Probiotyki (Lactobacillus)",
+      "Pau d'Arco (lapacho)",
+      "Olejek goździkowy (eugenol)"
+    ],
+    "syntheticEnemies": [
+      "Flukonazol",
+      "Itrakonazol",
+      "Nystatyna",
+      "Amfoterycyna B",
+      "Kaspofungina"
+    ],
+    "optimalConditions": {
+      "temperature": "25-37°C",
+      "pH": "4.0-7.0",
+      "oxygen": "facultative"
+    },
+    "_source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "borrelia_burgdorferi",
+    "name": "Krętek boreliozy",
+    "nameLatin": "Borrelia burgdorferi",
+    "type": "bacteria",
+    "description": "Krętek przenoszony przez kleszcze, wywołuje boreliozę (chorobę z Lyme).",
+    "diseases": [
+      "lyme_disease"
+    ],
+    "weaknesses": [
+      "Doksycyklina",
+      "Amoksycylina",
+      "Ceftriakson",
+      "Niektóre związki roślinne"
+    ],
+    "resistances": [
+      "Może tworzyć formy przetrwałe (persystory)",
+      "Biofilm"
+    ],
+    "naturalEnemies": [
+      "Artemizyna (bylica roczna)",
+      "Samento (Uncaria tomentosa)",
+      "Banderol (Otoba)",
+      "Berberyna",
+      "Japońska rdestowiec (resweratrol)",
+      "Andrographis",
+      "Stevia (badania in vitro)",
+      "Olejek oregano",
+      "Czosnek"
+    ],
+    "syntheticEnemies": [
+      "Doksycyklina",
+      "Amoksycylina",
+      "Ceftriakson",
+      "Azytromycyna"
+    ],
+    "optimalConditions": {
+      "temperature": "33-35°C",
+      "oxygen": "anaerobic"
+    },
+    "_source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "streptococcus_mutans",
+    "name": "Paciorkowiec próchnicotwórczy",
+    "nameLatin": "Streptococcus mutans",
+    "type": "bacteria",
+    "description": "Główna bakteria odpowiedzialna za próchnicę zębów. Metabolizuje cukry do kwasów.",
+    "diseases": [
+      "dental_caries"
+    ],
+    "weaknesses": [
+      "Fluorki",
+      "Ksylitol",
+      "Środowisko zasadowe",
+      "Chlorheksydyna"
+    ],
+    "resistances": [
+      "Środowisko kwaśne (sam je wytwarza)"
+    ],
+    "naturalEnemies": [
+      "Ksylitol - hamuje metabolizm",
+      "Zielona herbata (EGCG)",
+      "Propolis",
+      "Olejek z drzewa herbacianego",
+      "Ekstrakt z żurawiny",
+      "Lukrecja",
+      "Miswak (Salvadora persica)",
+      "Olejek goździkowy"
+    ],
+    "syntheticEnemies": [
+      "Fluorki",
+      "Chlorheksydyna"
+    ],
+    "optimalConditions": {
+      "pH": "5.0-7.0",
+      "oxygen": "facultative"
+    },
+    "_source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "mycobacterium_tuberculosis",
+    "name": "Prątek gruźlicy",
+    "nameLatin": "Mycobacterium tuberculosis",
+    "type": "bacteria",
+    "description": "Prątek wywołujący gruźlicę. Waxy cell wall - trudny do leczenia.",
+    "diseases": [
+      "tuberculosis"
+    ],
+    "weaknesses": [
+      "Izoniazyd",
+      "Ryfampicyna",
+      "Pyrazynamid",
+      "Etambutol",
+      "Długotrwała terapia skojarzona"
+    ],
+    "resistances": [
+      "MDR-TB - oporność wielolekowa",
+      "XDR-TB - rozszerzona oporność"
+    ],
+    "naturalEnemies": [
+      "Allicyna (czosnek)",
+      "Kurkumina",
+      "Berberyna",
+      "Andrographis",
+      "Olejek eukaliptusowy",
+      "Witamina D3 (wspomaga odporność)"
+    ],
+    "syntheticEnemies": [
+      "Izoniazyd",
+      "Ryfampicyna",
+      "Pyrazynamid",
+      "Etambutol",
+      "Streptomycyna"
+    ],
+    "optimalConditions": {
+      "temperature": "37°C",
+      "oxygen": "aerobic"
+    },
+    "_source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "hpv",
+    "name": "Wirus brodawczaka ludzkiego",
+    "nameLatin": "Human Papillomavirus",
+    "type": "virus",
+    "description": "Grupa wirusów DNA. Typy wysokiego ryzyka (16, 18) związane z rakiem szyjki macicy.",
+    "diseases": [
+      "genital_warts",
+      "cervical_cancer",
+      "common_warts"
+    ],
+    "weaknesses": [
+      "Układ odpornościowy (większość infekcji samoograniczająca)",
+      "Krioterapia",
+      "Imikwimod (stymuluje odporność)",
+      "Szczepionka profilaktyczna"
+    ],
+    "resistances": [
+      "Brak specyficznego leku przeciwwirusowego"
+    ],
+    "naturalEnemies": [
+      "AHCC (grzyby shiitake) - badania kliniczne",
+      "Zielona herbata (EGCG) - miejscowo",
+      "Kurkumina",
+      "Indol-3-karbinol (warzywa krzyżowe)",
+      "Cynk",
+      "Beta-glukany",
+      "Ekstrakt z zielonej herbaty (Veregen - zatwierdzony FDA)"
+    ],
+    "syntheticEnemies": [
+      "Imikwimod",
+      "Podofilotoksyna",
+      "Kwas trójchlorooctowy"
+    ],
+    "optimalConditions": {},
+    "_source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "herpes_simplex",
+    "name": "Wirus opryszczki",
+    "nameLatin": "Herpes Simplex Virus",
+    "type": "virus",
+    "description": "HSV-1 (opryszczka wargowa) i HSV-2 (opryszczka narządów płciowych). Pozostaje w organizmie latentnie.",
+    "diseases": [
+      "oral_herpes",
+      "genital_herpes",
+      "herpes_encephalitis"
+    ],
+    "weaknesses": [
+      "Acyklowir (i analogi)",
+      "Silna odporność - rzadsze nawroty"
+    ],
+    "resistances": [
+      "Latencja w zwojach nerwowych - nie można wyeliminować"
+    ],
+    "naturalEnemies": [
+      "Lizyna - aminokwas hamujący replikację",
+      "Melisa (Melissa officinalis)",
+      "Propolis",
+      "Aloes",
+      "Ekstrakt z lukrecji",
+      "Cynk (miejscowo)",
+      "Olejek z drzewa herbacianego",
+      "Resweratrol"
+    ],
+    "syntheticEnemies": [
+      "Acyklowir",
+      "Walacyklowir",
+      "Famcyklowir"
+    ],
+    "optimalConditions": {},
+    "_source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "influenza",
+    "name": "Wirus grypy",
+    "nameLatin": "Influenza virus",
+    "type": "virus",
+    "description": "Wirusy grypy typu A, B, C. Częste mutacje wymagają corocznych szczepień.",
+    "diseases": [
+      "influenza"
+    ],
+    "weaknesses": [
+      "Inhibitory neuraminidazy (oseltamiwir)",
+      "Szczepionka",
+      "Silna odporność"
+    ],
+    "resistances": [
+      "Szybkie mutacje",
+      "Niektóre szczepy oporne na oseltamiwir"
+    ],
+    "naturalEnemies": [
+      "Czarny bez (Sambucus nigra) - hamuje neuraminidazę",
+      "Andrographis",
+      "Echinacea",
+      "Czosnek",
+      "Imbir",
+      "Witamina C (wysokie dawki)",
+      "Witamina D3",
+      "Cynk",
+      "Zielona herbata (EGCG)",
+      "Astragalus"
+    ],
+    "syntheticEnemies": [
+      "Oseltamiwir (Tamiflu)",
+      "Zanamiwir",
+      "Baloksawir"
+    ],
+    "optimalConditions": {},
+    "_source": "medicalKnowledgeDB"
+  }
+]

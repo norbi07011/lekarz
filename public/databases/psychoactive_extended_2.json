@@ -1,0 +1,1096 @@
+{
+  "compounds": [
+    {
+      "id": "pubchem_2895",
+      "cid": 2895,
+      "name": "cyclobenzaprine",
+      "category": "Muscle_Relaxant",
+      "formula": "C20H21N",
+      "molecularWeight": "275.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2576",
+      "cid": 2576,
+      "name": "carisoprodol",
+      "category": "Muscle_Relaxant",
+      "formula": "C12H24N2O4",
+      "molecularWeight": "260.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4107",
+      "cid": 4107,
+      "name": "methocarbamol",
+      "category": "Muscle_Relaxant",
+      "formula": "C11H15NO5",
+      "molecularWeight": "241.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_15459",
+      "cid": 15459,
+      "name": "metaxalone",
+      "category": "Muscle_Relaxant",
+      "formula": "C12H15NO3",
+      "molecularWeight": "221.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5487",
+      "cid": 5487,
+      "name": "tizanidine",
+      "category": "Muscle_Relaxant",
+      "formula": "C9H8ClN5S",
+      "molecularWeight": "253.71",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2284",
+      "cid": 2284,
+      "name": "baclofen",
+      "category": "Muscle_Relaxant",
+      "formula": "C10H12ClNO2",
+      "molecularWeight": "213.66",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6914273",
+      "cid": 6914273,
+      "name": "dantrolene",
+      "category": "Muscle_Relaxant",
+      "formula": "C14H10N4O5",
+      "molecularWeight": "314.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4601",
+      "cid": 4601,
+      "name": "orphenadrine",
+      "category": "Muscle_Relaxant",
+      "formula": "C18H23NO",
+      "molecularWeight": "269.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2733",
+      "cid": 2733,
+      "name": "chlorzoxazone",
+      "category": "Muscle_Relaxant",
+      "formula": "C7H4ClNO2",
+      "molecularWeight": "169.56",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3016",
+      "cid": 3016,
+      "name": "diazepam",
+      "category": "Muscle_Relaxant",
+      "formula": "C16H13ClN2O",
+      "molecularWeight": "284.74",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5314",
+      "cid": 5314,
+      "name": "succinylcholine",
+      "category": "Muscle_Relaxant",
+      "formula": "C14H30N2O4+2",
+      "molecularWeight": "290.40",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_441290",
+      "cid": 441290,
+      "name": "rocuronium",
+      "category": "Muscle_Relaxant",
+      "formula": "C32H53N2O4+",
+      "molecularWeight": "529.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_39765",
+      "cid": 39765,
+      "name": "vecuronium",
+      "category": "Muscle_Relaxant",
+      "formula": "C34H57N2O4+",
+      "molecularWeight": "557.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_47319",
+      "cid": 47319,
+      "name": "atracurium",
+      "category": "Muscle_Relaxant",
+      "formula": "C53H72N2O12+2",
+      "molecularWeight": "929.1",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_441289",
+      "cid": 441289,
+      "name": "pancuronium",
+      "category": "Muscle_Relaxant",
+      "formula": "C35H60N2O4+2",
+      "molecularWeight": "572.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_62887",
+      "cid": 62887,
+      "name": "cisatracurium",
+      "category": "Muscle_Relaxant",
+      "formula": "C53H72N2O12+2",
+      "molecularWeight": "929.1",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3034034",
+      "cid": 3034034,
+      "name": "quinine",
+      "category": "Muscle_Relaxant",
+      "formula": "C20H24N2O2",
+      "molecularWeight": "324.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4595",
+      "cid": 4595,
+      "name": "ondansetron",
+      "category": "Antiemetic_CNS",
+      "formula": "C18H19N3O",
+      "molecularWeight": "293.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284566",
+      "cid": 5284566,
+      "name": "granisetron",
+      "category": "Antiemetic_CNS",
+      "formula": "C18H24N4O",
+      "molecularWeight": "312.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3033818",
+      "cid": 3033818,
+      "name": "dolasetron",
+      "category": "Antiemetic_CNS",
+      "formula": "C19H20N2O3",
+      "molecularWeight": "324.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6337614",
+      "cid": 6337614,
+      "name": "palonosetron",
+      "category": "Antiemetic_CNS",
+      "formula": "C19H24N2O",
+      "molecularWeight": "296.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4168",
+      "cid": 4168,
+      "name": "metoclopramide",
+      "category": "Antiemetic_CNS",
+      "formula": "C14H22ClN3O2",
+      "molecularWeight": "299.79",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4917",
+      "cid": 4917,
+      "name": "prochlorperazine",
+      "category": "Antiemetic_CNS",
+      "formula": "C20H24ClN3S",
+      "molecularWeight": "373.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4927",
+      "cid": 4927,
+      "name": "promethazine",
+      "category": "Antiemetic_CNS",
+      "formula": "C17H20N2S",
+      "molecularWeight": "284.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5577",
+      "cid": 5577,
+      "name": "trimethobenzamide",
+      "category": "Antiemetic_CNS",
+      "formula": "C21H28N2O5",
+      "molecularWeight": "388.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3151",
+      "cid": 3151,
+      "name": "domperidone",
+      "category": "Antiemetic_CNS",
+      "formula": "C22H24ClN5O2",
+      "molecularWeight": "425.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3168",
+      "cid": 3168,
+      "name": "droperidol",
+      "category": "Antiemetic_CNS",
+      "formula": "C22H22FN3O2",
+      "molecularWeight": "379.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3559",
+      "cid": 3559,
+      "name": "haloperidol",
+      "category": "Antiemetic_CNS",
+      "formula": "C21H23ClFNO2",
+      "molecularWeight": "375.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16078",
+      "cid": 16078,
+      "name": "dronabinol",
+      "category": "Antiemetic_CNS",
+      "formula": "C21H30O2",
+      "molecularWeight": "314.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284592",
+      "cid": 5284592,
+      "name": "nabilone",
+      "category": "Antiemetic_CNS",
+      "formula": "C24H36O3",
+      "molecularWeight": "372.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_135413536",
+      "cid": 135413536,
+      "name": "aprepitant",
+      "category": "Antiemetic_CNS",
+      "formula": "C23H21F7N4O3",
+      "molecularWeight": "534.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_135413538",
+      "cid": 135413538,
+      "name": "fosaprepitant",
+      "category": "Antiemetic_CNS",
+      "formula": "C23H22F7N4O6P",
+      "molecularWeight": "614.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6451149",
+      "cid": 6451149,
+      "name": "netupitant",
+      "category": "Antiemetic_CNS",
+      "formula": "C30H32F6N4O",
+      "molecularWeight": "578.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10311306",
+      "cid": 10311306,
+      "name": "rolapitant",
+      "category": "Antiemetic_CNS",
+      "formula": "C25H26F6N2O2",
+      "molecularWeight": "500.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3000322",
+      "cid": 3000322,
+      "name": "scopolamine",
+      "category": "Antiemetic_CNS",
+      "formula": "C17H21NO4",
+      "molecularWeight": "303.35",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4034",
+      "cid": 4034,
+      "name": "meclizine",
+      "category": "Antiemetic_CNS",
+      "formula": "C25H27ClN2",
+      "molecularWeight": "390.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6047",
+      "cid": 6047,
+      "name": "levodopa",
+      "category": "Antiparkinsonian",
+      "formula": "C9H11NO4",
+      "molecularWeight": "197.19",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_34359",
+      "cid": 34359,
+      "name": "carbidopa",
+      "category": "Antiparkinsonian",
+      "formula": "C10H14N2O4",
+      "molecularWeight": "226.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2327",
+      "cid": 2327,
+      "name": "benserazide",
+      "category": "Antiparkinsonian",
+      "formula": "C10H15N3O5",
+      "molecularWeight": "257.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5281081",
+      "cid": 5281081,
+      "name": "entacapone",
+      "category": "Antiparkinsonian",
+      "formula": "C14H15N3O5",
+      "molecularWeight": "305.29",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4659569",
+      "cid": 4659569,
+      "name": "tolcapone",
+      "category": "Antiparkinsonian",
+      "formula": "C14H11NO5",
+      "molecularWeight": "273.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_135565903",
+      "cid": 135565903,
+      "name": "opicapone",
+      "category": "Antiparkinsonian",
+      "formula": "C15H10Cl2N4O6",
+      "molecularWeight": "413.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_119570",
+      "cid": 119570,
+      "name": "pramipexole",
+      "category": "Antiparkinsonian",
+      "formula": "C10H17N3S",
+      "molecularWeight": "211.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5095",
+      "cid": 5095,
+      "name": "ropinirole",
+      "category": "Antiparkinsonian",
+      "formula": "C16H24N2O",
+      "molecularWeight": "260.37",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_59227",
+      "cid": 59227,
+      "name": "rotigotine",
+      "category": "Antiparkinsonian",
+      "formula": "C19H25NOS",
+      "molecularWeight": "315.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6005",
+      "cid": 6005,
+      "name": "apomorphine",
+      "category": "Antiparkinsonian",
+      "formula": "C17H17NO2",
+      "molecularWeight": "267.32",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_31101",
+      "cid": 31101,
+      "name": "bromocriptine",
+      "category": "Antiparkinsonian",
+      "formula": "C32H40BrN5O5",
+      "molecularWeight": "654.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_54746",
+      "cid": 54746,
+      "name": "cabergoline",
+      "category": "Antiparkinsonian",
+      "formula": "C26H37N5O2",
+      "molecularWeight": "451.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_47811",
+      "cid": 47811,
+      "name": "pergolide",
+      "category": "Antiparkinsonian",
+      "formula": "C19H26N2S",
+      "molecularWeight": "314.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3052776",
+      "cid": 3052776,
+      "name": "rasagiline",
+      "category": "Antiparkinsonian",
+      "formula": "C12H13N",
+      "molecularWeight": "171.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_26757",
+      "cid": 26757,
+      "name": "selegiline",
+      "category": "Antiparkinsonian",
+      "formula": "C13H17N",
+      "molecularWeight": "187.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_131682",
+      "cid": 131682,
+      "name": "safinamide",
+      "category": "Antiparkinsonian",
+      "formula": "C17H19FN2O2",
+      "molecularWeight": "302.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2130",
+      "cid": 2130,
+      "name": "amantadine",
+      "category": "Antiparkinsonian",
+      "formula": "C10H17N",
+      "molecularWeight": "151.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5572",
+      "cid": 5572,
+      "name": "trihexyphenidyl",
+      "category": "Antiparkinsonian",
+      "formula": "C20H31NO",
+      "molecularWeight": "301.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_1201549",
+      "cid": 1201549,
+      "name": "benztropine",
+      "category": "Antiparkinsonian",
+      "formula": "C21H25NO",
+      "molecularWeight": "307.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2381",
+      "cid": 2381,
+      "name": "biperiden",
+      "category": "Antiparkinsonian",
+      "formula": "C21H29NO",
+      "molecularWeight": "311.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4919",
+      "cid": 4919,
+      "name": "procyclidine",
+      "category": "Antiparkinsonian",
+      "formula": "C19H29NO",
+      "molecularWeight": "287.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5311037",
+      "cid": 5311037,
+      "name": "istradefylline",
+      "category": "Antiparkinsonian",
+      "formula": "C20H24N4O4",
+      "molecularWeight": "384.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5734",
+      "cid": 5734,
+      "name": "zonisamide",
+      "category": "Antiparkinsonian",
+      "formula": "C8H8N2O3S",
+      "molecularWeight": "212.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_439302",
+      "cid": 439302,
+      "name": "oxytocin",
+      "category": "Neuropeptide",
+      "formula": "C43H66N12O12S2",
+      "molecularWeight": "1007.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5311065",
+      "cid": 5311065,
+      "name": "desmopressin",
+      "category": "Neuropeptide",
+      "formula": "C46H64N14O12S2",
+      "molecularWeight": "1069.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_72081",
+      "cid": 72081,
+      "name": "terlipressin",
+      "category": "Neuropeptide",
+      "formula": "C52H74N16O15S2",
+      "molecularWeight": "1227.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16681432",
+      "cid": 16681432,
+      "name": "carbetocin",
+      "category": "Neuropeptide",
+      "formula": "C45H69N11O12S",
+      "molecularWeight": "988.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16132265",
+      "cid": 16132265,
+      "name": "corticotropin",
+      "category": "Neuropeptide",
+      "formula": "C207H308N56O58S",
+      "molecularWeight": "4541",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16129617",
+      "cid": 16129617,
+      "name": "cosyntropin",
+      "category": "Neuropeptide",
+      "formula": "C136H210N40O31S",
+      "molecularWeight": "2933.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16137828",
+      "cid": 16137828,
+      "name": "tesamorelin",
+      "category": "Neuropeptide",
+      "formula": "C221H366N72O67S",
+      "molecularWeight": "5136",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16132413",
+      "cid": 16132413,
+      "name": "sermorelin",
+      "category": "Neuropeptide",
+      "formula": "C149H246N44O42S",
+      "molecularWeight": "3357.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16133832",
+      "cid": 16133832,
+      "name": "ghrelin",
+      "category": "Neuropeptide",
+      "formula": "C149H249N47O42",
+      "molecularWeight": "3370.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_25077406",
+      "cid": 25077406,
+      "name": "neurotensin",
+      "category": "Neuropeptide",
+      "formula": "C78H121N21O20",
+      "molecularWeight": "1672.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16133823",
+      "cid": 16133823,
+      "name": "galanin",
+      "category": "Neuropeptide",
+      "formula": "C139H210N42O43",
+      "molecularWeight": "3157.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_118984394",
+      "cid": 118984394,
+      "name": "calcitonin",
+      "category": "Neuropeptide",
+      "formula": "C151H226N40O45S3",
+      "molecularWeight": "3417.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16129670",
+      "cid": 16129670,
+      "name": "cholecystokinin",
+      "category": "Neuropeptide",
+      "formula": "C166H261N51O52S4",
+      "molecularWeight": "3931",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16129706",
+      "cid": 16129706,
+      "name": "somatostatin",
+      "category": "Neuropeptide",
+      "formula": "C76H104N18O19S2",
+      "molecularWeight": "1637.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_448601",
+      "cid": 448601,
+      "name": "octreotide",
+      "category": "Neuropeptide",
+      "formula": "C49H66N10O10S2",
+      "molecularWeight": "1019.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_60795",
+      "cid": 60795,
+      "name": "aripiprazole",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C23H27Cl2N3O2",
+      "molecularWeight": "448.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11978813",
+      "cid": 11978813,
+      "name": "brexpiprazole",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C25H27N3O2S",
+      "molecularWeight": "433.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11154555",
+      "cid": 11154555,
+      "name": "cariprazine",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C21H32Cl2N4O",
+      "molecularWeight": "427.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_21302490",
+      "cid": 21302490,
+      "name": "lumateperone",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C24H28FN3O",
+      "molecularWeight": "393.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10071196",
+      "cid": 10071196,
+      "name": "pimavanserin",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C25H34FN3O2",
+      "molecularWeight": "427.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_163091",
+      "cid": 163091,
+      "name": "asenapine",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C17H16ClNO",
+      "molecularWeight": "285.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_71360",
+      "cid": 71360,
+      "name": "iloperidone",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C24H27FN2O4",
+      "molecularWeight": "426.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_213046",
+      "cid": 213046,
+      "name": "lurasidone",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C28H36N4O2S",
+      "molecularWeight": "492.7",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_115237",
+      "cid": 115237,
+      "name": "paliperidone",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C23H27FN4O3",
+      "molecularWeight": "426.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_60854",
+      "cid": 60854,
+      "name": "ziprasidone",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C21H21ClN4OS",
+      "molecularWeight": "412.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5002",
+      "cid": 5002,
+      "name": "quetiapine",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C21H25N3O2S",
+      "molecularWeight": "383.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_135398745",
+      "cid": 135398745,
+      "name": "olanzapine",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C17H20N4S",
+      "molecularWeight": "312.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5073",
+      "cid": 5073,
+      "name": "risperidone",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C23H27FN4O2",
+      "molecularWeight": "410.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_135398737",
+      "cid": 135398737,
+      "name": "clozapine",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C18H19ClN4",
+      "molecularWeight": "326.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_60149",
+      "cid": 60149,
+      "name": "sertindole",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C24H26ClFN4O",
+      "molecularWeight": "440.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5736",
+      "cid": 5736,
+      "name": "zotepine",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C18H18ClNOS",
+      "molecularWeight": "331.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2159",
+      "cid": 2159,
+      "name": "amisulpride",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C17H27N3O4S",
+      "molecularWeight": "369.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5355",
+      "cid": 5355,
+      "name": "sulpiride",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C15H23N3O4S",
+      "molecularWeight": "341.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_125564",
+      "cid": 125564,
+      "name": "blonanserin",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C23H30FN3",
+      "molecularWeight": "367.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_115368",
+      "cid": 115368,
+      "name": "perospirone",
+      "category": "Atypical_Antipsychotic",
+      "formula": "C23H30N4O2S",
+      "molecularWeight": "426.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2726",
+      "cid": 2726,
+      "name": "chlorpromazine",
+      "category": "Typical_Antipsychotic",
+      "formula": "C17H19ClN2S",
+      "molecularWeight": "318.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3372",
+      "cid": 3372,
+      "name": "fluphenazine",
+      "category": "Typical_Antipsychotic",
+      "formula": "C22H26F3N3OS",
+      "molecularWeight": "437.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4748",
+      "cid": 4748,
+      "name": "perphenazine",
+      "category": "Typical_Antipsychotic",
+      "formula": "C21H26ClN3OS",
+      "molecularWeight": "404.0",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5566",
+      "cid": 5566,
+      "name": "trifluoperazine",
+      "category": "Typical_Antipsychotic",
+      "formula": "C21H24F3N3S",
+      "molecularWeight": "407.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5452",
+      "cid": 5452,
+      "name": "thioridazine",
+      "category": "Typical_Antipsychotic",
+      "formula": "C21H26N2S2",
+      "molecularWeight": "370.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_941651",
+      "cid": 941651,
+      "name": "thiothixene",
+      "category": "Typical_Antipsychotic",
+      "formula": "C23H29N3O2S2",
+      "molecularWeight": "443.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3964",
+      "cid": 3964,
+      "name": "loxapine",
+      "category": "Typical_Antipsychotic",
+      "formula": "C18H18ClN3O",
+      "molecularWeight": "327.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_23897",
+      "cid": 23897,
+      "name": "molindone",
+      "category": "Typical_Antipsychotic",
+      "formula": "C16H24N2O2",
+      "molecularWeight": "276.37",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16362",
+      "cid": 16362,
+      "name": "pimozide",
+      "category": "Typical_Antipsychotic",
+      "formula": "C28H29F2N3O",
+      "molecularWeight": "461.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_72287",
+      "cid": 72287,
+      "name": "methotrimeprazine",
+      "category": "Typical_Antipsychotic",
+      "formula": "C19H24N2OS",
+      "molecularWeight": "328.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_53627486",
+      "cid": 53627486,
+      "name": "flupenthixol",
+      "category": "Typical_Antipsychotic",
+      "formula": "C23H27F3N2OS",
+      "molecularWeight": "436.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5311507",
+      "cid": 5311507,
+      "name": "zuclopenthixol",
+      "category": "Typical_Antipsychotic",
+      "formula": "C22H25ClN2OS",
+      "molecularWeight": "401.0",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3396",
+      "cid": 3396,
+      "name": "fluspirilene",
+      "category": "Typical_Antipsychotic",
+      "formula": "C29H31F2N3O",
+      "molecularWeight": "475.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_33630",
+      "cid": 33630,
+      "name": "penfluridol",
+      "category": "Typical_Antipsychotic",
+      "formula": "C28H27ClF5NO",
+      "molecularWeight": "524.0",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_62867",
+      "cid": 62867,
+      "name": "pipotiazine",
+      "category": "Typical_Antipsychotic",
+      "formula": "C24H33N3O3S2",
+      "molecularWeight": "475.7",
+      "smiles": "",
+      "source": "PubChem"
+    }
+  ],
+  "count": 109,
+  "source": "PubChem"
+}

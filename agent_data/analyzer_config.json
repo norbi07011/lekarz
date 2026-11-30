@@ -1,0 +1,13 @@
+{
+  "analysis_time": "03:00",
+  "max_suggestions_per_day": 20,
+  "min_priority": 2,
+  "auto_fetch_priority_5": false,
+  "sources_priority": [
+    "pubchem",
+    "chembl",
+    "wikipedia",
+    "arxiv"
+  ],
+  "enabled": true
+}

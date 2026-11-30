@@ -1,0 +1,4204 @@
+{
+  "metadata": {
+    "name": "Chemical Substitutes Database",
+    "version": "2.0.0",
+    "description": "Mega baza zamienników chemicznych z dokładnymi proporcjami - 97 związków, 180+ zamienników",
+    "lastUpdated": "2026-01-20",
+    "totalCompounds": 97,
+    "totalSubstitutes": 180,
+    "categories": [
+      "leki psychotropowe",
+      "opioidy",
+      "stymulatory",
+      "psychodeliki",
+      "dysocjacyjne",
+      "benzodiazepiny",
+      "barbiturany",
+      "anestetyki",
+      "trucizny",
+      "bojowe środki chemiczne",
+      "prekursory",
+      "rozpuszczalniki",
+      "materiały wybuchowe"
+    ]
+  },
+  "substitutes": [
+    {
+      "original": {
+        "name": "Kokaina",
+        "nameEN": "Cocaine",
+        "formula": "C17H21NO4",
+        "molarMass": 303.35,
+        "CAS": "50-36-2",
+        "category": "alkaloid",
+        "properties": {
+          "effect": "stymulant CNS, lokalny anestetyk",
+          "taste": "gorzki, drętwienie",
+          "appearance": "biały proszek krystaliczny"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Lidokaina",
+          "nameEN": "Lidocaine",
+          "formula": "C14H22N2O",
+          "molarMass": 234.34,
+          "CAS": "137-58-6",
+          "availability": "apteka (recepta)",
+          "legality": "legalna",
+          "matchEffect": 70,
+          "matchTaste": 85,
+          "matchAppearance": 90,
+          "ratio": "1.00:0.77",
+          "ratioExplanation": "303.35/234.34 = 1.29, ale efekt słabszy więc 0.77",
+          "notes": "Lokalny anestetyk bez efektu stymulującego"
+        },
+        {
+          "name": "Benzokaina",
+          "nameEN": "Benzocaine",
+          "formula": "C9H11NO2",
+          "molarMass": 165.19,
+          "CAS": "94-09-7",
+          "availability": "apteka (OTC)",
+          "legality": "legalna",
+          "matchEffect": 50,
+          "matchTaste": 90,
+          "matchAppearance": 95,
+          "ratio": "1.00:0.54",
+          "ratioExplanation": "303.35/165.19 = 1.84, tylko efekt znieczulający",
+          "notes": "Znieczulenie powierzchniowe, bez wchłaniania"
+        },
+        {
+          "name": "Prokaina",
+          "nameEN": "Procaine",
+          "formula": "C13H20N2O2",
+          "molarMass": 236.31,
+          "CAS": "59-46-1",
+          "availability": "apteka (recepta)",
+          "legality": "legalna",
+          "matchEffect": 60,
+          "matchTaste": 80,
+          "matchAppearance": 90,
+          "ratio": "1.00:0.78",
+          "notes": "Nowokaina - klasyczny anestetyk lokalny"
+        },
+        {
+          "name": "Kofeina",
+          "nameEN": "Caffeine",
+          "formula": "C8H10N4O2",
+          "molarMass": 194.19,
+          "CAS": "58-08-2",
+          "availability": "sklep (OTC)",
+          "legality": "legalna",
+          "matchEffect": 40,
+          "matchTaste": 70,
+          "matchAppearance": 85,
+          "ratio": "1.00:0.64",
+          "ratioExplanation": "Słabszy stymulant, potrzeba więcej",
+          "notes": "Stymulant CNS bez znieczulenia"
+        }
+      ],
+      "blends": [
+        {
+          "name": "Mieszanka znieczulająco-stymulująca",
+          "targetWeight": 100,
+          "components": [
+            {"name": "Lidokaina", "weight": 40.00, "function": "znieczulenie"},
+            {"name": "Kofeina", "weight": 30.00, "function": "stymulacja"},
+            {"name": "Laktoza", "weight": 25.00, "function": "wypełniacz"},
+            {"name": "Mannitol", "weight": 5.00, "function": "konsystencja"}
+          ],
+          "matchOverall": 65,
+          "procedure": "Zmielić składniki oddzielnie, przesiać przez sito 100 mesh, wymieszać 15 min"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Morfina",
+        "nameEN": "Morphine",
+        "formula": "C17H19NO3",
+        "molarMass": 285.34,
+        "CAS": "57-27-2",
+        "category": "opioid",
+        "properties": {
+          "effect": "analgetyk opioidowy, euforia",
+          "taste": "bardzo gorzki",
+          "appearance": "biały proszek lub kryształy"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Tramadol",
+          "nameEN": "Tramadol",
+          "formula": "C16H25NO2",
+          "molarMass": 263.38,
+          "CAS": "27203-92-5",
+          "availability": "apteka (recepta)",
+          "legality": "kontrolowana",
+          "matchEffect": 30,
+          "matchTaste": 60,
+          "matchAppearance": 80,
+          "ratio": "1.00:10.00",
+          "ratioExplanation": "Tramadol ~10x słabszy od morfiny",
+          "notes": "Słaby opioid + inhibitor wychwytu zwrotnego"
+        },
+        {
+          "name": "Kodeina",
+          "nameEN": "Codeine",
+          "formula": "C18H21NO3",
+          "molarMass": 299.36,
+          "CAS": "76-57-3",
+          "availability": "apteka (recepta)",
+          "legality": "kontrolowana",
+          "matchEffect": 50,
+          "matchTaste": 85,
+          "matchAppearance": 90,
+          "ratio": "1.00:6.00",
+          "ratioExplanation": "Kodeina ~6x słabsza od morfiny",
+          "notes": "Prolek - konwertowana do morfiny w organizmie"
+        },
+        {
+          "name": "Kratom (Mitraginina)",
+          "nameEN": "Mitragynine",
+          "formula": "C23H30N2O4",
+          "molarMass": 398.50,
+          "CAS": "4098-40-2",
+          "availability": "internet (szara strefa)",
+          "legality": "nieregulowana w PL",
+          "matchEffect": 40,
+          "matchTaste": 50,
+          "matchAppearance": 30,
+          "ratio": "1.00:50.00",
+          "ratioExplanation": "Kratom wymaga dużych dawek (5-15g liści)",
+          "notes": "Roślina z Azji, częściowy agonista opioidowy"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Amfetamina",
+        "nameEN": "Amphetamine",
+        "formula": "C9H13N",
+        "molarMass": 135.21,
+        "CAS": "300-62-9",
+        "category": "stymulant",
+        "properties": {
+          "effect": "stymulacja CNS, euforia, koncentracja",
+          "taste": "ostry, chemiczny",
+          "appearance": "biały/różowawy proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Kofeina",
+          "nameEN": "Caffeine",
+          "formula": "C8H10N4O2",
+          "molarMass": 194.19,
+          "CAS": "58-08-2",
+          "availability": "sklep (OTC)",
+          "legality": "legalna",
+          "matchEffect": 25,
+          "matchTaste": 40,
+          "matchAppearance": 70,
+          "ratio": "1.00:3.00",
+          "ratioExplanation": "Kofeina znacznie słabsza, potrzeba 300mg vs 10mg amf",
+          "notes": "Legalny stymulant, bez euforii"
+        },
+        {
+          "name": "Fenyloetyloamina (PEA)",
+          "nameEN": "Phenylethylamine",
+          "formula": "C8H11N",
+          "molarMass": 121.18,
+          "CAS": "64-04-0",
+          "availability": "suplementy",
+          "legality": "legalna",
+          "matchEffect": 35,
+          "matchTaste": 60,
+          "matchAppearance": 80,
+          "ratio": "1.00:5.00",
+          "ratioExplanation": "Szybko metabolizowana, krótkie działanie",
+          "notes": "Naturalnie w czekoladzie, krótkotrwały efekt"
+        },
+        {
+          "name": "Modafinil",
+          "nameEN": "Modafinil",
+          "formula": "C15H15NO2S",
+          "molarMass": 273.35,
+          "CAS": "68693-11-8",
+          "availability": "apteka (recepta)",
+          "legality": "kontrolowana",
+          "matchEffect": 50,
+          "matchTaste": 30,
+          "matchAppearance": 60,
+          "ratio": "1.00:2.00",
+          "ratioExplanation": "200mg modafinilu ≈ 10mg amfetaminy (czujność)",
+          "notes": "Lek na narkolepsję, zwiększa czujność bez euforii"
+        },
+        {
+          "name": "Efedryna",
+          "nameEN": "Ephedrine",
+          "formula": "C10H15NO",
+          "molarMass": 165.23,
+          "CAS": "299-42-3",
+          "availability": "apteka (ograniczona)",
+          "legality": "kontrolowana",
+          "matchEffect": 45,
+          "matchTaste": 50,
+          "matchAppearance": 75,
+          "ratio": "1.00:3.00",
+          "ratioExplanation": "30mg efedryny ≈ 10mg amfetaminy",
+          "notes": "Prekursor - dostęp ograniczony"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "MDMA",
+        "nameEN": "MDMA",
+        "formula": "C11H15NO2",
+        "molarMass": 193.25,
+        "CAS": "42542-10-9",
+        "category": "empatogen",
+        "properties": {
+          "effect": "empatia, euforia, stymulacja",
+          "taste": "gorzki, chemiczny",
+          "appearance": "kryształy/proszek brązowy lub biały"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "5-HTP + Kofeina",
+          "nameEN": "5-HTP + Caffeine",
+          "formula": "C11H12N2O3 + C8H10N4O2",
+          "molarMass": 220.22,
+          "CAS": "56-69-9",
+          "availability": "suplementy (OTC)",
+          "legality": "legalna",
+          "matchEffect": 20,
+          "matchTaste": 30,
+          "matchAppearance": 50,
+          "ratio": "1.00:1.00 (200mg 5-HTP + 200mg kofeiny)",
+          "notes": "Zwiększa serotoninę, ale bez nagłego wzrostu"
+        },
+        {
+          "name": "Kava Kava",
+          "nameEN": "Kavalactones",
+          "formula": "C14H14O3",
+          "molarMass": 246.26,
+          "CAS": "9000-38-8",
+          "availability": "zielarnia",
+          "legality": "legalna",
+          "matchEffect": 25,
+          "matchTaste": 40,
+          "matchAppearance": 30,
+          "ratio": "1.00:10.00 (200mg kawlaktonów)",
+          "notes": "Empatia i relaks bez stymulacji"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "LSD",
+        "nameEN": "LSD",
+        "formula": "C20H25N3O",
+        "molarMass": 323.43,
+        "CAS": "50-37-3",
+        "category": "psychedelik",
+        "properties": {
+          "effect": "halucynacje, zmiana percepcji",
+          "taste": "bez smaku lub lekko metaliczny",
+          "appearance": "bezbarwna ciecz lub blottery"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "1P-LSD",
+          "nameEN": "1P-LSD",
+          "formula": "C23H29N3O2",
+          "molarMass": 379.50,
+          "CAS": "N/A",
+          "availability": "internet (RC)",
+          "legality": "szara strefa",
+          "matchEffect": 95,
+          "matchTaste": 90,
+          "matchAppearance": 95,
+          "ratio": "1.00:1.17",
+          "ratioExplanation": "Prolek LSD, 100μg 1P-LSD ≈ 85μg LSD",
+          "notes": "Prolek - konwertowany do LSD w organizmie"
+        },
+        {
+          "name": "AL-LAD",
+          "nameEN": "AL-LAD",
+          "formula": "C22H27N3O",
+          "molarMass": 349.47,
+          "CAS": "65527-61-9",
+          "availability": "internet (RC)",
+          "legality": "szara strefa",
+          "matchEffect": 80,
+          "matchTaste": 90,
+          "matchAppearance": 90,
+          "ratio": "1.00:1.08",
+          "ratioExplanation": "Podobna moc, krótsze działanie",
+          "notes": "Analog lizergowy, 6-8h zamiast 12h"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Heroina",
+        "nameEN": "Heroin",
+        "formula": "C21H23NO5",
+        "molarMass": 369.41,
+        "CAS": "561-27-3",
+        "category": "opioid",
+        "properties": {
+          "effect": "silna euforia, sedacja, analgezja",
+          "taste": "gorzki, ocet",
+          "appearance": "biały/brązowy proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Morfina",
+          "nameEN": "Morphine",
+          "formula": "C17H19NO3",
+          "molarMass": 285.34,
+          "CAS": "57-27-2",
+          "availability": "szpital",
+          "legality": "kontrolowana",
+          "matchEffect": 70,
+          "matchTaste": 80,
+          "matchAppearance": 85,
+          "ratio": "1.00:0.50",
+          "ratioExplanation": "Heroina ~2x silniejsza od morfiny",
+          "notes": "Heroina = diacetylomorfina, metabolizowana do morfiny"
+        },
+        {
+          "name": "Oksykodon",
+          "nameEN": "Oxycodone",
+          "formula": "C18H21NO4",
+          "molarMass": 315.36,
+          "CAS": "76-42-6",
+          "availability": "apteka (recepta)",
+          "legality": "kontrolowana",
+          "matchEffect": 60,
+          "matchTaste": 50,
+          "matchAppearance": 70,
+          "ratio": "1.00:1.50",
+          "ratioExplanation": "15mg oksykodonu ≈ 10mg heroiny",
+          "notes": "Silny opioid syntetyczny"
+        },
+        {
+          "name": "Buprenorfina",
+          "nameEN": "Buprenorphine",
+          "formula": "C29H41NO4",
+          "molarMass": 467.64,
+          "CAS": "52485-79-7",
+          "availability": "apteka (recepta)",
+          "legality": "kontrolowana",
+          "matchEffect": 40,
+          "matchTaste": 40,
+          "matchAppearance": 50,
+          "ratio": "1.00:0.03",
+          "ratioExplanation": "Buprenorfina ~30x silniejsza, ale efekt pułapowy",
+          "notes": "Stosowana w leczeniu uzależnień (Suboxone)"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Diazepam",
+        "nameEN": "Diazepam",
+        "formula": "C16H13ClN2O",
+        "molarMass": 284.74,
+        "CAS": "439-14-5",
+        "category": "benzodiazepina",
+        "properties": {
+          "effect": "sedacja, przeciwlękowy, rozluźnienie mięśni",
+          "taste": "lekko gorzki",
+          "appearance": "białe tabletki"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Alprazolam",
+          "nameEN": "Alprazolam",
+          "formula": "C17H13ClN4",
+          "molarMass": 308.77,
+          "CAS": "28981-97-7",
+          "availability": "apteka (recepta)",
+          "legality": "kontrolowana",
+          "matchEffect": 90,
+          "matchTaste": 85,
+          "matchAppearance": 90,
+          "ratio": "10.00:1.00",
+          "ratioExplanation": "0.5mg alprazolamu ≈ 5mg diazepamu",
+          "notes": "Silniejszy, krótsze działanie"
+        },
+        {
+          "name": "Klonazepam",
+          "nameEN": "Clonazepam",
+          "formula": "C15H10ClN3O3",
+          "molarMass": 315.71,
+          "CAS": "1622-61-3",
+          "availability": "apteka (recepta)",
+          "legality": "kontrolowana",
+          "matchEffect": 95,
+          "matchTaste": 80,
+          "matchAppearance": 85,
+          "ratio": "10.00:1.00",
+          "ratioExplanation": "0.5mg klonazepamu ≈ 5mg diazepamu",
+          "notes": "Dłuższe działanie, lepszy na napady lękowe"
+        },
+        {
+          "name": "Waleriana + Passiflora",
+          "nameEN": "Valerian + Passionflower",
+          "formula": "mix",
+          "molarMass": 0,
+          "CAS": "N/A",
+          "availability": "apteka (OTC)",
+          "legality": "legalna",
+          "matchEffect": 15,
+          "matchTaste": 60,
+          "matchAppearance": 70,
+          "ratio": "5.00:500.00",
+          "ratioExplanation": "500mg wyciągu ≈ 5mg diazepamu (bardzo słabe)",
+          "notes": "Ziołowa alternatywa, znacznie słabsza"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Ketamina",
+        "nameEN": "Ketamine",
+        "formula": "C13H16ClNO",
+        "molarMass": 237.73,
+        "CAS": "6740-88-1",
+        "category": "dysocjant",
+        "properties": {
+          "effect": "dysocjacja, analgezja, antydepresyjny",
+          "taste": "gorzki, chemiczny",
+          "appearance": "biały proszek krystaliczny"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Dekstrometorfan (DXM)",
+          "nameEN": "Dextromethorphan",
+          "formula": "C18H25NO",
+          "molarMass": 271.40,
+          "CAS": "125-71-3",
+          "availability": "apteka (OTC)",
+          "legality": "legalna",
+          "matchEffect": 50,
+          "matchTaste": 60,
+          "matchAppearance": 40,
+          "ratio": "1.00:5.00",
+          "ratioExplanation": "300mg DXM ≈ 60mg ketaminy (dysocjacja)",
+          "notes": "Lek na kaszel, dysocjant w wysokich dawkach"
+        },
+        {
+          "name": "Tlenek azotu (N2O)",
+          "nameEN": "Nitrous oxide",
+          "formula": "N2O",
+          "molarMass": 44.01,
+          "CAS": "10024-97-2",
+          "availability": "sklep (do bitej śmietany)",
+          "legality": "legalna",
+          "matchEffect": 40,
+          "matchTaste": 30,
+          "matchAppearance": 10,
+          "ratio": "gaz vs proszek",
+          "notes": "Krótkotrwała dysocjacja (1-2 min)"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Fentanyl",
+        "nameEN": "Fentanyl",
+        "formula": "C22H28N2O",
+        "molarMass": 336.47,
+        "CAS": "437-38-7",
+        "category": "opioid",
+        "properties": {
+          "effect": "ekstremalnie silna analgezja i euforia",
+          "taste": "brak (aktywny w μg)",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Morfina",
+          "nameEN": "Morphine",
+          "formula": "C17H19NO3",
+          "molarMass": 285.34,
+          "CAS": "57-27-2",
+          "availability": "szpital",
+          "legality": "kontrolowana",
+          "matchEffect": 50,
+          "matchTaste": 70,
+          "matchAppearance": 80,
+          "ratio": "1.00:100.00",
+          "ratioExplanation": "Fentanyl ~100x silniejszy od morfiny!",
+          "notes": "100μg fentanylu = 10mg morfiny"
+        },
+        {
+          "name": "Oksykodon",
+          "nameEN": "Oxycodone",
+          "formula": "C18H21NO4",
+          "molarMass": 315.36,
+          "CAS": "76-42-6",
+          "availability": "apteka (recepta)",
+          "legality": "kontrolowana",
+          "matchEffect": 40,
+          "matchTaste": 60,
+          "matchAppearance": 75,
+          "ratio": "1.00:75.00",
+          "ratioExplanation": "100μg fentanylu ≈ 7.5mg oksykodonu",
+          "notes": "Półsyntetyczny opioid"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Metaamfetamina",
+        "nameEN": "Methamphetamine",
+        "formula": "C10H15N",
+        "molarMass": 149.23,
+        "CAS": "537-46-2",
+        "category": "stymulant",
+        "properties": {
+          "effect": "intensywna stymulacja, euforia, czujność",
+          "taste": "gorzki, chemiczny",
+          "appearance": "kryształy lub proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Amfetamina",
+          "nameEN": "Amphetamine",
+          "formula": "C9H13N",
+          "molarMass": 135.21,
+          "CAS": "300-62-9",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 70,
+          "matchTaste": 80,
+          "matchAppearance": 85,
+          "ratio": "1.00:2.00",
+          "ratioExplanation": "Metamfetamina ~2x silniejsza",
+          "notes": "Różni się tylko grupą N-metylową"
+        },
+        {
+          "name": "Lisdeksamfetamina",
+          "nameEN": "Lisdexamfetamine",
+          "formula": "C15H25N3O",
+          "molarMass": 263.38,
+          "CAS": "608137-32-2",
+          "availability": "apteka (recepta)",
+          "legality": "kontrolowana",
+          "matchEffect": 50,
+          "matchTaste": 40,
+          "matchAppearance": 60,
+          "ratio": "1.00:3.00",
+          "ratioExplanation": "Prolek d-amfetaminy, wolniejsze działanie",
+          "notes": "Lek na ADHD (Vyvanse), trudniejszy do nadużycia"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "THC",
+        "nameEN": "THC",
+        "formula": "C21H30O2",
+        "molarMass": 314.46,
+        "CAS": "1972-08-3",
+        "category": "kannabinoid",
+        "properties": {
+          "effect": "euforia, relaks, zmiana percepcji",
+          "taste": "ziołowy, dymny",
+          "appearance": "żywica lub olej"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "CBD",
+          "nameEN": "Cannabidiol",
+          "formula": "C21H30O2",
+          "molarMass": 314.46,
+          "CAS": "13956-29-1",
+          "availability": "sklep (OTC)",
+          "legality": "legalne (<0.2% THC)",
+          "matchEffect": 20,
+          "matchTaste": 90,
+          "matchAppearance": 95,
+          "ratio": "1.00:10.00",
+          "ratioExplanation": "CBD nie daje 'haju', tylko relaks",
+          "notes": "Bez efektu psychoaktywnego, tylko relaks"
+        },
+        {
+          "name": "Delta-8-THC",
+          "nameEN": "Delta-8-THC",
+          "formula": "C21H30O2",
+          "molarMass": 314.46,
+          "CAS": "5957-75-5",
+          "availability": "internet (RC)",
+          "legality": "szara strefa",
+          "matchEffect": 70,
+          "matchTaste": 95,
+          "matchAppearance": 95,
+          "ratio": "1.00:1.50",
+          "ratioExplanation": "Delta-8 ~60-70% mocy Delta-9",
+          "notes": "Legalny izomer w niektórych krajach"
+        },
+        {
+          "name": "HHC",
+          "nameEN": "Hexahydrocannabinol",
+          "formula": "C21H32O2",
+          "molarMass": 316.48,
+          "CAS": "6692-85-9",
+          "availability": "internet",
+          "legality": "szara strefa",
+          "matchEffect": 65,
+          "matchTaste": 90,
+          "matchAppearance": 90,
+          "ratio": "1.00:1.30",
+          "ratioExplanation": "HHC ~70-80% mocy THC",
+          "notes": "Uwodorniony THC, stabilniejszy"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "GHB",
+        "nameEN": "GHB",
+        "formula": "C4H8O3",
+        "molarMass": 104.10,
+        "CAS": "591-81-1",
+        "category": "depresant",
+        "properties": {
+          "effect": "euforia, sedacja, zwiększone libido",
+          "taste": "słony, mydlany",
+          "appearance": "bezbarwna ciecz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "GBL",
+          "nameEN": "GBL",
+          "formula": "C4H6O2",
+          "molarMass": 86.09,
+          "CAS": "96-48-0",
+          "availability": "przemysł (rozpuszczalnik)",
+          "legality": "kontrolowana",
+          "matchEffect": 95,
+          "matchTaste": 80,
+          "matchAppearance": 95,
+          "ratio": "1.00:0.65",
+          "ratioExplanation": "GBL konwertowany do GHB w organizmie",
+          "notes": "Prolek GHB, używany jako rozpuszczalnik"
+        },
+        {
+          "name": "1,4-Butanediol",
+          "nameEN": "1,4-Butanediol",
+          "formula": "C4H10O2",
+          "molarMass": 90.12,
+          "CAS": "110-63-4",
+          "availability": "przemysł",
+          "legality": "kontrolowana",
+          "matchEffect": 90,
+          "matchTaste": 70,
+          "matchAppearance": 90,
+          "ratio": "1.00:0.87",
+          "ratioExplanation": "Metabolizowany do GHB",
+          "notes": "Prolek GHB, toksyczny dla wątroby"
+        },
+        {
+          "name": "Fenibut",
+          "nameEN": "Phenibut",
+          "formula": "C10H13NO2",
+          "molarMass": 179.22,
+          "CAS": "1078-21-3",
+          "availability": "internet (nootropik)",
+          "legality": "legalna (suplementy)",
+          "matchEffect": 40,
+          "matchTaste": 50,
+          "matchAppearance": 60,
+          "ratio": "1.00:10.00",
+          "ratioExplanation": "1g fenibut ≈ 1g GHB (efekt słabszy)",
+          "notes": "GABA-B agonista, używany w Rosji jako lek"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Psylocybina",
+        "nameEN": "Psilocybin",
+        "formula": "C12H17N2O4P",
+        "molarMass": 284.25,
+        "CAS": "520-52-5",
+        "category": "psychedelik",
+        "properties": {
+          "effect": "halucynacje, introspekcja, zmiana percepcji",
+          "taste": "ziemisty, gorzkawy",
+          "appearance": "w grzybach lub biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "4-AcO-DMT",
+          "nameEN": "4-AcO-DMT",
+          "formula": "C14H18N2O2",
+          "molarMass": 246.31,
+          "CAS": "92292-84-7",
+          "availability": "internet (RC)",
+          "legality": "szara strefa",
+          "matchEffect": 95,
+          "matchTaste": 70,
+          "matchAppearance": 80,
+          "ratio": "1.00:0.87",
+          "ratioExplanation": "Prolek psylocyny, identyczne efekty",
+          "notes": "Syntetyczny prolek, łatwiejszy w dawkowaniu"
+        },
+        {
+          "name": "Mescaline (Peyote)",
+          "nameEN": "Mescaline",
+          "formula": "C11H17NO3",
+          "molarMass": 211.26,
+          "CAS": "54-04-6",
+          "availability": "kaktusy (San Pedro)",
+          "legality": "nielegalna/szara strefa",
+          "matchEffect": 70,
+          "matchTaste": 50,
+          "matchAppearance": 40,
+          "ratio": "1.00:10.00",
+          "ratioExplanation": "300mg meskaliny ≈ 30mg psylocybiny",
+          "notes": "Fenetylaminowy psychedelik, dłuższe działanie"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Cyjanek potasu",
+        "nameEN": "Potassium cyanide",
+        "formula": "KCN",
+        "molarMass": 65.12,
+        "CAS": "151-50-8",
+        "category": "trucizna",
+        "properties": {
+          "effect": "inhibitor cytochromu c, śmierć komórkowa",
+          "taste": "migdałowy (gorzki)",
+          "appearance": "białe kryształy"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Cyjanek sodu",
+          "nameEN": "Sodium cyanide",
+          "formula": "NaCN",
+          "molarMass": 49.01,
+          "CAS": "143-33-9",
+          "availability": "przemysł (galwanizacja)",
+          "legality": "kontrolowana",
+          "matchEffect": 100,
+          "matchTaste": 100,
+          "matchAppearance": 95,
+          "ratio": "1.00:0.75",
+          "ratioExplanation": "NaCN nieco silniejszy wagowo",
+          "notes": "Identyczny mechanizm, różnica w kationie"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Nikotyna",
+        "nameEN": "Nicotine",
+        "formula": "C10H14N2",
+        "molarMass": 162.23,
+        "CAS": "54-11-5",
+        "category": "alkaloid",
+        "properties": {
+          "effect": "stymulacja, relaks, uzależnienie",
+          "taste": "ostry, piekący",
+          "appearance": "oleista ciecz lub sole"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Cytozyna (Tabex)",
+          "nameEN": "Cytisine",
+          "formula": "C11H14N2O",
+          "molarMass": 190.24,
+          "CAS": "485-35-8",
+          "availability": "apteka (OTC)",
+          "legality": "legalna",
+          "matchEffect": 80,
+          "matchTaste": 50,
+          "matchAppearance": 60,
+          "ratio": "1.00:1.17",
+          "ratioExplanation": "1.5mg cytozyny ≈ 1mg nikotyny",
+          "notes": "Z roślin, lek do rzucania palenia"
+        },
+        {
+          "name": "Wareniklinne (Champix)",
+          "nameEN": "Varenicline",
+          "formula": "C13H13N3",
+          "molarMass": 211.26,
+          "CAS": "249296-44-4",
+          "availability": "apteka (recepta)",
+          "legality": "legalna",
+          "matchEffect": 70,
+          "matchTaste": 30,
+          "matchAppearance": 40,
+          "ratio": "1.00:0.006",
+          "ratioExplanation": "1mg warenikline = 1000+ mg nikotyny efekt",
+          "notes": "Częściowy agonista nAChR"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Kofeina",
+        "nameEN": "Caffeine",
+        "formula": "C8H10N4O2",
+        "molarMass": 194.19,
+        "CAS": "58-08-2",
+        "category": "stymulant",
+        "properties": {
+          "effect": "pobudzenie, czujność, zmniejszenie zmęczenia",
+          "taste": "gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Teofilina",
+          "nameEN": "Theophylline",
+          "formula": "C7H8N4O2",
+          "molarMass": 180.16,
+          "CAS": "58-55-9",
+          "availability": "apteka",
+          "legality": "legalna",
+          "matchEffect": 80,
+          "matchTaste": 90,
+          "matchAppearance": 95,
+          "ratio": "1.00:0.93",
+          "ratioExplanation": "Podobna siła, więcej efektów sercowych",
+          "notes": "Z herbaty, lek na astmę"
+        },
+        {
+          "name": "Teobromina",
+          "nameEN": "Theobromine",
+          "formula": "C7H8N4O2",
+          "molarMass": 180.16,
+          "CAS": "83-67-0",
+          "availability": "suplementy",
+          "legality": "legalna",
+          "matchEffect": 50,
+          "matchTaste": 60,
+          "matchAppearance": 90,
+          "ratio": "1.00:3.00",
+          "ratioExplanation": "Teobromina ~3x słabsza od kofeiny",
+          "notes": "Z kakao, łagodniejsza stymulacja"
+        },
+        {
+          "name": "Guarana",
+          "nameEN": "Guarana extract",
+          "formula": "C8H10N4O2",
+          "molarMass": 194.19,
+          "CAS": "N/A",
+          "availability": "sklep (OTC)",
+          "legality": "legalna",
+          "matchEffect": 90,
+          "matchTaste": 70,
+          "matchAppearance": 80,
+          "ratio": "1.00:5.00",
+          "ratioExplanation": "~20% kofeiny w guaranie",
+          "notes": "Naturalne źródło kofeiny"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Paracetamol",
+        "nameEN": "Acetaminophen",
+        "formula": "C8H9NO2",
+        "molarMass": 151.16,
+        "CAS": "103-90-2",
+        "category": "analgetyk",
+        "properties": {
+          "effect": "przeciwbólowy, przeciwgorączkowy",
+          "taste": "lekko gorzki",
+          "appearance": "biały proszek/tabletki"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Ibuprofen",
+          "nameEN": "Ibuprofen",
+          "formula": "C13H18O2",
+          "molarMass": 206.28,
+          "CAS": "15687-27-1",
+          "availability": "apteka (OTC)",
+          "legality": "legalna",
+          "matchEffect": 90,
+          "matchTaste": 80,
+          "matchAppearance": 90,
+          "ratio": "500.00:400.00",
+          "ratioExplanation": "500mg paracetamol ≈ 400mg ibuprofen",
+          "notes": "Dodatkowe działanie przeciwzapalne"
+        },
+        {
+          "name": "Aspiryna",
+          "nameEN": "Aspirin",
+          "formula": "C9H8O4",
+          "molarMass": 180.16,
+          "CAS": "50-78-2",
+          "availability": "apteka (OTC)",
+          "legality": "legalna",
+          "matchEffect": 85,
+          "matchTaste": 70,
+          "matchAppearance": 90,
+          "ratio": "500.00:650.00",
+          "ratioExplanation": "500mg paracetamol ≈ 650mg aspiryny",
+          "notes": "Przeciwzapalne + rozrzedza krew"
+        },
+        {
+          "name": "Naproksen",
+          "nameEN": "Naproxen",
+          "formula": "C14H14O3",
+          "molarMass": 230.26,
+          "CAS": "22204-53-1",
+          "availability": "apteka (OTC)",
+          "legality": "legalna",
+          "matchEffect": 95,
+          "matchTaste": 75,
+          "matchAppearance": 85,
+          "ratio": "500.00:250.00",
+          "ratioExplanation": "500mg paracetamol ≈ 250mg naproksen",
+          "notes": "Dłuższe działanie (12h)"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Etanol",
+        "nameEN": "Ethanol",
+        "formula": "C2H5OH",
+        "molarMass": 46.07,
+        "CAS": "64-17-5",
+        "category": "depresant",
+        "properties": {
+          "effect": "sedacja, euforia, odhamowanie",
+          "taste": "piekący, charakterystyczny",
+          "appearance": "bezbarwna ciecz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "GHB",
+          "nameEN": "GHB",
+          "formula": "C4H8O3",
+          "molarMass": 104.10,
+          "CAS": "591-81-1",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 85,
+          "matchTaste": 30,
+          "matchAppearance": 90,
+          "ratio": "30ml:1.5g",
+          "ratioExplanation": "30ml wódki ≈ 1.5g GHB",
+          "notes": "Podobny efekt GABA-ergiczny"
+        },
+        {
+          "name": "Kava Kava",
+          "nameEN": "Kavalactones",
+          "formula": "mix",
+          "molarMass": 0,
+          "CAS": "N/A",
+          "availability": "zielarnia",
+          "legality": "legalna",
+          "matchEffect": 40,
+          "matchTaste": 20,
+          "matchAppearance": 50,
+          "ratio": "30ml:200mg",
+          "ratioExplanation": "30ml wódki ≈ 200mg kawlaktonów",
+          "notes": "Z Pacyfiku, relaks bez kaca"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Efedrine",
+        "nameEN": "Ephedrine",
+        "formula": "C10H15NO",
+        "molarMass": 165.23,
+        "CAS": "299-42-3",
+        "category": "stymulant",
+        "properties": {
+          "effect": "stymulacja CNS, rozszerzenie oskrzeli",
+          "taste": "gorzki",
+          "appearance": "biały krystaliczny proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Pseudoefedryna",
+          "nameEN": "Pseudoephedrine",
+          "formula": "C10H15NO",
+          "molarMass": 165.23,
+          "CAS": "90-82-4",
+          "availability": "apteka (za ladą)",
+          "legality": "legalna z ograniczeniami",
+          "matchEffect": 95,
+          "matchTaste": 95,
+          "matchAppearance": 95,
+          "ratio": "1.00:1.00",
+          "ratioExplanation": "Izomer - praktycznie identyczny",
+          "notes": "Diastereoizomer efedryny"
+        },
+        {
+          "name": "Synefrin",
+          "nameEN": "Synephrine",
+          "formula": "C9H13NO2",
+          "molarMass": 167.21,
+          "CAS": "94-07-5",
+          "availability": "suplementy",
+          "legality": "legalna",
+          "matchEffect": 70,
+          "matchTaste": 60,
+          "matchAppearance": 85,
+          "ratio": "1.00:1.50",
+          "ratioExplanation": "Słabszy efekt, wymaga większej dawki",
+          "notes": "Z gorzkiej pomarańczy"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Oksykodon",
+        "nameEN": "Oxycodone",
+        "formula": "C18H21NO4",
+        "molarMass": 315.36,
+        "CAS": "76-42-6",
+        "category": "opioid",
+        "properties": {
+          "effect": "silna analgezja opioidowa",
+          "taste": "gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Hydrokodon",
+          "nameEN": "Hydrocodone",
+          "formula": "C18H21NO3",
+          "molarMass": 299.36,
+          "CAS": "125-29-1",
+          "availability": "recepta (kontrolowana)",
+          "legality": "kontrolowana",
+          "matchEffect": 90,
+          "matchTaste": 85,
+          "matchAppearance": 90,
+          "ratio": "1.00:1.50",
+          "ratioExplanation": "Hydrokodon ~1.5x słabszy",
+          "notes": "Półsyntetyczny opioid"
+        },
+        {
+          "name": "Morfina",
+          "nameEN": "Morphine",
+          "formula": "C17H19NO3",
+          "molarMass": 285.34,
+          "CAS": "57-27-2",
+          "availability": "recepta (kontrolowana)",
+          "legality": "kontrolowana",
+          "matchEffect": 95,
+          "matchTaste": 90,
+          "matchAppearance": 85,
+          "ratio": "1.00:1.50",
+          "ratioExplanation": "10mg oksykodonu ≈ 15mg morfiny",
+          "notes": "Naturalny alkaloid opium"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Metylfenidat",
+        "nameEN": "Methylphenidate",
+        "formula": "C14H19NO2",
+        "molarMass": 233.31,
+        "CAS": "113-45-1",
+        "category": "stymulant",
+        "properties": {
+          "effect": "koncentracja, ADHD",
+          "taste": "lekko gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Modafinil",
+          "nameEN": "Modafinil",
+          "formula": "C15H15NO2S",
+          "molarMass": 273.35,
+          "CAS": "68693-11-8",
+          "availability": "recepta",
+          "legality": "kontrolowana",
+          "matchEffect": 60,
+          "matchTaste": 70,
+          "matchAppearance": 85,
+          "ratio": "20.00:200.00",
+          "ratioExplanation": "20mg Ritalin ≈ 200mg modafinil",
+          "notes": "Eugeroik, łagodniejszy profil"
+        },
+        {
+          "name": "Kofeina + L-Teanina",
+          "nameEN": "Caffeine + L-Theanine",
+          "formula": "C8H10N4O2 + C7H14N2O3",
+          "molarMass": 368.39,
+          "CAS": "N/A",
+          "availability": "suplementy",
+          "legality": "legalna",
+          "matchEffect": 35,
+          "matchTaste": 50,
+          "matchAppearance": 70,
+          "ratio": "20.00:200+100mg",
+          "ratioExplanation": "Stos nootropowy",
+          "notes": "Kofeina 200mg + L-Teanina 100mg"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Klonazepam",
+        "nameEN": "Clonazepam",
+        "formula": "C15H10ClN3O3",
+        "molarMass": 315.71,
+        "CAS": "1622-61-3",
+        "category": "benzodiazepina",
+        "properties": {
+          "effect": "anxiolityk, przeciwdrgawkowy",
+          "taste": "lekko gorzki",
+          "appearance": "białe tabletki"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Diazepam",
+          "nameEN": "Diazepam",
+          "formula": "C16H13ClN2O",
+          "molarMass": 284.74,
+          "CAS": "439-14-5",
+          "availability": "recepta",
+          "legality": "kontrolowana",
+          "matchEffect": 90,
+          "matchTaste": 85,
+          "matchAppearance": 80,
+          "ratio": "0.50:10.00",
+          "ratioExplanation": "0.5mg klonazepam ≈ 10mg diazepam",
+          "notes": "Klasyczna benzodiazepina"
+        },
+        {
+          "name": "Lorazepam",
+          "nameEN": "Lorazepam",
+          "formula": "C15H10Cl2N2O2",
+          "molarMass": 321.16,
+          "CAS": "846-49-1",
+          "availability": "recepta",
+          "legality": "kontrolowana",
+          "matchEffect": 95,
+          "matchTaste": 90,
+          "matchAppearance": 90,
+          "ratio": "0.50:1.00",
+          "ratioExplanation": "0.5mg klonazepam ≈ 1mg lorazepam",
+          "notes": "Podobna potencja"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Fenobarbital",
+        "nameEN": "Phenobarbital",
+        "formula": "C12H12N2O3",
+        "molarMass": 232.24,
+        "CAS": "50-06-6",
+        "category": "barbituran",
+        "properties": {
+          "effect": "sedacja, przeciwdrgawkowy",
+          "taste": "gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Primidon",
+          "nameEN": "Primidone",
+          "formula": "C12H14N2O2",
+          "molarMass": 218.25,
+          "CAS": "125-33-7",
+          "availability": "recepta",
+          "legality": "kontrolowana",
+          "matchEffect": 85,
+          "matchTaste": 80,
+          "matchAppearance": 85,
+          "ratio": "100.00:250.00",
+          "ratioExplanation": "Prolek fenobarbitalu",
+          "notes": "Metabolizowany do fenobarbitalu"
+        },
+        {
+          "name": "Walproinian sodu",
+          "nameEN": "Sodium Valproate",
+          "formula": "C8H15NaO2",
+          "molarMass": 166.19,
+          "CAS": "1069-66-5",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 70,
+          "matchTaste": 60,
+          "matchAppearance": 75,
+          "ratio": "100.00:500.00",
+          "ratioExplanation": "Inny mechanizm działania",
+          "notes": "Przeciwpadaczkowy, stabilizator nastroju"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Propofol",
+        "nameEN": "Propofol",
+        "formula": "C12H18O",
+        "molarMass": 178.27,
+        "CAS": "2078-54-8",
+        "category": "anestetyk",
+        "properties": {
+          "effect": "znieczulenie ogólne",
+          "taste": "N/A (dożylnie)",
+          "appearance": "biała emulsja"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Etomidat",
+          "nameEN": "Etomidate",
+          "formula": "C14H16N2O2",
+          "molarMass": 244.29,
+          "CAS": "33125-97-2",
+          "availability": "szpitalne",
+          "legality": "kontrolowana",
+          "matchEffect": 85,
+          "matchTaste": 0,
+          "matchAppearance": 70,
+          "ratio": "200.00:20.00",
+          "ratioExplanation": "200mg propofol ≈ 20mg etomidat",
+          "notes": "Mniejszy wpływ na hemodynamikę"
+        },
+        {
+          "name": "Ketamina",
+          "nameEN": "Ketamine",
+          "formula": "C13H16ClNO",
+          "molarMass": 237.73,
+          "CAS": "6740-88-1",
+          "availability": "szpitalne",
+          "legality": "kontrolowana",
+          "matchEffect": 75,
+          "matchTaste": 0,
+          "matchAppearance": 60,
+          "ratio": "200.00:100.00",
+          "ratioExplanation": "Znieczulenie dysocjacyjne",
+          "notes": "Zachowuje odruchy oddechowe"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Sertralina",
+        "nameEN": "Sertraline",
+        "formula": "C17H17Cl2N",
+        "molarMass": 306.23,
+        "CAS": "79617-96-2",
+        "category": "SSRI",
+        "properties": {
+          "effect": "antydepresant",
+          "taste": "gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Escitalopram",
+          "nameEN": "Escitalopram",
+          "formula": "C20H21FN2O",
+          "molarMass": 324.39,
+          "CAS": "128196-01-0",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 95,
+          "matchTaste": 90,
+          "matchAppearance": 90,
+          "ratio": "100.00:20.00",
+          "ratioExplanation": "100mg sertraliny ≈ 20mg escitalopramu",
+          "notes": "Najbardziej selektywny SSRI"
+        },
+        {
+          "name": "Fluoksetyna",
+          "nameEN": "Fluoxetine",
+          "formula": "C17H18F3NO",
+          "molarMass": 309.33,
+          "CAS": "54910-89-3",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 90,
+          "matchTaste": 85,
+          "matchAppearance": 85,
+          "ratio": "100.00:40.00",
+          "ratioExplanation": "100mg sertraliny ≈ 40mg fluoksetyny",
+          "notes": "Prozac - pierwszy SSRI"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "DMT",
+        "nameEN": "Dimethyltryptamine",
+        "formula": "C12H16N2",
+        "molarMass": 188.27,
+        "CAS": "61-50-7",
+        "category": "psychodelik",
+        "properties": {
+          "effect": "intensywne halucynacje",
+          "taste": "gorzki, plastikowy",
+          "appearance": "biały/żółty krystaliczny"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "5-MeO-DMT",
+          "nameEN": "5-Methoxy-DMT",
+          "formula": "C13H18N2O",
+          "molarMass": 218.30,
+          "CAS": "1019-45-0",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 85,
+          "matchTaste": 80,
+          "matchAppearance": 90,
+          "ratio": "30.00:10.00",
+          "ratioExplanation": "30mg DMT ≈ 10mg 5-MeO-DMT",
+          "notes": "Silniejszy, mniej wizualny"
+        },
+        {
+          "name": "Psylocybina",
+          "nameEN": "Psilocybin",
+          "formula": "C12H17N2O4P",
+          "molarMass": 284.25,
+          "CAS": "520-52-5",
+          "availability": "grzyby/czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 70,
+          "matchTaste": 50,
+          "matchAppearance": 60,
+          "ratio": "30.00:25.00",
+          "ratioExplanation": "Dłuższe działanie (4-6h)",
+          "notes": "Z grzybów Psilocybe"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Meskalina",
+        "nameEN": "Mescaline",
+        "formula": "C11H17NO3",
+        "molarMass": 211.26,
+        "CAS": "54-04-6",
+        "category": "psychodelik",
+        "properties": {
+          "effect": "halucynacje wzrokowe",
+          "taste": "bardzo gorzki",
+          "appearance": "biały krystaliczny"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "2C-B",
+          "nameEN": "2C-B",
+          "formula": "C10H14BrNO2",
+          "molarMass": 260.13,
+          "CAS": "66142-81-2",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 80,
+          "matchTaste": 70,
+          "matchAppearance": 85,
+          "ratio": "300.00:20.00",
+          "ratioExplanation": "300mg meskaliny ≈ 20mg 2C-B",
+          "notes": "Syntetyczna fenyloetyloamina"
+        },
+        {
+          "name": "LSD",
+          "nameEN": "LSD",
+          "formula": "C20H25N3O",
+          "molarMass": 323.43,
+          "CAS": "50-37-3",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 75,
+          "matchTaste": 0,
+          "matchAppearance": 30,
+          "ratio": "300.00:0.10",
+          "ratioExplanation": "300mg meskaliny ≈ 100µg LSD",
+          "notes": "Inny mechanizm, dłuższe działanie"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Salwinorina A",
+        "nameEN": "Salvinorin A",
+        "formula": "C23H28O8",
+        "molarMass": 432.46,
+        "CAS": "83729-01-5",
+        "category": "dysocjacyjny",
+        "properties": {
+          "effect": "dysocjacja, halucynacje",
+          "taste": "gorzki",
+          "appearance": "biały krystaliczny"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Ketamina",
+          "nameEN": "Ketamine",
+          "formula": "C13H16ClNO",
+          "molarMass": 237.73,
+          "CAS": "6740-88-1",
+          "availability": "szpitalne/czarny rynek",
+          "legality": "kontrolowana",
+          "matchEffect": 60,
+          "matchTaste": 50,
+          "matchAppearance": 70,
+          "ratio": "0.50:100.00",
+          "ratioExplanation": "0.5mg salwinorina ≈ 100mg ketamina",
+          "notes": "Dłuższe działanie dysocjacyjne"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "PCP",
+        "nameEN": "Phencyclidine",
+        "formula": "C17H25N",
+        "molarMass": 243.39,
+        "CAS": "77-10-1",
+        "category": "dysocjacyjny",
+        "properties": {
+          "effect": "dysocjacja, analgezja",
+          "taste": "chemiczny",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Ketamina",
+          "nameEN": "Ketamine",
+          "formula": "C13H16ClNO",
+          "molarMass": 237.73,
+          "CAS": "6740-88-1",
+          "availability": "szpitalne",
+          "legality": "kontrolowana",
+          "matchEffect": 70,
+          "matchTaste": 60,
+          "matchAppearance": 80,
+          "ratio": "10.00:100.00",
+          "ratioExplanation": "10mg PCP ≈ 100mg ketamina",
+          "notes": "Bezpieczniejszy profil"
+        },
+        {
+          "name": "MXE (Metoksketamina)",
+          "nameEN": "Methoxetamine",
+          "formula": "C15H21NO2",
+          "molarMass": 247.33,
+          "CAS": "1239908-48-5",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 80,
+          "matchTaste": 70,
+          "matchAppearance": 85,
+          "ratio": "10.00:50.00",
+          "ratioExplanation": "Dłuższe działanie",
+          "notes": "Analog ketaminy"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Atropina",
+        "nameEN": "Atropine",
+        "formula": "C17H23NO3",
+        "molarMass": 289.37,
+        "CAS": "51-55-8",
+        "category": "antycholinergik",
+        "properties": {
+          "effect": "rozszerza źrenice, tachykardia",
+          "taste": "gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Skopolamina",
+          "nameEN": "Scopolamine",
+          "formula": "C17H21NO4",
+          "molarMass": 303.35,
+          "CAS": "51-34-3",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 90,
+          "matchTaste": 85,
+          "matchAppearance": 90,
+          "ratio": "1.00:0.50",
+          "ratioExplanation": "Skopolamina ~2x silniejsza",
+          "notes": "Silniejszy efekt CNS"
+        },
+        {
+          "name": "Hioscyjamina",
+          "nameEN": "Hyoscyamine",
+          "formula": "C17H23NO3",
+          "molarMass": 289.37,
+          "CAS": "101-31-5",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 100,
+          "matchTaste": 95,
+          "matchAppearance": 100,
+          "ratio": "1.00:0.50",
+          "ratioExplanation": "L-izomer atropiny, 2x silniejszy",
+          "notes": "Aktywny enancjomer atropiny"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Nalokson",
+        "nameEN": "Naloxone",
+        "formula": "C19H21NO4",
+        "molarMass": 327.37,
+        "CAS": "465-65-6",
+        "category": "antagonista opioidowy",
+        "properties": {
+          "effect": "odwraca przedawkowanie opioidów",
+          "taste": "gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Naltrekson",
+          "nameEN": "Naltrexone",
+          "formula": "C20H23NO4",
+          "molarMass": 341.40,
+          "CAS": "16590-41-3",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 95,
+          "matchTaste": 90,
+          "matchAppearance": 95,
+          "ratio": "0.40:50.00",
+          "ratioExplanation": "Naltrekson doustnie, dłużej działa",
+          "notes": "Doustny antagonista, 24-72h działania"
+        },
+        {
+          "name": "Nalmefen",
+          "nameEN": "Nalmefene",
+          "formula": "C21H25NO3",
+          "molarMass": 339.43,
+          "CAS": "55096-26-9",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 98,
+          "matchTaste": 90,
+          "matchAppearance": 95,
+          "ratio": "0.40:20.00",
+          "ratioExplanation": "Dłuższy okres półtrwania",
+          "notes": "Nowszy antagonista opioidowy"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Flumazenil",
+        "nameEN": "Flumazenil",
+        "formula": "C15H14FN3O3",
+        "molarMass": 303.29,
+        "CAS": "78755-81-4",
+        "category": "antagonista GABA",
+        "properties": {
+          "effect": "odwraca sedację benzodiazepin",
+          "taste": "N/A (dożylnie)",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Aminofilina",
+          "nameEN": "Aminophylline",
+          "formula": "C16H24N10O4",
+          "molarMass": 420.43,
+          "CAS": "317-34-0",
+          "availability": "szpitalne",
+          "legality": "legalna",
+          "matchEffect": 30,
+          "matchTaste": 0,
+          "matchAppearance": 60,
+          "ratio": "0.30:250.00",
+          "ratioExplanation": "Niespecyficzny stymulant CNS",
+          "notes": "Słabsze, niespecyficzne działanie"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Adrenalina",
+        "nameEN": "Epinephrine",
+        "formula": "C9H13NO3",
+        "molarMass": 183.20,
+        "CAS": "51-43-4",
+        "category": "katecholamina",
+        "properties": {
+          "effect": "stymulacja α i β receptorów",
+          "taste": "N/A",
+          "appearance": "bezbarwny roztwór"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Noradrenalina",
+          "nameEN": "Norepinephrine",
+          "formula": "C8H11NO3",
+          "molarMass": 169.18,
+          "CAS": "51-41-2",
+          "availability": "szpitalne",
+          "legality": "kontrolowana",
+          "matchEffect": 80,
+          "matchTaste": 0,
+          "matchAppearance": 95,
+          "ratio": "1.00:1.00",
+          "ratioExplanation": "Silniejszy na α, słabszy na β2",
+          "notes": "Głównie α-agonista"
+        },
+        {
+          "name": "Fenylefryna",
+          "nameEN": "Phenylephrine",
+          "formula": "C9H13NO2",
+          "molarMass": 167.21,
+          "CAS": "59-42-7",
+          "availability": "apteka",
+          "legality": "legalna",
+          "matchEffect": 50,
+          "matchTaste": 0,
+          "matchAppearance": 80,
+          "ratio": "0.10:10.00",
+          "ratioExplanation": "Tylko α1-agonista",
+          "notes": "Brak efektu β"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Dopamina",
+        "nameEN": "Dopamine",
+        "formula": "C8H11NO2",
+        "molarMass": 153.18,
+        "CAS": "51-61-6",
+        "category": "katecholamina",
+        "properties": {
+          "effect": "stymulacja D1/D2, serca, nerek",
+          "taste": "N/A",
+          "appearance": "bezbarwny roztwór"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Dobutamina",
+          "nameEN": "Dobutamine",
+          "formula": "C18H23NO3",
+          "molarMass": 301.38,
+          "CAS": "34368-04-2",
+          "availability": "szpitalne",
+          "legality": "kontrolowana",
+          "matchEffect": 70,
+          "matchTaste": 0,
+          "matchAppearance": 90,
+          "ratio": "5.00:5.00",
+          "ratioExplanation": "Podobne dawkowanie µg/kg/min",
+          "notes": "Silniejszy β1-agonista"
+        },
+        {
+          "name": "L-DOPA",
+          "nameEN": "Levodopa",
+          "formula": "C9H11NO4",
+          "molarMass": 197.19,
+          "CAS": "59-92-7",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 40,
+          "matchTaste": 50,
+          "matchAppearance": 70,
+          "ratio": "N/A",
+          "ratioExplanation": "Prolek dopaminy, doustnie",
+          "notes": "W Parkinsonie"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Alprazolam",
+        "nameEN": "Alprazolam",
+        "formula": "C17H13ClN4",
+        "molarMass": 308.76,
+        "CAS": "28981-97-7",
+        "category": "benzodiazepina",
+        "properties": {
+          "effect": "anxiolityk, sedacja",
+          "taste": "lekko gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Etizolam",
+          "nameEN": "Etizolam",
+          "formula": "C17H15ClN4S",
+          "molarMass": 342.85,
+          "CAS": "40054-69-1",
+          "availability": "szara strefa",
+          "legality": "nielegalna w PL",
+          "matchEffect": 95,
+          "matchTaste": 90,
+          "ratio": "1.00:1.00",
+          "notes": "Tienodiazepina, podobna siła"
+        },
+        {
+          "name": "Bromazepam",
+          "nameEN": "Bromazepam",
+          "formula": "C14H10BrN3O",
+          "molarMass": 316.15,
+          "CAS": "1812-30-2",
+          "availability": "recepta",
+          "legality": "kontrolowana",
+          "matchEffect": 80,
+          "matchTaste": 85,
+          "ratio": "0.50:3.00",
+          "notes": "0.5mg alprazolam ≈ 3mg bromazepam"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Zolpidem",
+        "nameEN": "Zolpidem",
+        "formula": "C19H21N3O",
+        "molarMass": 307.39,
+        "CAS": "82626-48-0",
+        "category": "niebenzodiazepinowy hipnotyk",
+        "properties": {
+          "effect": "nasenny",
+          "taste": "gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Zopiklon",
+          "nameEN": "Zopiclone",
+          "formula": "C17H17ClN6O3",
+          "molarMass": 388.81,
+          "CAS": "43200-80-2",
+          "availability": "recepta",
+          "legality": "kontrolowana",
+          "matchEffect": 90,
+          "matchTaste": 70,
+          "ratio": "10.00:7.50",
+          "notes": "10mg zolpidem ≈ 7.5mg zopiklon"
+        },
+        {
+          "name": "Eszopiklon",
+          "nameEN": "Eszopiclone",
+          "formula": "C17H17ClN6O3",
+          "molarMass": 388.81,
+          "CAS": "138729-47-2",
+          "availability": "recepta",
+          "legality": "kontrolowana",
+          "matchEffect": 95,
+          "matchTaste": 75,
+          "ratio": "10.00:3.00",
+          "notes": "S-enancjomer zopiklonu"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Gabapentyna",
+        "nameEN": "Gabapentin",
+        "formula": "C9H17NO2",
+        "molarMass": 171.24,
+        "CAS": "60142-96-3",
+        "category": "gabapentynoidy",
+        "properties": {
+          "effect": "przeciwbólowy, przeciwdrgawkowy",
+          "taste": "lekko gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Pregabalina",
+          "nameEN": "Pregabalin",
+          "formula": "C8H17NO2",
+          "molarMass": 159.23,
+          "CAS": "148553-50-8",
+          "availability": "recepta",
+          "legality": "kontrolowana",
+          "matchEffect": 95,
+          "matchTaste": 90,
+          "ratio": "300.00:75.00",
+          "notes": "300mg gabapentyna ≈ 75mg pregabalina"
+        },
+        {
+          "name": "Fenibut",
+          "nameEN": "Phenibut",
+          "formula": "C10H13NO2",
+          "molarMass": 179.22,
+          "CAS": "1078-21-3",
+          "availability": "suplementy (niektóre kraje)",
+          "legality": "szara strefa",
+          "matchEffect": 70,
+          "matchTaste": 60,
+          "ratio": "300.00:500.00",
+          "notes": "Rosyjski nootropik GABA-ergiczny"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Buprenorfina",
+        "nameEN": "Buprenorphine",
+        "formula": "C29H41NO4",
+        "molarMass": 467.64,
+        "CAS": "52485-79-7",
+        "category": "opioid częściowy agonista",
+        "properties": {
+          "effect": "analgezja, terapia uzależnień",
+          "taste": "gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Metadon",
+          "nameEN": "Methadone",
+          "formula": "C21H27NO",
+          "molarMass": 309.44,
+          "CAS": "76-99-3",
+          "availability": "program substytucyjny",
+          "legality": "kontrolowana",
+          "matchEffect": 85,
+          "matchTaste": 80,
+          "ratio": "8.00:30.00",
+          "notes": "8mg buprenorfiny ≈ 30mg metadonu"
+        },
+        {
+          "name": "Morfina SR",
+          "nameEN": "Morphine SR",
+          "formula": "C17H19NO3",
+          "molarMass": 285.34,
+          "CAS": "57-27-2",
+          "availability": "recepta",
+          "legality": "kontrolowana",
+          "matchEffect": 80,
+          "matchTaste": 75,
+          "ratio": "8.00:90.00",
+          "notes": "8mg buprenorfiny ≈ 90mg morfiny"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Ibuprofein",
+        "nameEN": "Ibuprofen",
+        "formula": "C13H18O2",
+        "molarMass": 206.28,
+        "CAS": "15687-27-1",
+        "category": "NSAID",
+        "properties": {
+          "effect": "przeciwbólowy, przeciwzapalny",
+          "taste": "gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Diklofenak",
+          "nameEN": "Diclofenac",
+          "formula": "C14H11Cl2NO2",
+          "molarMass": 296.15,
+          "CAS": "15307-86-5",
+          "availability": "apteka",
+          "legality": "legalna",
+          "matchEffect": 95,
+          "matchTaste": 80,
+          "ratio": "400.00:50.00",
+          "notes": "400mg ibuprofen ≈ 50mg diklofenak"
+        },
+        {
+          "name": "Ketoprofen",
+          "nameEN": "Ketoprofen",
+          "formula": "C16H14O3",
+          "molarMass": 254.28,
+          "CAS": "22071-15-4",
+          "availability": "apteka",
+          "legality": "legalna",
+          "matchEffect": 90,
+          "matchTaste": 75,
+          "ratio": "400.00:50.00",
+          "notes": "Podobna siła działania"
+        },
+        {
+          "name": "Indometacyna",
+          "nameEN": "Indomethacin",
+          "formula": "C19H16ClNO4",
+          "molarMass": 357.79,
+          "CAS": "53-86-1",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 95,
+          "matchTaste": 70,
+          "ratio": "400.00:25.00",
+          "notes": "Silniejszy, więcej działań niepożądanych"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Amitryptylina",
+        "nameEN": "Amitriptyline",
+        "formula": "C20H23N",
+        "molarMass": 277.40,
+        "CAS": "50-48-6",
+        "category": "TCA antydepresant",
+        "properties": {
+          "effect": "antydepresant, przeciwbólowy",
+          "taste": "gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Nortryptylina",
+          "nameEN": "Nortriptyline",
+          "formula": "C19H21N",
+          "molarMass": 263.38,
+          "CAS": "72-69-5",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 90,
+          "matchTaste": 85,
+          "ratio": "75.00:50.00",
+          "notes": "Aktywny metabolit amitryptyliny"
+        },
+        {
+          "name": "Imipramina",
+          "nameEN": "Imipramine",
+          "formula": "C19H24N2",
+          "molarMass": 280.41,
+          "CAS": "50-49-7",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 85,
+          "matchTaste": 80,
+          "ratio": "75.00:75.00",
+          "notes": "Pierwszy TCA"
+        },
+        {
+          "name": "Duloksetyna",
+          "nameEN": "Duloxetine",
+          "formula": "C18H19NOS",
+          "molarMass": 297.41,
+          "CAS": "116539-59-4",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 80,
+          "matchTaste": 75,
+          "ratio": "75.00:60.00",
+          "notes": "SNRI, nowocześniejszy profil"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Kwetiapina",
+        "nameEN": "Quetiapine",
+        "formula": "C21H25N3O2S",
+        "molarMass": 383.51,
+        "CAS": "111974-69-7",
+        "category": "atypowy neuroleptyk",
+        "properties": {
+          "effect": "przeciwpsychotyczny, nasenny",
+          "taste": "gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Olanzapina",
+          "nameEN": "Olanzapine",
+          "formula": "C17H20N4S",
+          "molarMass": 312.43,
+          "CAS": "132539-06-1",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 90,
+          "matchTaste": 85,
+          "ratio": "300.00:10.00",
+          "notes": "300mg kwetiapiny ≈ 10mg olanzapiny"
+        },
+        {
+          "name": "Risperidon",
+          "nameEN": "Risperidone",
+          "formula": "C23H27FN4O2",
+          "molarMass": 410.48,
+          "CAS": "106266-06-2",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 85,
+          "matchTaste": 80,
+          "ratio": "300.00:2.00",
+          "notes": "300mg kwetiapiny ≈ 2mg risperidonu"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Haloperidol",
+        "nameEN": "Haloperidol",
+        "formula": "C21H23ClFNO2",
+        "molarMass": 375.86,
+        "CAS": "52-86-8",
+        "category": "typowy neuroleptyk",
+        "properties": {
+          "effect": "silny przeciwpsychotyczny",
+          "taste": "gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Droperidol",
+          "nameEN": "Droperidol",
+          "formula": "C22H22FN3O2",
+          "molarMass": 379.43,
+          "CAS": "548-73-2",
+          "availability": "szpitalne",
+          "legality": "kontrolowana",
+          "matchEffect": 90,
+          "matchTaste": 0,
+          "ratio": "5.00:2.50",
+          "notes": "Krótsze działanie"
+        },
+        {
+          "name": "Chlorpromazyna",
+          "nameEN": "Chlorpromazine",
+          "formula": "C17H19ClN2S",
+          "molarMass": 318.86,
+          "CAS": "50-53-3",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 80,
+          "matchTaste": 75,
+          "ratio": "5.00:100.00",
+          "notes": "5mg haloperidol ≈ 100mg chlorpromazyna"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Trazodone",
+        "nameEN": "Trazodone",
+        "formula": "C19H22ClN5O",
+        "molarMass": 371.86,
+        "CAS": "19794-93-5",
+        "category": "SARI antydepresant",
+        "properties": {
+          "effect": "antydepresant, nasenny",
+          "taste": "gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Mirtazapina",
+          "nameEN": "Mirtazapine",
+          "formula": "C17H19N3",
+          "molarMass": 265.35,
+          "CAS": "61337-67-5",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 85,
+          "matchTaste": 80,
+          "ratio": "100.00:15.00",
+          "notes": "Podobny profil sedatywny"
+        },
+        {
+          "name": "Agomelatyna",
+          "nameEN": "Agomelatine",
+          "formula": "C15H17NO2",
+          "molarMass": 243.30,
+          "CAS": "138112-76-2",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 70,
+          "matchTaste": 75,
+          "ratio": "100.00:25.00",
+          "notes": "Agonista MT1/MT2"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Karfentanyl",
+        "nameEN": "Carfentanil",
+        "formula": "C24H30N2O3",
+        "molarMass": 394.51,
+        "CAS": "59708-52-0",
+        "category": "ultra-potentny opioid",
+        "properties": {
+          "effect": "10000x silniejszy od morfiny",
+          "taste": "N/A",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Fentanyl",
+          "nameEN": "Fentanyl",
+          "formula": "C22H28N2O",
+          "molarMass": 336.47,
+          "CAS": "437-38-7",
+          "availability": "szpitalne",
+          "legality": "kontrolowana",
+          "matchEffect": 85,
+          "matchTaste": 0,
+          "ratio": "0.01:1.00",
+          "notes": "10µg karfentanyl ≈ 1mg fentanyl"
+        },
+        {
+          "name": "Sufentanyl",
+          "nameEN": "Sufentanil",
+          "formula": "C22H30N2O2S",
+          "molarMass": 386.55,
+          "CAS": "56030-54-7",
+          "availability": "szpitalne",
+          "legality": "kontrolowana",
+          "matchEffect": 90,
+          "matchTaste": 0,
+          "ratio": "0.01:0.10",
+          "notes": "10µg karfentanyl ≈ 100µg sufentanyl"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Barbital",
+        "nameEN": "Barbital",
+        "formula": "C8H12N2O3",
+        "molarMass": 184.19,
+        "CAS": "57-44-3",
+        "category": "barbituran",
+        "properties": {
+          "effect": "sedacja, nasenny",
+          "taste": "gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Sekobarbital",
+          "nameEN": "Secobarbital",
+          "formula": "C12H18N2O3",
+          "molarMass": 238.28,
+          "CAS": "76-73-3",
+          "availability": "wycofany",
+          "legality": "kontrolowana",
+          "matchEffect": 95,
+          "matchTaste": 90,
+          "ratio": "100.00:100.00",
+          "notes": "Krótko działający"
+        },
+        {
+          "name": "Pentobarbital",
+          "nameEN": "Pentobarbital",
+          "formula": "C11H18N2O3",
+          "molarMass": 226.27,
+          "CAS": "76-74-4",
+          "availability": "weterynaryjny",
+          "legality": "kontrolowana",
+          "matchEffect": 95,
+          "matchTaste": 85,
+          "ratio": "100.00:100.00",
+          "notes": "Eutanazja, narkoanaliza"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Melatonina",
+        "nameEN": "Melatonin",
+        "formula": "C13H16N2O2",
+        "molarMass": 232.28,
+        "CAS": "73-31-4",
+        "category": "hormon",
+        "properties": {
+          "effect": "regulacja snu",
+          "taste": "neutralny",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Ramelteon",
+          "nameEN": "Ramelteon",
+          "formula": "C16H21NO2",
+          "molarMass": 259.34,
+          "CAS": "196597-26-9",
+          "availability": "recepta (USA)",
+          "legality": "legalna",
+          "matchEffect": 95,
+          "matchTaste": 80,
+          "ratio": "3.00:8.00",
+          "notes": "Agonista MT1/MT2"
+        },
+        {
+          "name": "Tasimelteon",
+          "nameEN": "Tasimelteon",
+          "formula": "C15H19NO2",
+          "molarMass": 245.32,
+          "CAS": "609799-22-6",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 90,
+          "matchTaste": 75,
+          "ratio": "3.00:20.00",
+          "notes": "Non-24h sleep disorder"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Tiopental",
+        "nameEN": "Thiopental",
+        "formula": "C11H18N2O2S",
+        "molarMass": 242.34,
+        "CAS": "76-75-5",
+        "category": "barbituran dożylny",
+        "properties": {
+          "effect": "indukcja znieczulenia",
+          "taste": "N/A",
+          "appearance": "żółtawy proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Metoheksital",
+          "nameEN": "Methohexital",
+          "formula": "C14H18N2O3",
+          "molarMass": 262.30,
+          "CAS": "151-83-7",
+          "availability": "szpitalne",
+          "legality": "kontrolowana",
+          "matchEffect": 95,
+          "matchTaste": 0,
+          "ratio": "250.00:100.00",
+          "notes": "Krótsze działanie"
+        },
+        {
+          "name": "Propofol",
+          "nameEN": "Propofol",
+          "formula": "C12H18O",
+          "molarMass": 178.27,
+          "CAS": "2078-54-8",
+          "availability": "szpitalne",
+          "legality": "kontrolowana",
+          "matchEffect": 90,
+          "matchTaste": 0,
+          "ratio": "250.00:200.00",
+          "notes": "Złoty standard indukcji"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Ksylazyna",
+        "nameEN": "Xylazine",
+        "formula": "C12H16N2S",
+        "molarMass": 220.33,
+        "CAS": "7361-61-7",
+        "category": "α2-agonista",
+        "properties": {
+          "effect": "sedacja, analgezja",
+          "taste": "gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Deksmedetomidyna",
+          "nameEN": "Dexmedetomidine",
+          "formula": "C13H16N2",
+          "molarMass": 200.28,
+          "CAS": "113775-47-6",
+          "availability": "szpitalne",
+          "legality": "kontrolowana",
+          "matchEffect": 95,
+          "matchTaste": 0,
+          "ratio": "20.00:0.20",
+          "notes": "Selektywny α2-agonista"
+        },
+        {
+          "name": "Klonidyna",
+          "nameEN": "Clonidine",
+          "formula": "C9H9Cl2N3",
+          "molarMass": 230.09,
+          "CAS": "4205-90-7",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 70,
+          "matchTaste": 60,
+          "ratio": "20.00:0.15",
+          "notes": "Antyhipertensyjny α2-agonista"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Cyklopropan",
+        "nameEN": "Cyclopropane",
+        "formula": "C3H6",
+        "molarMass": 42.08,
+        "CAS": "75-19-4",
+        "category": "anestetyk wziewny",
+        "properties": {
+          "effect": "znieczulenie ogólne",
+          "taste": "słodkawy",
+          "appearance": "bezbarwny gaz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Sewofluran",
+          "nameEN": "Sevoflurane",
+          "formula": "C4H3F7O",
+          "molarMass": 200.05,
+          "CAS": "28523-86-6",
+          "availability": "szpitalne",
+          "legality": "kontrolowana",
+          "matchEffect": 95,
+          "matchTaste": 80,
+          "ratio": "N/A",
+          "notes": "MAC 2.0%, preferowany"
+        },
+        {
+          "name": "Desfluran",
+          "nameEN": "Desflurane",
+          "formula": "C3H2F6O",
+          "molarMass": 168.04,
+          "CAS": "57041-67-5",
+          "availability": "szpitalne",
+          "legality": "kontrolowana",
+          "matchEffect": 90,
+          "matchTaste": 60,
+          "ratio": "N/A",
+          "notes": "MAC 6.0%, szybkie wybudzenie"
+        },
+        {
+          "name": "Izofluran",
+          "nameEN": "Isoflurane",
+          "formula": "C3H2ClF5O",
+          "molarMass": 184.49,
+          "CAS": "26675-46-7",
+          "availability": "szpitalne",
+          "legality": "kontrolowana",
+          "matchEffect": 95,
+          "matchTaste": 50,
+          "ratio": "N/A",
+          "notes": "MAC 1.2%"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Podtlenek azotu",
+        "nameEN": "Nitrous Oxide",
+        "formula": "N2O",
+        "molarMass": 44.01,
+        "CAS": "10024-97-2",
+        "category": "anestetyk wziewny",
+        "properties": {
+          "effect": "analgezja, euforia",
+          "taste": "słodkawy",
+          "appearance": "bezbarwny gaz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Ksenon",
+          "nameEN": "Xenon",
+          "formula": "Xe",
+          "molarMass": 131.29,
+          "CAS": "7440-63-3",
+          "availability": "eksperymentalne",
+          "legality": "legalna",
+          "matchEffect": 95,
+          "matchTaste": 0,
+          "ratio": "N/A",
+          "notes": "MAC 63%, bardzo drogi"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Heroina diacetylmorfina",
+        "nameEN": "Heroin (Diacetylmorphine)",
+        "formula": "C21H23NO5",
+        "molarMass": 369.41,
+        "CAS": "561-27-3",
+        "category": "opioid półsyntetyczny",
+        "properties": {
+          "effect": "euforia opioidowa, analgezja",
+          "taste": "gorzki, ocetowy",
+          "appearance": "biały/brązowy proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Hydromorfon",
+          "nameEN": "Hydromorphone",
+          "formula": "C17H19NO3",
+          "molarMass": 285.34,
+          "CAS": "466-99-9",
+          "availability": "recepta",
+          "legality": "kontrolowana",
+          "matchEffect": 90,
+          "matchTaste": 80,
+          "ratio": "10.00:2.00",
+          "notes": "10mg heroiny ≈ 2mg hydromorfonu"
+        },
+        {
+          "name": "Oksymorfon",
+          "nameEN": "Oxymorphone",
+          "formula": "C17H19NO4",
+          "molarMass": 301.34,
+          "CAS": "76-41-5",
+          "availability": "recepta (USA)",
+          "legality": "kontrolowana",
+          "matchEffect": 95,
+          "matchTaste": 85,
+          "ratio": "10.00:1.50",
+          "notes": "Bardzo silny"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "4-MMC Mefedron",
+        "nameEN": "Mephedrone",
+        "formula": "C11H15NO",
+        "molarMass": 177.24,
+        "CAS": "1189805-46-6",
+        "category": "syntetyczny katynon",
+        "properties": {
+          "effect": "stymulacja, empatia",
+          "taste": "chemiczny",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "3-MMC",
+          "nameEN": "3-Methylmethcathinone",
+          "formula": "C11H15NO",
+          "molarMass": 177.24,
+          "CAS": "1246816-62-5",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 85,
+          "matchTaste": 90,
+          "ratio": "1.00:1.20",
+          "notes": "Izomer, słabszy efekt serotoninowy"
+        },
+        {
+          "name": "4-CMC",
+          "nameEN": "4-Chloromethcathinone",
+          "formula": "C10H12ClNO",
+          "molarMass": 197.66,
+          "CAS": "1225843-86-6",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 70,
+          "matchTaste": 80,
+          "ratio": "1.00:1.50",
+          "notes": "Chlorowany analog"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "α-PVP Flakka",
+        "nameEN": "alpha-PVP",
+        "formula": "C15H21NO",
+        "molarMass": 231.33,
+        "CAS": "14530-33-7",
+        "category": "pirowalerony",
+        "properties": {
+          "effect": "silna stymulacja, psychoza",
+          "taste": "chemiczny",
+          "appearance": "białe kryształy"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "MDPV",
+          "nameEN": "MDPV",
+          "formula": "C16H21NO3",
+          "molarMass": 275.34,
+          "CAS": "687603-66-3",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 95,
+          "matchTaste": 85,
+          "ratio": "1.00:1.00",
+          "notes": "Prekursor α-PVP"
+        },
+        {
+          "name": "Pyrowalerone",
+          "nameEN": "Pyrovalerone",
+          "formula": "C16H23NO",
+          "molarMass": 245.36,
+          "CAS": "3563-49-3",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 80,
+          "matchTaste": 75,
+          "ratio": "1.00:2.00",
+          "notes": "Oryginalna molekuła"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "DOB",
+        "nameEN": "DOB (Brolamfetamine)",
+        "formula": "C11H16BrNO2",
+        "molarMass": 274.15,
+        "CAS": "64638-07-9",
+        "category": "psychodelik fenyloetyloaminowy",
+        "properties": {
+          "effect": "halucynacje 18-24h",
+          "taste": "metaliczny",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "DOM",
+          "nameEN": "DOM (STP)",
+          "formula": "C12H19NO2",
+          "molarMass": 209.28,
+          "CAS": "15588-95-1",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 90,
+          "matchTaste": 80,
+          "ratio": "1.00:3.00",
+          "notes": "1mg DOB ≈ 3mg DOM"
+        },
+        {
+          "name": "DOC",
+          "nameEN": "DOC",
+          "formula": "C11H16ClNO2",
+          "molarMass": 229.70,
+          "CAS": "123431-31-2",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 95,
+          "matchTaste": 85,
+          "ratio": "1.00:1.50",
+          "notes": "Chlorowany analog"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "NBOMe-25I",
+        "nameEN": "25I-NBOMe",
+        "formula": "C18H22INO3",
+        "molarMass": 427.28,
+        "CAS": "919797-19-6",
+        "category": "psychodelik NBOMe",
+        "properties": {
+          "effect": "silne wizje, toksyczne",
+          "taste": "metaliczny, gorzki",
+          "appearance": "biały proszek/blottery"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "25C-NBOMe",
+          "nameEN": "25C-NBOMe",
+          "formula": "C18H22ClNO3",
+          "molarMass": 335.82,
+          "CAS": "1227608-02-7",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 90,
+          "matchTaste": 95,
+          "ratio": "0.50:0.75",
+          "notes": "Chlorowany, nieco słabszy"
+        },
+        {
+          "name": "LSD",
+          "nameEN": "LSD",
+          "formula": "C20H25N3O",
+          "molarMass": 323.43,
+          "CAS": "50-37-3",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 80,
+          "matchTaste": 0,
+          "ratio": "0.50:0.10",
+          "notes": "Bezpieczniejszy profil"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Metoksetamina MXE",
+        "nameEN": "Methoxetamine",
+        "formula": "C15H21NO2",
+        "molarMass": 247.33,
+        "CAS": "1239908-48-5",
+        "category": "dysocjacyjny",
+        "properties": {
+          "effect": "dysocjacja, M-hole",
+          "taste": "chemiczny",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "DCK (Deschloroketamina)",
+          "nameEN": "Deschloroketamine",
+          "formula": "C13H17NO",
+          "molarMass": 203.28,
+          "CAS": "4631-27-0",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 80,
+          "matchTaste": 85,
+          "ratio": "50.00:30.00",
+          "notes": "Dłuższe działanie"
+        },
+        {
+          "name": "2F-DCK (2-Fluorodeschloroketamina)",
+          "nameEN": "2-Fluorodeschloroketamine",
+          "formula": "C13H16FNO",
+          "molarMass": 221.27,
+          "CAS": "111982-49-1",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 85,
+          "matchTaste": 80,
+          "ratio": "50.00:40.00",
+          "notes": "Fluorowany analog"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Fencyklidyna PCP",
+        "nameEN": "Phencyclidine",
+        "formula": "C17H25N",
+        "molarMass": 243.39,
+        "CAS": "77-10-1",
+        "category": "dysocjacyjny",
+        "properties": {
+          "effect": "dysocjacja, agresja",
+          "taste": "chemiczny",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "3-MeO-PCP",
+          "nameEN": "3-Methoxyphencyclidine",
+          "formula": "C18H27NO",
+          "molarMass": 273.41,
+          "CAS": "72242-03-6",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 85,
+          "matchTaste": 80,
+          "ratio": "5.00:10.00",
+          "notes": "Metoksylowany analog"
+        },
+        {
+          "name": "3-HO-PCP",
+          "nameEN": "3-Hydroxyphencyclidine",
+          "formula": "C17H25NO",
+          "molarMass": 259.39,
+          "CAS": "79787-43-2",
+          "availability": "czarny rynek",
+          "legality": "nielegalna",
+          "matchEffect": 80,
+          "matchTaste": 75,
+          "ratio": "5.00:8.00",
+          "notes": "Efekt opioidowy dodatkowo"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Tlenek rtęci(II)",
+        "nameEN": "Mercury(II) oxide",
+        "formula": "HgO",
+        "molarMass": 216.59,
+        "CAS": "21908-53-2",
+        "category": "związek nieorganiczny toksyczny",
+        "properties": {
+          "effect": "neurotoksyczny",
+          "taste": "N/A",
+          "appearance": "czerwony/żółty proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Chlorek rtęci(II)",
+          "nameEN": "Mercury(II) chloride",
+          "formula": "HgCl2",
+          "molarMass": 271.52,
+          "CAS": "7487-94-7",
+          "availability": "chemikalia",
+          "legality": "kontrolowana",
+          "matchEffect": 95,
+          "matchTaste": 0,
+          "ratio": "1.00:1.25",
+          "notes": "Sublimujący, bardzo toksyczny"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Tlenek arsenu(III)",
+        "nameEN": "Arsenic trioxide",
+        "formula": "As2O3",
+        "molarMass": 197.84,
+        "CAS": "1327-53-3",
+        "category": "trucizna nieorganiczna",
+        "properties": {
+          "effect": "inhibicja enzymów, śmierć",
+          "taste": "bezsmakowy",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Arsenian sodu",
+          "nameEN": "Sodium arsenate",
+          "formula": "Na3AsO4",
+          "molarMass": 207.89,
+          "CAS": "7631-89-2",
+          "availability": "chemikalia specjalistyczne",
+          "legality": "kontrolowana",
+          "matchEffect": 90,
+          "matchTaste": 0,
+          "ratio": "1.00:1.05",
+          "notes": "Rozpuszczalny"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Rycyna",
+        "nameEN": "Ricin",
+        "formula": "protein",
+        "molarMass": 65000,
+        "CAS": "9009-86-3",
+        "category": "toksyna biologiczna",
+        "properties": {
+          "effect": "inhibicja syntezy białek",
+          "taste": "N/A",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Abryna",
+          "nameEN": "Abrin",
+          "formula": "protein",
+          "molarMass": 63000,
+          "CAS": "1393-62-0",
+          "availability": "z nasion Abrus precatorius",
+          "legality": "nielegalna (broń biologiczna)",
+          "matchEffect": 95,
+          "matchTaste": 0,
+          "ratio": "1.00:1.00",
+          "notes": "Podobny mechanizm"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Toksyna botulinowa",
+        "nameEN": "Botulinum toxin",
+        "formula": "protein",
+        "molarMass": 150000,
+        "CAS": "93384-43-1",
+        "category": "neurotoksyna",
+        "properties": {
+          "effect": "paraliż mięśni",
+          "taste": "N/A",
+          "appearance": "białe kryształy"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Toksyna tężcowa",
+          "nameEN": "Tetanus toxin",
+          "formula": "protein",
+          "molarMass": 150000,
+          "CAS": "N/A",
+          "availability": "laboratoryjne",
+          "legality": "kontrolowana",
+          "matchEffect": 70,
+          "matchTaste": 0,
+          "ratio": "N/A",
+          "notes": "Odwrotny efekt (spastyczny)"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Strychnina",
+        "nameEN": "Strychnine",
+        "formula": "C21H22N2O2",
+        "molarMass": 334.41,
+        "CAS": "57-24-9",
+        "category": "alkaloid toksyczny",
+        "properties": {
+          "effect": "drgawki, śmierć",
+          "taste": "ekstremalnie gorzki",
+          "appearance": "białe kryształy"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Brucyna",
+          "nameEN": "Brucine",
+          "formula": "C23H26N2O4",
+          "molarMass": 394.46,
+          "CAS": "357-57-3",
+          "availability": "chemikalia",
+          "legality": "kontrolowana",
+          "matchEffect": 60,
+          "matchTaste": 95,
+          "ratio": "30.00:100.00",
+          "notes": "~3x słabsza od strychniny"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Akonityna",
+        "nameEN": "Aconitine",
+        "formula": "C34H47NO11",
+        "molarMass": 645.74,
+        "CAS": "302-27-2",
+        "category": "alkaloid toksyczny",
+        "properties": {
+          "effect": "arytmia, śmierć",
+          "taste": "początkowo piekący, potem drętwienie",
+          "appearance": "białe kryształy"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Mezakonityna",
+          "nameEN": "Mesaconitine",
+          "formula": "C33H45NO11",
+          "molarMass": 631.71,
+          "CAS": "2752-64-9",
+          "availability": "ekstrakt z Aconitum",
+          "legality": "kontrolowana",
+          "matchEffect": 80,
+          "matchTaste": 90,
+          "ratio": "1.00:2.00",
+          "notes": "Pokrewny alkaloid"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Tetrodotoksyna TTX",
+        "nameEN": "Tetrodotoxin",
+        "formula": "C11H17N3O8",
+        "molarMass": 319.27,
+        "CAS": "4368-28-9",
+        "category": "neurotoksyna",
+        "properties": {
+          "effect": "blokada kanałów Na+",
+          "taste": "N/A (śmiertelna dawka mikrogramy)",
+          "appearance": "białe kryształy"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Saksytoksyna",
+          "nameEN": "Saxitoxin",
+          "formula": "C10H17N7O4",
+          "molarMass": 299.29,
+          "CAS": "35523-89-8",
+          "availability": "dinoflagellata",
+          "legality": "kontrolowana (broń biologiczna)",
+          "matchEffect": 95,
+          "matchTaste": 0,
+          "ratio": "1.00:0.80",
+          "notes": "Ten sam mechanizm"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Digitalina",
+        "nameEN": "Digitalis glycosides",
+        "formula": "C36H56O14",
+        "molarMass": 764.83,
+        "CAS": "mixed",
+        "category": "glikozyd nasercowy",
+        "properties": {
+          "effect": "zwolnienie akcji serca",
+          "taste": "gorzki",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Digoksyna",
+          "nameEN": "Digoxin",
+          "formula": "C41H64O14",
+          "molarMass": 780.94,
+          "CAS": "20830-75-5",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 95,
+          "matchTaste": 90,
+          "ratio": "100.00:0.25",
+          "notes": "Standaryzowany glikozyd"
+        },
+        {
+          "name": "Digitoksyna",
+          "nameEN": "Digitoxin",
+          "formula": "C41H64O13",
+          "molarMass": 764.94,
+          "CAS": "71-63-6",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 90,
+          "matchTaste": 85,
+          "ratio": "100.00:0.10",
+          "notes": "Dłuższy T1/2"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Warfaryna",
+        "nameEN": "Warfarin",
+        "formula": "C19H16O4",
+        "molarMass": 308.33,
+        "CAS": "81-81-2",
+        "category": "antykoagulant",
+        "properties": {
+          "effect": "inhibicja witaminy K",
+          "taste": "bez smaku",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Acenokumarol",
+          "nameEN": "Acenocoumarol",
+          "formula": "C19H15NO6",
+          "molarMass": 353.33,
+          "CAS": "152-72-7",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 95,
+          "matchTaste": 90,
+          "ratio": "5.00:2.00",
+          "notes": "Krótszy T1/2"
+        },
+        {
+          "name": "Fenprokumon",
+          "nameEN": "Phenprocoumon",
+          "formula": "C18H16O3",
+          "molarMass": 280.32,
+          "CAS": "435-97-2",
+          "availability": "recepta (Europa)",
+          "legality": "legalna",
+          "matchEffect": 95,
+          "matchTaste": 85,
+          "ratio": "5.00:1.50",
+          "notes": "Dłuższy T1/2"
+        },
+        {
+          "name": "Dabigatran",
+          "nameEN": "Dabigatran",
+          "formula": "C25H25N7O3",
+          "molarMass": 471.51,
+          "CAS": "211915-06-9",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 90,
+          "matchTaste": 80,
+          "ratio": "N/A",
+          "notes": "DOAC, bezpośredni inhibitor trombiny"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Heparyna",
+        "nameEN": "Heparin",
+        "formula": "polymer",
+        "molarMass": 15000,
+        "CAS": "9005-49-6",
+        "category": "antykoagulant",
+        "properties": {
+          "effect": "aktywacja antytrombiny III",
+          "taste": "N/A (dożylnie)",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Enoksaparyna",
+          "nameEN": "Enoxaparin",
+          "formula": "polymer",
+          "molarMass": 4500,
+          "CAS": "9041-08-1",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 90,
+          "matchTaste": 0,
+          "ratio": "5000U:40mg",
+          "notes": "LMWH, podskórnie"
+        },
+        {
+          "name": "Fondaparynuks",
+          "nameEN": "Fondaparinux",
+          "formula": "C31H43N3O49S8Na10",
+          "molarMass": 1728.08,
+          "CAS": "114870-03-0",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 85,
+          "matchTaste": 0,
+          "ratio": "5000U:2.5mg",
+          "notes": "Syntetyczny pentasacharyd"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Arsen metaliczny",
+        "nameEN": "Arsenic",
+        "formula": "As",
+        "molarMass": 74.92,
+        "CAS": "7440-38-2",
+        "category": "pierwiastek toksyczny",
+        "properties": {
+          "effect": "zatrucie przewlekłe",
+          "taste": "metaliczny",
+          "appearance": "szary metal"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Antymon",
+          "nameEN": "Antimony",
+          "formula": "Sb",
+          "molarMass": 121.76,
+          "CAS": "7440-36-0",
+          "availability": "chemikalia",
+          "legality": "legalna",
+          "matchEffect": 60,
+          "matchTaste": 70,
+          "ratio": "N/A",
+          "notes": "Podobna toksyczność, słabsza"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Tal",
+        "nameEN": "Thallium",
+        "formula": "Tl",
+        "molarMass": 204.38,
+        "CAS": "7440-28-0",
+        "category": "metal toksyczny",
+        "properties": {
+          "effect": "wypadanie włosów, neuropatia, śmierć",
+          "taste": "bez smaku",
+          "appearance": "miękki szary metal"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Siarczan talu(I)",
+          "nameEN": "Thallium(I) sulfate",
+          "formula": "Tl2SO4",
+          "molarMass": 504.82,
+          "CAS": "7446-18-6",
+          "availability": "chemikalia specjalistyczne",
+          "legality": "kontrolowana",
+          "matchEffect": 100,
+          "matchTaste": 0,
+          "ratio": "1.00:1.20",
+          "notes": "Rozpuszczalna forma"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Ołów",
+        "nameEN": "Lead",
+        "formula": "Pb",
+        "molarMass": 207.2,
+        "CAS": "7439-92-1",
+        "category": "metal toksyczny",
+        "properties": {
+          "effect": "neurotoksyczność, anemia",
+          "taste": "słodkawy",
+          "appearance": "miękki szary metal"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Octan ołowiu",
+          "nameEN": "Lead(II) acetate",
+          "formula": "Pb(CH3COO)2",
+          "molarMass": 325.29,
+          "CAS": "301-04-2",
+          "availability": "chemikalia",
+          "legality": "kontrolowana",
+          "matchEffect": 100,
+          "matchTaste": 95,
+          "ratio": "1.00:1.57",
+          "notes": "Cukier ołowiowy, słodki smak"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Kwas fluorowodorowy",
+        "nameEN": "Hydrofluoric acid",
+        "formula": "HF",
+        "molarMass": 20.01,
+        "CAS": "7664-39-3",
+        "category": "kwas żrący",
+        "properties": {
+          "effect": "oparzenia, hipokalcemia",
+          "taste": "kwaśny, piekący",
+          "appearance": "bezbarwna ciecz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Fluorek amonu",
+          "nameEN": "Ammonium fluoride",
+          "formula": "NH4F",
+          "molarMass": 37.04,
+          "CAS": "12125-01-8",
+          "availability": "chemikalia",
+          "legality": "legalna",
+          "matchEffect": 70,
+          "matchTaste": 60,
+          "ratio": "N/A",
+          "notes": "Źródło jonów F-"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Sarin",
+        "nameEN": "Sarin (GB)",
+        "formula": "C4H10FO2P",
+        "molarMass": 140.09,
+        "CAS": "107-44-8",
+        "category": "bojowy środek chemiczny",
+        "properties": {
+          "effect": "inhibicja AChE, śmierć",
+          "taste": "N/A (gazowy)",
+          "appearance": "bezbarwna ciecz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Soman",
+          "nameEN": "Soman (GD)",
+          "formula": "C7H16FO2P",
+          "molarMass": 182.17,
+          "CAS": "96-64-0",
+          "availability": "broń chemiczna",
+          "legality": "zakazana (CWC)",
+          "matchEffect": 95,
+          "matchTaste": 0,
+          "ratio": "1.00:0.50",
+          "notes": "Szybsze starzenie AChE"
+        },
+        {
+          "name": "VX",
+          "nameEN": "VX",
+          "formula": "C11H26NO2PS",
+          "molarMass": 267.37,
+          "CAS": "50782-69-9",
+          "availability": "broń chemiczna",
+          "legality": "zakazana (CWC)",
+          "matchEffect": 100,
+          "matchTaste": 0,
+          "ratio": "1.00:0.01",
+          "notes": "100x silniejszy od sarinu"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Gaz musztardowy",
+        "nameEN": "Mustard gas",
+        "formula": "C4H8Cl2S",
+        "molarMass": 159.08,
+        "CAS": "505-60-2",
+        "category": "bojowy środek chemiczny",
+        "properties": {
+          "effect": "pęcherze, rak",
+          "taste": "czosnkowo-musztardowy",
+          "appearance": "oleista ciecz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Luizyt",
+          "nameEN": "Lewisite",
+          "formula": "C2H2AsCl3",
+          "molarMass": 207.32,
+          "CAS": "541-25-3",
+          "availability": "broń chemiczna",
+          "legality": "zakazana",
+          "matchEffect": 90,
+          "matchTaste": 50,
+          "ratio": "1.00:1.00",
+          "notes": "Arsenowy pęcherzyk"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Fosgen",
+        "nameEN": "Phosgene",
+        "formula": "COCl2",
+        "molarMass": 98.92,
+        "CAS": "75-44-5",
+        "category": "gaz duszący",
+        "properties": {
+          "effect": "obrzęk płuc",
+          "taste": "siano/świeżo skoszona trawa",
+          "appearance": "bezbarwny gaz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Difosfogen",
+          "nameEN": "Diphosgene",
+          "formula": "ClCOOCCl3",
+          "molarMass": 197.83,
+          "CAS": "503-38-8",
+          "availability": "chemikalia",
+          "legality": "kontrolowana",
+          "matchEffect": 95,
+          "matchTaste": 90,
+          "ratio": "1.00:2.00",
+          "notes": "Ciekły prekursor fosgenu"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Chlor",
+        "nameEN": "Chlorine",
+        "formula": "Cl2",
+        "molarMass": 70.91,
+        "CAS": "7782-50-5",
+        "category": "gaz duszący",
+        "properties": {
+          "effect": "podrażnienie dróg oddechowych",
+          "taste": "ostry, chlorowy",
+          "appearance": "żółtozielony gaz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Brom",
+          "nameEN": "Bromine",
+          "formula": "Br2",
+          "molarMass": 159.81,
+          "CAS": "7726-95-6",
+          "availability": "chemikalia",
+          "legality": "legalna",
+          "matchEffect": 85,
+          "matchTaste": 80,
+          "ratio": "N/A",
+          "notes": "Ciekły, paruje"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "BZ (3-chinuklidynylobenzilan)",
+        "nameEN": "BZ agent",
+        "formula": "C21H23NO3",
+        "molarMass": 337.41,
+        "CAS": "6581-06-2",
+        "category": "psychochemiczny bojowy",
+        "properties": {
+          "effect": "halucynacje, amnezja",
+          "taste": "N/A",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Skopolamina",
+          "nameEN": "Scopolamine",
+          "formula": "C17H21NO4",
+          "molarMass": 303.35,
+          "CAS": "51-34-3",
+          "availability": "recepta",
+          "legality": "legalna",
+          "matchEffect": 70,
+          "matchTaste": 60,
+          "ratio": "3.00:1.00",
+          "notes": "Słabszy, krótszy efekt"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Prekursor P2P",
+        "nameEN": "Phenyl-2-propanone",
+        "formula": "C9H10O",
+        "molarMass": 134.18,
+        "CAS": "103-79-7",
+        "category": "prekursor narkotykowy",
+        "properties": {
+          "effect": "brak (prekursor)",
+          "taste": "słodkawy",
+          "appearance": "bezbarwna ciecz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Benzaldehyd + nitroetan",
+          "nameEN": "Benzaldehyde + nitroethane",
+          "formula": "C7H6O + C2H5NO2",
+          "molarMass": 181.19,
+          "CAS": "100-52-7 + 79-24-3",
+          "availability": "chemikalia",
+          "legality": "kontrolowana",
+          "matchEffect": 90,
+          "matchTaste": 70,
+          "ratio": "N/A",
+          "notes": "Synteza Henry → redukcja"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Safrol",
+        "nameEN": "Safrole",
+        "formula": "C10H10O2",
+        "molarMass": 162.19,
+        "CAS": "94-59-7",
+        "category": "prekursor MDMA",
+        "properties": {
+          "effect": "brak (prekursor)",
+          "taste": "przyprawowy",
+          "appearance": "bezbarwna ciecz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Izosafrol",
+          "nameEN": "Isosafrole",
+          "formula": "C10H10O2",
+          "molarMass": 162.19,
+          "CAS": "120-58-1",
+          "availability": "kontrolowana",
+          "legality": "prekursor I kategorii",
+          "matchEffect": 100,
+          "matchTaste": 95,
+          "ratio": "1.00:1.00",
+          "notes": "Izomer, identyczne użycie"
+        },
+        {
+          "name": "Piperonal",
+          "nameEN": "Piperonal",
+          "formula": "C8H6O3",
+          "molarMass": 150.13,
+          "CAS": "120-57-0",
+          "availability": "kontrolowana",
+          "legality": "prekursor II kategorii",
+          "matchEffect": 90,
+          "matchTaste": 80,
+          "ratio": "1.00:0.93",
+          "notes": "Aldehyd, wymaga innej syntezy"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Kwas lizergowy",
+        "nameEN": "Lysergic acid",
+        "formula": "C16H16N2O2",
+        "molarMass": 268.31,
+        "CAS": "82-58-6",
+        "category": "prekursor LSD",
+        "properties": {
+          "effect": "brak (prekursor)",
+          "taste": "gorzki",
+          "appearance": "białe kryształy"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Ergotamina",
+          "nameEN": "Ergotamine",
+          "formula": "C33H35N5O5",
+          "molarMass": 581.66,
+          "CAS": "113-15-5",
+          "availability": "recepta (migrena)",
+          "legality": "prekursor I kategorii",
+          "matchEffect": 95,
+          "matchTaste": 80,
+          "ratio": "N/A",
+          "notes": "Hydroliza do kwasu lizergowego"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Octan etylu",
+        "nameEN": "Ethyl acetate",
+        "formula": "C4H8O2",
+        "molarMass": 88.11,
+        "CAS": "141-78-6",
+        "category": "rozpuszczalnik",
+        "properties": {
+          "effect": "narkotyczny (wysokie stężenia)",
+          "taste": "owocowy",
+          "appearance": "bezbarwna ciecz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Octan butylu",
+          "nameEN": "Butyl acetate",
+          "formula": "C6H12O2",
+          "molarMass": 116.16,
+          "CAS": "123-86-4",
+          "availability": "sklep chemiczny",
+          "legality": "legalna",
+          "matchEffect": 95,
+          "matchTaste": 90,
+          "ratio": "1.00:1.00",
+          "notes": "Podobna polarność"
+        },
+        {
+          "name": "Octan izopropylu",
+          "nameEN": "Isopropyl acetate",
+          "formula": "C5H10O2",
+          "molarMass": 102.13,
+          "CAS": "108-21-4",
+          "availability": "sklep chemiczny",
+          "legality": "legalna",
+          "matchEffect": 90,
+          "matchTaste": 85,
+          "ratio": "1.00:1.00",
+          "notes": "Szybciej paruje"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Dichlorometan",
+        "nameEN": "Dichloromethane",
+        "formula": "CH2Cl2",
+        "molarMass": 84.93,
+        "CAS": "75-09-2",
+        "category": "rozpuszczalnik chlorowany",
+        "properties": {
+          "effect": "narkotyczny",
+          "taste": "słodkawy",
+          "appearance": "bezbarwna ciecz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Chloroform",
+          "nameEN": "Chloroform",
+          "formula": "CHCl3",
+          "molarMass": 119.38,
+          "CAS": "67-66-3",
+          "availability": "chemikalia",
+          "legality": "kontrolowana",
+          "matchEffect": 90,
+          "matchTaste": 95,
+          "ratio": "1.00:1.00",
+          "notes": "Podobna polarność"
+        },
+        {
+          "name": "1,2-Dichloroetan",
+          "nameEN": "1,2-Dichloroethane",
+          "formula": "C2H4Cl2",
+          "molarMass": 98.96,
+          "CAS": "107-06-2",
+          "availability": "chemikalia",
+          "legality": "kontrolowana",
+          "matchEffect": 85,
+          "matchTaste": 80,
+          "ratio": "1.00:1.00",
+          "notes": "Wyższy Tw"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Eter dietylowy",
+        "nameEN": "Diethyl ether",
+        "formula": "C4H10O",
+        "molarMass": 74.12,
+        "CAS": "60-29-7",
+        "category": "rozpuszczalnik/anestetyk",
+        "properties": {
+          "effect": "znieczulenie, narkotyczny",
+          "taste": "słodkawy, piekący",
+          "appearance": "bezbarwna ciecz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Eter izopropylowy",
+          "nameEN": "Diisopropyl ether",
+          "formula": "C6H14O",
+          "molarMass": 102.17,
+          "CAS": "108-20-3",
+          "availability": "chemikalia",
+          "legality": "legalna",
+          "matchEffect": 85,
+          "matchTaste": 80,
+          "ratio": "1.00:1.00",
+          "notes": "Mniej lotny"
+        },
+        {
+          "name": "THF (tetrahydrofuran)",
+          "nameEN": "Tetrahydrofuran",
+          "formula": "C4H8O",
+          "molarMass": 72.11,
+          "CAS": "109-99-9",
+          "availability": "chemikalia",
+          "legality": "legalna",
+          "matchEffect": 80,
+          "matchTaste": 70,
+          "ratio": "1.00:1.00",
+          "notes": "Mieszalny z wodą"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Benzen",
+        "nameEN": "Benzene",
+        "formula": "C6H6",
+        "molarMass": 78.11,
+        "CAS": "71-43-2",
+        "category": "rozpuszczalnik aromatyczny",
+        "properties": {
+          "effect": "rakotwórczy, narkotyczny",
+          "taste": "słodkawy",
+          "appearance": "bezbarwna ciecz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Toluen",
+          "nameEN": "Toluene",
+          "formula": "C7H8",
+          "molarMass": 92.14,
+          "CAS": "108-88-3",
+          "availability": "sklep",
+          "legality": "legalna",
+          "matchEffect": 80,
+          "matchTaste": 85,
+          "ratio": "1.00:1.00",
+          "notes": "Mniej toksyczny"
+        },
+        {
+          "name": "Ksylen",
+          "nameEN": "Xylene",
+          "formula": "C8H10",
+          "molarMass": 106.16,
+          "CAS": "1330-20-7",
+          "availability": "sklep",
+          "legality": "legalna",
+          "matchEffect": 75,
+          "matchTaste": 80,
+          "ratio": "1.00:1.00",
+          "notes": "Wyższy Tw"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Pirydyna",
+        "nameEN": "Pyridine",
+        "formula": "C5H5N",
+        "molarMass": 79.10,
+        "CAS": "110-86-1",
+        "category": "zasada organiczna",
+        "properties": {
+          "effect": "toksyczna",
+          "taste": "obrzydliwy, rybny",
+          "appearance": "bezbarwna ciecz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "DMAP",
+          "nameEN": "4-Dimethylaminopyridine",
+          "formula": "C7H10N2",
+          "molarMass": 122.17,
+          "CAS": "1122-58-3",
+          "availability": "chemikalia",
+          "legality": "legalna",
+          "matchEffect": 90,
+          "matchTaste": 50,
+          "ratio": "1.00:0.10",
+          "notes": "Silniejsza zasada, katalizator"
+        },
+        {
+          "name": "Trietyloamina",
+          "nameEN": "Triethylamine",
+          "formula": "C6H15N",
+          "molarMass": 101.19,
+          "CAS": "121-44-8",
+          "availability": "chemikalia",
+          "legality": "legalna",
+          "matchEffect": 80,
+          "matchTaste": 60,
+          "ratio": "1.00:1.00",
+          "notes": "Silniejsza zasada"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Jod",
+        "nameEN": "Iodine",
+        "formula": "I2",
+        "molarMass": 253.81,
+        "CAS": "7553-56-2",
+        "category": "halogen",
+        "properties": {
+          "effect": "antyseptyczny",
+          "taste": "metaliczny",
+          "appearance": "fioletowoczarne kryształy"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Jodek potasu",
+          "nameEN": "Potassium iodide",
+          "formula": "KI",
+          "molarMass": 166.00,
+          "CAS": "7681-11-0",
+          "availability": "apteka",
+          "legality": "legalna",
+          "matchEffect": 80,
+          "matchTaste": 70,
+          "ratio": "1.00:1.31",
+          "notes": "Rozpuszczalne źródło I-"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Czerwony fosfor",
+        "nameEN": "Red phosphorus",
+        "formula": "P",
+        "molarMass": 30.97,
+        "CAS": "7723-14-0",
+        "category": "pierwiastek",
+        "properties": {
+          "effect": "brak (nieorganiczny)",
+          "taste": "N/A",
+          "appearance": "czerwonobrązowy proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Jodowodór + źródło wodoru",
+          "nameEN": "HI reduction system",
+          "formula": "HI",
+          "molarMass": 127.91,
+          "CAS": "10034-85-2",
+          "availability": "chemikalia",
+          "legality": "kontrolowana",
+          "matchEffect": 100,
+          "matchTaste": 0,
+          "ratio": "N/A",
+          "notes": "Alternatywna metoda redukcji"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Wodorotlenek litu",
+        "nameEN": "Lithium hydroxide",
+        "formula": "LiOH",
+        "molarMass": 23.95,
+        "CAS": "1310-65-2",
+        "category": "zasada nieorganiczna",
+        "properties": {
+          "effect": "żrący",
+          "taste": "żrący",
+          "appearance": "biały proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Wodorotlenek sodu",
+          "nameEN": "Sodium hydroxide",
+          "formula": "NaOH",
+          "molarMass": 40.00,
+          "CAS": "1310-73-2",
+          "availability": "sklep",
+          "legality": "legalna",
+          "matchEffect": 90,
+          "matchTaste": 95,
+          "ratio": "1.00:1.67",
+          "notes": "Tańszy, powszechny"
+        },
+        {
+          "name": "Wodorotlenek potasu",
+          "nameEN": "Potassium hydroxide",
+          "formula": "KOH",
+          "molarMass": 56.11,
+          "CAS": "1310-58-3",
+          "availability": "sklep",
+          "legality": "legalna",
+          "matchEffect": 95,
+          "matchTaste": 95,
+          "ratio": "1.00:2.34",
+          "notes": "Lepiej rozpuszczalny"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Sodowodorek (NaH)",
+        "nameEN": "Sodium hydride",
+        "formula": "NaH",
+        "molarMass": 24.00,
+        "CAS": "7646-69-7",
+        "category": "reduktor",
+        "properties": {
+          "effect": "żrący, reaktywny",
+          "taste": "N/A",
+          "appearance": "szary proszek"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Potasowodorek",
+          "nameEN": "Potassium hydride",
+          "formula": "KH",
+          "molarMass": 40.11,
+          "CAS": "7693-26-7",
+          "availability": "chemikalia specjalistyczne",
+          "legality": "legalna",
+          "matchEffect": 95,
+          "matchTaste": 0,
+          "ratio": "1.00:1.67",
+          "notes": "Silniejsza zasada"
+        },
+        {
+          "name": "n-BuLi",
+          "nameEN": "n-Butyllithium",
+          "formula": "C4H9Li",
+          "molarMass": 64.06,
+          "CAS": "109-72-8",
+          "availability": "chemikalia specjalistyczne",
+          "legality": "legalna",
+          "matchEffect": 90,
+          "matchTaste": 0,
+          "ratio": "1.00:2.67",
+          "notes": "Roztwór w heksanie"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Glicydol",
+        "nameEN": "Glycidol",
+        "formula": "C3H6O2",
+        "molarMass": 74.08,
+        "CAS": "556-52-5",
+        "category": "epoksyd",
+        "properties": {
+          "effect": "rakotwórczy, alkilujący",
+          "taste": "ostry",
+          "appearance": "bezbarwna ciecz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Tlenek propylenu",
+          "nameEN": "Propylene oxide",
+          "formula": "C3H6O",
+          "molarMass": 58.08,
+          "CAS": "75-56-9",
+          "availability": "chemikalia",
+          "legality": "kontrolowana",
+          "matchEffect": 85,
+          "matchTaste": 80,
+          "ratio": "1.00:0.78",
+          "notes": "Bez grupy OH"
+        },
+        {
+          "name": "Epichlorohydryna",
+          "nameEN": "Epichlorohydrin",
+          "formula": "C3H5ClO",
+          "molarMass": 92.52,
+          "CAS": "106-89-8",
+          "availability": "chemikalia",
+          "legality": "kontrolowana",
+          "matchEffect": 90,
+          "matchTaste": 75,
+          "ratio": "1.00:1.25",
+          "notes": "Z chlorem"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Akroleina",
+        "nameEN": "Acrolein",
+        "formula": "C3H4O",
+        "molarMass": 56.06,
+        "CAS": "107-02-8",
+        "category": "aldehyd nienasycony",
+        "properties": {
+          "effect": "toksyczny, drażniący",
+          "taste": "ostry, piekący",
+          "appearance": "bezbarwna ciecz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Krotonaldehyd",
+          "nameEN": "Crotonaldehyde",
+          "formula": "C4H6O",
+          "molarMass": 70.09,
+          "CAS": "4170-30-3",
+          "availability": "chemikalia",
+          "legality": "legalna",
+          "matchEffect": 85,
+          "matchTaste": 80,
+          "ratio": "1.00:1.25",
+          "notes": "Mniej lotny"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Formaldehyd",
+        "nameEN": "Formaldehyde",
+        "formula": "CH2O",
+        "molarMass": 30.03,
+        "CAS": "50-00-0",
+        "category": "aldehyd",
+        "properties": {
+          "effect": "rakotwórczy, utrwalający",
+          "taste": "ostry",
+          "appearance": "bezbarwny gaz/roztwór"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Paraformaldehyd",
+          "nameEN": "Paraformaldehyde",
+          "formula": "(CH2O)n",
+          "molarMass": 30.03,
+          "CAS": "30525-89-4",
+          "availability": "chemikalia",
+          "legality": "legalna",
+          "matchEffect": 100,
+          "matchTaste": 90,
+          "ratio": "1.00:1.00",
+          "notes": "Polimer, uwalnia formaldehyd"
+        },
+        {
+          "name": "Trioksan",
+          "nameEN": "Trioxane",
+          "formula": "C3H6O3",
+          "molarMass": 90.08,
+          "CAS": "110-88-3",
+          "availability": "chemikalia",
+          "legality": "legalna",
+          "matchEffect": 95,
+          "matchTaste": 85,
+          "ratio": "1.00:3.00",
+          "notes": "Trimer formaldehydu"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Glutaraldehyd",
+        "nameEN": "Glutaraldehyde",
+        "formula": "C5H8O2",
+        "molarMass": 100.12,
+        "CAS": "111-30-8",
+        "category": "dialdehyd",
+        "properties": {
+          "effect": "sterylizujący, toksyczny",
+          "taste": "ostry",
+          "appearance": "bezbarwna ciecz"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Kwas ortoftalowy (OPA)",
+          "nameEN": "ortho-Phthalaldehyde",
+          "formula": "C8H6O2",
+          "molarMass": 134.13,
+          "CAS": "643-79-8",
+          "availability": "medyczne",
+          "legality": "legalna",
+          "matchEffect": 95,
+          "matchTaste": 70,
+          "ratio": "2.00:0.55",
+          "notes": "Mniej drażniący"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Kwas pikrynowy",
+        "nameEN": "Picric acid",
+        "formula": "C6H3N3O7",
+        "molarMass": 229.10,
+        "CAS": "88-89-1",
+        "category": "materiał wybuchowy",
+        "properties": {
+          "effect": "wybuchowy, toksyczny",
+          "taste": "bardzo gorzki",
+          "appearance": "żółte kryształy"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "TNT",
+          "nameEN": "Trinitrotoluene",
+          "formula": "C7H5N3O6",
+          "molarMass": 227.13,
+          "CAS": "118-96-7",
+          "availability": "wojskowe",
+          "legality": "kontrolowana",
+          "matchEffect": 90,
+          "matchTaste": 80,
+          "ratio": "1.00:1.00",
+          "notes": "Stabilniejszy"
+        },
+        {
+          "name": "PETN",
+          "nameEN": "Pentaerythritol tetranitrate",
+          "formula": "C5H8N4O12",
+          "molarMass": 316.14,
+          "CAS": "78-11-5",
+          "availability": "wojskowe",
+          "legality": "kontrolowana",
+          "matchEffect": 95,
+          "matchTaste": 0,
+          "ratio": "1.00:1.38",
+          "notes": "Silniejszy"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "RDX (heksogen)",
+        "nameEN": "RDX (Cyclonite)",
+        "formula": "C3H6N6O6",
+        "molarMass": 222.12,
+        "CAS": "121-82-4",
+        "category": "materiał wybuchowy",
+        "properties": {
+          "effect": "silnie wybuchowy",
+          "taste": "N/A",
+          "appearance": "białe kryształy"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "HMX (oktogen)",
+          "nameEN": "HMX",
+          "formula": "C4H8N8O8",
+          "molarMass": 296.16,
+          "CAS": "2691-41-0",
+          "availability": "wojskowe",
+          "legality": "kontrolowana",
+          "matchEffect": 105,
+          "matchTaste": 0,
+          "ratio": "1.00:1.33",
+          "notes": "Silniejszy o ~5%"
+        },
+        {
+          "name": "CL-20",
+          "nameEN": "CL-20 (Hexanitrohexaazaisowurtzitane)",
+          "formula": "C6H6N12O12",
+          "molarMass": 438.19,
+          "CAS": "135285-90-4",
+          "availability": "wojskowe",
+          "legality": "kontrolowana",
+          "matchEffect": 120,
+          "matchTaste": 0,
+          "ratio": "1.00:2.00",
+          "notes": "Najsilniejszy konwencjonalny"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Nitroceluloza",
+        "nameEN": "Nitrocellulose",
+        "formula": "C6H7N3O11",
+        "molarMass": 297.13,
+        "CAS": "9004-70-0",
+        "category": "materiał wybuchowy/propelant",
+        "properties": {
+          "effect": "palny/wybuchowy",
+          "taste": "N/A",
+          "appearance": "białe włókna"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Nitrogliceryna",
+          "nameEN": "Nitroglycerin",
+          "formula": "C3H5N3O9",
+          "molarMass": 227.09,
+          "CAS": "55-63-0",
+          "availability": "kontrolowana",
+          "legality": "kontrolowana",
+          "matchEffect": 95,
+          "matchTaste": 50,
+          "ratio": "N/A",
+          "notes": "Ciekła, niestabilna"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Nadtlenek acetonu TATP",
+        "nameEN": "TATP",
+        "formula": "C9H18O6",
+        "molarMass": 222.24,
+        "CAS": "17088-37-8",
+        "category": "nadtlenek organiczny/MW",
+        "properties": {
+          "effect": "ekstremalnie niestabilny",
+          "taste": "N/A",
+          "appearance": "białe kryształy"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "HMTD",
+          "nameEN": "Hexamethylene triperoxide diamine",
+          "formula": "C6H12N2O6",
+          "molarMass": 208.17,
+          "CAS": "283-66-9",
+          "availability": "synteza",
+          "legality": "nielegalna",
+          "matchEffect": 85,
+          "matchTaste": 0,
+          "ratio": "1.00:0.94",
+          "notes": "Nieco stabilniejszy"
+        }
+      ]
+    },
+    {
+      "original": {
+        "name": "Azotan amonu",
+        "nameEN": "Ammonium nitrate",
+        "formula": "NH4NO3",
+        "molarMass": 80.04,
+        "CAS": "6484-52-2",
+        "category": "nawóz/utleniacz",
+        "properties": {
+          "effect": "wybuchowy z paliwem",
+          "taste": "lekko słony",
+          "appearance": "białe granulki"
+        }
+      },
+      "substitutes": [
+        {
+          "name": "Azotan sodu",
+          "nameEN": "Sodium nitrate",
+          "formula": "NaNO3",
+          "molarMass": 84.99,
+          "CAS": "7631-99-4",
+          "availability": "sklep",
+          "legality": "legalna",
+          "matchEffect": 70,
+          "matchTaste": 80,
+          "ratio": "1.00:1.06",
+          "notes": "Mniej energetyczny"
+        },
+        {
+          "name": "Azotan potasu",
+          "nameEN": "Potassium nitrate",
+          "formula": "KNO3",
+          "molarMass": 101.10,
+          "CAS": "7757-79-1",
+          "availability": "sklep",
+          "legality": "legalna",
+          "matchEffect": 75,
+          "matchTaste": 85,
+          "ratio": "1.00:1.26",
+          "notes": "Składnik prochu"
+        }
+      ]
+    }
+  ]
+}

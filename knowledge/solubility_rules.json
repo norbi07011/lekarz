@@ -1,0 +1,124 @@
+{
+  "version": "1.0",
+  "source": "PDF: 6cw-krystalizacja.pdf, MONOGRAFIA_05_2021.pdf",
+  
+  "fundamental_principle": {
+    "latin": "Similia similibus solvuntur",
+    "polish": "Podobne rozpuszcza się w podobnym",
+    "explanation": "Substancje polarne rozpuszczają się w rozpuszczalnikach polarnych, niepolarne w niepolarnych"
+  },
+  
+  "polarity_scale": {
+    "description": "Rozpuszczalniki uporządkowane od najbardziej niepolarnych (lipofilnych) do najbardziej polarnych (hydrofilnych)",
+    "scale": [
+      {"solvent": "eter naftowy", "polarity_index": 0.1, "type": "lipophilic", "boiling_point_C": 40},
+      {"solvent": "heksan", "polarity_index": 0.1, "type": "lipophilic", "boiling_point_C": 69},
+      {"solvent": "cykloheksan", "polarity_index": 0.2, "type": "lipophilic", "boiling_point_C": 81},
+      {"solvent": "benzen", "polarity_index": 2.7, "type": "intermediate", "boiling_point_C": 80},
+      {"solvent": "toluen", "polarity_index": 2.4, "type": "intermediate", "boiling_point_C": 111},
+      {"solvent": "ksylen", "polarity_index": 2.5, "type": "intermediate", "boiling_point_C": 139},
+      {"solvent": "dwusiarczek węgla", "polarity_index": 2.6, "type": "intermediate", "boiling_point_C": 46},
+      {"solvent": "czterochlorek węgla", "polarity_index": 1.6, "type": "intermediate", "boiling_point_C": 77},
+      {"solvent": "chloroform", "polarity_index": 4.1, "type": "intermediate", "boiling_point_C": 61},
+      {"solvent": "chlorek metylenu", "polarity_index": 3.1, "type": "intermediate", "boiling_point_C": 40},
+      {"solvent": "eter dietylowy", "polarity_index": 2.8, "type": "intermediate", "boiling_point_C": 35},
+      {"solvent": "cykloheksanon", "polarity_index": 4.7, "type": "intermediate", "boiling_point_C": 156},
+      {"solvent": "aceton", "polarity_index": 5.1, "type": "intermediate", "boiling_point_C": 56},
+      {"solvent": "metyloetyloketon", "polarity_index": 4.7, "type": "intermediate", "boiling_point_C": 80},
+      {"solvent": "octan etylu", "polarity_index": 4.4, "type": "intermediate", "boiling_point_C": 77},
+      {"solvent": "izopropanol", "polarity_index": 3.9, "type": "polar_protic", "boiling_point_C": 82},
+      {"solvent": "etanol", "polarity_index": 5.2, "type": "polar_protic", "boiling_point_C": 78},
+      {"solvent": "metanol", "polarity_index": 5.1, "type": "polar_protic", "boiling_point_C": 65},
+      {"solvent": "kwas octowy lodowaty", "polarity_index": 6.2, "type": "polar_protic", "boiling_point_C": 118},
+      {"solvent": "kwas mrówkowy", "polarity_index": 7.0, "type": "polar_protic", "boiling_point_C": 101},
+      {"solvent": "woda", "polarity_index": 10.2, "type": "hydrophilic", "boiling_point_C": 100}
+    ],
+    "note": "Rozpuszczalniki w środku szeregu (od chloroformu do octanu etylu) rozpuszczają największą liczbę związków organicznych"
+  },
+  
+  "solubility_rules_by_compound_class": {
+    "alcohols_simple": {
+      "in_water": "dobrze rozpuszczalne (krótki łańcuch)",
+      "in_organic": "rozpuszczalne w większości rozpuszczalników organicznych"
+    },
+    "alcohols_long_chain": {
+      "in_water": "słabo rozpuszczalne (długi łańcuch węglowy)",
+      "in_organic": "dobrze rozpuszczalne w mniej polarnych"
+    },
+    "carboxylic_acids": {
+      "in_water": "rozpuszczalne (krótki łańcuch), słabo (długi)",
+      "in_organic": "w zależności od długości łańcucha"
+    },
+    "amines": {
+      "in_water": "rozpuszczalne jako sole z kwasami",
+      "in_organic": "dobrze rozpuszczalne w eterze, chloroformie"
+    },
+    "hydrocarbons": {
+      "in_water": "nierozpuszczalne",
+      "in_organic": "dobrze rozpuszczalne w heksanie, benzenie, eterze naftowym"
+    },
+    "phenols": {
+      "in_water": "słabo rozpuszczalne",
+      "in_organic": "dobrze rozpuszczalne w alkoholach, acetonie"
+    },
+    "aromatic_amines": {
+      "examples": ["anilina", "toluidyna"],
+      "in_water": "słabo rozpuszczalne",
+      "in_organic": "dobrze rozpuszczalne w etanolu, eterze"
+    },
+    "sulfonamides": {
+      "examples": ["sulfanilamid", "kwas sulfanilowy"],
+      "in_water": "umiarkowanie do dobrze (sole sodowe bardzo dobrze)",
+      "preferred_solvents": ["gorąca woda", "rozcieńczony kwas octowy"]
+    }
+  },
+  
+  "temperature_effect": {
+    "general_rule": "Rozpuszczalność większości substancji stałych rośnie ze wzrostem temperatury",
+    "crystallization_principle": "Substancja musi rozpuszczać się znacznie lepiej na gorąco niż na zimno",
+    "ideal_ratio": "Stosunek rozpuszczalności gorąca/zimna powinien wynosić >5:1",
+    "boiling_point_rule": "W grupie rozpuszczalników o podobnym charakterze, większą zdolność rozpuszczania ma rozpuszczalnik o wyższej temperaturze wrzenia (propanol > etanol > metanol)"
+  },
+  
+  "mixed_solvents": {
+    "purpose": [
+      "Dostosowanie polarności do substancji",
+      "Zwiększenie różnicy rozpuszczalności gorąca/zimna",
+      "Wysalanie - dodanie rozpuszczalnika zmniejszającego rozpuszczalność"
+    ],
+    "common_combinations": [
+      {"good_solvent": "etanol", "poor_solvent": "woda", "use": "substancje umiarkowanie polarne"},
+      {"good_solvent": "aceton", "poor_solvent": "woda", "use": "związki organiczne"},
+      {"good_solvent": "metanol", "poor_solvent": "eter", "use": "polarne związki organiczne"},
+      {"good_solvent": "chloroform", "poor_solvent": "heksan", "use": "związki aromatyczne"}
+    ],
+    "technique": "Rozpuścić w dobrym rozpuszczalniku na gorąco, powoli dodawać słabszy rozpuszczalnik aż do zmętnienia"
+  },
+  
+  "selection_algorithm": {
+    "step1": "Określ polarność substancji (polarna/niepolarna/umiarkowana)",
+    "step2": "Wybierz rozpuszczalnik o podobnej polarności",
+    "step3": "Sprawdź czy rozpuszczalność na gorąco jest znacznie wyższa niż na zimno",
+    "step4": "Upewnij się że rozpuszczalnik nie reaguje z substancją",
+    "step5": "Preferuj rozpuszczalniki o niskiej temperaturze wrzenia (łatwiejsze suszenie)",
+    "step6": "Uwzględnij bezpieczeństwo (unikaj toksycznych/palnych jeśli możliwe)"
+  },
+  
+  "practical_tests": {
+    "small_scale_test": {
+      "procedure": [
+        "Umieść małą ilość substancji w probówce",
+        "Dodaj niewielką ilość rozpuszczalnika (1-2 ml)",
+        "Ogrzej w łaźni wodnej do temp. wrzenia rozpuszczalnika",
+        "Obserwuj czy substancja się rozpuściła",
+        "Ochłódź i obserwuj czy wypadają kryształy"
+      ],
+      "interpretation": {
+        "dissolves_hot_crystals_cold": "Idealny rozpuszczalnik",
+        "dissolves_hot_stays_dissolved": "Zbyt dobra rozpuszczalność - niewłaściwy",
+        "not_dissolving": "Zbyt słaba rozpuszczalność - niewłaściwy",
+        "reacts": "Reakcja chemiczna - absolutnie niewłaściwy"
+      }
+    }
+  }
+}

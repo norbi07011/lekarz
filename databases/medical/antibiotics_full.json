@@ -1,0 +1,712 @@
+{
+  "antibiotics": [
+    {
+      "name": "Penicillin G",
+      "cid": 5904,
+      "iupacName": "(2S,5R,6R)-3,3-dimethyl-7-oxo-6-[(2-phenylacetyl)amino]-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
+      "formula": "C16H18N2O4S",
+      "smiles": "",
+      "mw": "334.4",
+      "source": "PubChem"
+    },
+    {
+      "name": "Penicillin V",
+      "cid": 6869,
+      "iupacName": "(2S,5R,6R)-3,3-dimethyl-7-oxo-6-[(2-phenoxyacetyl)amino]-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
+      "formula": "C16H18N2O5S",
+      "smiles": "",
+      "mw": "350.4",
+      "source": "PubChem"
+    },
+    {
+      "name": "Amoxicillin",
+      "cid": 33613,
+      "iupacName": "(2S,5R,6R)-6-[[(2R)-2-amino-2-(4-hydroxyphenyl)acetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
+      "formula": "C16H19N3O5S",
+      "smiles": "",
+      "mw": "365.4",
+      "source": "PubChem"
+    },
+    {
+      "name": "Ampicillin",
+      "cid": 6249,
+      "iupacName": "(2S,5R,6R)-6-[[(2R)-2-amino-2-phenylacetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
+      "formula": "C16H19N3O4S",
+      "smiles": "",
+      "mw": "349.4",
+      "source": "PubChem"
+    },
+    {
+      "name": "Piperacillin",
+      "cid": 43672,
+      "iupacName": "(2S,5R,6R)-6-[[(2R)-2-[(4-ethyl-2,3-dioxopiperazine-1-carbonyl)amino]-2-phenylacetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
+      "formula": "C23H27N5O7S",
+      "smiles": "",
+      "mw": "517.6",
+      "source": "PubChem"
+    },
+    {
+      "name": "Ticarcillin",
+      "cid": 36921,
+      "iupacName": "(2S,5R,6R)-6-[[(2R)-2-carboxy-2-thiophen-3-ylacetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
+      "formula": "C15H16N2O6S2",
+      "smiles": "",
+      "mw": "384.4",
+      "source": "PubChem"
+    },
+    {
+      "name": "Mezlocillin",
+      "cid": 656511,
+      "iupacName": "(2S,5R,6R)-3,3-dimethyl-6-[[(2R)-2-[(3-methylsulfonyl-2-oxoimidazolidine-1-carbonyl)amino]-2-phenylacetyl]amino]-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
+      "formula": "C21H25N5O8S2",
+      "smiles": "",
+      "mw": "539.6",
+      "source": "PubChem"
+    },
+    {
+      "name": "Oxacillin",
+      "cid": 6196,
+      "iupacName": "(2S,5R,6R)-3,3-dimethyl-6-[(5-methyl-3-phenyl-1,2-oxazole-4-carbonyl)amino]-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
+      "formula": "C19H19N3O5S",
+      "smiles": "",
+      "mw": "401.4",
+      "source": "PubChem"
+    },
+    {
+      "name": "Nafcillin",
+      "cid": 8982,
+      "iupacName": "(2S,5R,6R)-6-[(2-ethoxynaphthalene-1-carbonyl)amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
+      "formula": "C21H22N2O5S",
+      "smiles": "",
+      "mw": "414.5",
+      "source": "PubChem"
+    },
+    {
+      "name": "Dicloxacillin",
+      "cid": 18381,
+      "iupacName": "(2S,5R,6R)-6-[[3-(2,6-dichlorophenyl)-5-methyl-1,2-oxazole-4-carbonyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
+      "formula": "C19H17Cl2N3O5S",
+      "smiles": "",
+      "mw": "470.3",
+      "source": "PubChem"
+    },
+    {
+      "name": "Amoxicillin Clavulanate",
+      "cid": 6435924,
+      "iupacName": "(2S,5R,6R)-6-[[(2R)-2-amino-2-(4-hydroxyphenyl)acetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid;(2R,3Z,5R)-3-(2-hydroxyethylidene)-7-oxo-4-oxa-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
+      "formula": "C24H28N4O10S",
+      "smiles": "",
+      "mw": "564.6",
+      "source": "PubChem"
+    },
+    {
+      "name": "Ampicillin Sulbactam",
+      "cid": 18541918,
+      "iupacName": "6-[(2-amino-2-phenylacetyl)amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid;3,3-dimethyl-2,2,6-trioxo-2lambda6-thiabicyclo[3.2.0]heptane-4-carboxylic acid",
+      "formula": "C25H31N3O9S2",
+      "smiles": "",
+      "mw": "581.7",
+      "source": "PubChem"
+    },
+    {
+      "name": "Piperacillin Tazobactam",
+      "cid": 9918881,
+      "iupacName": "(2S,5R,6R)-6-[[(2R)-2-[(4-ethyl-2,3-dioxopiperazine-1-carbonyl)amino]-2-phenylacetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid;(2S,3S,5R)-3-methyl-4,4,7-trioxo-3-(triazol-1-ylmethyl)-4lambda6-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
+      "formula": "C33H39N9O12S2",
+      "smiles": "",
+      "mw": "817.9",
+      "source": "PubChem"
+    },
+    {
+      "name": "Cefazolin",
+      "cid": 33255,
+      "iupacName": "(6R,7R)-3-[(5-methyl-1,3,4-thiadiazol-2-yl)sulfanylmethyl]-8-oxo-7-[[2-(tetrazol-1-yl)acetyl]amino]-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid",
+      "formula": "C14H14N8O4S3",
+      "smiles": "",
+      "mw": "454.5",
+      "source": "PubChem"
+    },
+    {
+      "name": "Cephalexin",
+      "cid": 27447,
+      "iupacName": "(6R,7R)-7-[[(2R)-2-amino-2-phenylacetyl]amino]-3-methyl-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid",
+      "formula": "C16H17N3O4S",
+      "smiles": "",
+      "mw": "347.4",
+      "source": "PubChem"
+    },
+    {
+      "name": "Cefuroxime",
+      "cid": 5479529,
+      "iupacName": "(6R,7R)-3-(carbamoyloxymethyl)-7-[[(2Z)-2-(furan-2-yl)-2-methoxyiminoacetyl]amino]-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid",
+      "formula": "C16H16N4O8S",
+      "smiles": "",
+      "mw": "424.4",
+      "source": "PubChem"
+    },
+    {
+      "name": "Cefaclor",
+      "cid": 51039,
+      "iupacName": "(6R,7R)-7-[[(2R)-2-amino-2-phenylacetyl]amino]-3-chloro-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid",
+      "formula": "C15H14ClN3O4S",
+      "smiles": "",
+      "mw": "367.8",
+      "source": "PubChem"
+    },
+    {
+      "name": "Cefotaxime",
+      "cid": 5742673,
+      "iupacName": "(6R,7R)-3-(acetyloxymethyl)-7-[[(2Z)-2-(2-amino-1,3-thiazol-4-yl)-2-methoxyiminoacetyl]amino]-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid",
+      "formula": "C16H17N5O7S2",
+      "smiles": "",
+      "mw": "455.5",
+      "source": "PubChem"
+    },
+    {
+      "name": "Ceftriaxone",
+      "cid": 5479530,
+      "iupacName": "(6R,7R)-7-[[(2Z)-2-(2-amino-1,3-thiazol-4-yl)-2-methoxyiminoacetyl]amino]-3-[(2-methyl-5,6-dioxo-1H-1,2,4-triazin-3-yl)sulfanylmethyl]-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid",
+      "formula": "C18H18N8O7S3",
+      "smiles": "",
+      "mw": "554.6",
+      "source": "PubChem"
+    },
+    {
+      "name": "Ceftazidime",
+      "cid": 5481173,
+      "iupacName": "(6R,7R)-7-[[(2Z)-2-(2-amino-1,3-thiazol-4-yl)-2-(2-carboxypropan-2-yloxyimino)acetyl]amino]-8-oxo-3-(pyridin-1-ium-1-ylmethyl)-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylate",
+      "formula": "C22H22N6O7S2",
+      "smiles": "",
+      "mw": "546.6",
+      "source": "PubChem"
+    },
+    {
+      "name": "Cefepime",
+      "cid": 5479537,
+      "iupacName": "(6R,7R)-7-[[(2Z)-2-(2-amino-1,3-thiazol-4-yl)-2-methoxyiminoacetyl]amino]-3-[(1-methylpyrrolidin-1-ium-1-yl)methyl]-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylate",
+      "formula": "C19H24N6O5S2",
+      "smiles": "",
+      "mw": "480.6",
+      "source": "PubChem"
+    },
+    {
+      "name": "Cefixime",
+      "cid": 5362065,
+      "iupacName": "(6R,7R)-7-[[(2Z)-2-(2-amino-1,3-thiazol-4-yl)-2-(carboxymethoxyimino)acetyl]amino]-3-ethenyl-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid",
+      "formula": "C16H15N5O7S2",
+      "smiles": "",
+      "mw": "453.5",
+      "source": "PubChem"
+    },
+    {
+      "name": "Cefpodoxime",
+      "cid": 6335986,
+      "iupacName": "(6R,7R)-7-[[(2Z)-2-(2-amino-1,3-thiazol-4-yl)-2-methoxyiminoacetyl]amino]-3-(methoxymethyl)-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid",
+      "formula": "C15H17N5O6S2",
+      "smiles": "",
+      "mw": "427.5",
+      "source": "PubChem"
+    },
+    {
+      "name": "Ceftaroline",
+      "cid": 9852981,
+      "iupacName": "(6R,7R)-7-[[(2Z)-2-ethoxyimino-2-[5-(phosphonoamino)-1,2,4-thiadiazol-3-yl]acetyl]amino]-3-[[4-(1-methylpyridin-1-ium-4-yl)-1,3-thiazol-2-yl]sulfanyl]-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylate",
+      "formula": "C22H21N8O8PS4",
+      "smiles": "",
+      "mw": "684.7",
+      "source": "PubChem"
+    },
+    {
+      "name": "Ceftaroline",
+      "cid": 9938701,
+      "iupacName": "(6R,7R)-7-[[(2Z)-2-(5-amino-1,2,4-thiadiazol-3-yl)-2-ethoxyiminoacetyl]amino]-3-[[4-(1-methylpyridin-1-ium-4-yl)-1,3-thiazol-2-yl]sulfanyl]-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylate",
+      "formula": "C22H20N8O5S4",
+      "smiles": "",
+      "mw": "604.7",
+      "source": "PubChem"
+    },
+    {
+      "name": "Ceftolozane",
+      "cid": 53234134,
+      "iupacName": "(6R,7R)-3-[[5-amino-4-(2-aminoethylcarbamoylamino)-1-methylpyrazol-2-ium-2-yl]methyl]-7-[[(2Z)-2-(5-amino-1,2,4-thiadiazol-3-yl)-2-(2-carboxypropan-2-yloxyimino)acetyl]amino]-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylate",
+      "formula": "C23H30N12O8S2",
+      "smiles": "",
+      "mw": "666.7",
+      "source": "PubChem"
+    },
+    {
+      "name": "Imipenem",
+      "cid": 104838,
+      "iupacName": "(5R,6S)-3-[2-(aminomethylideneamino)ethylsulfanyl]-6-[(1R)-1-hydroxyethyl]-7-oxo-1-azabicyclo[3.2.0]hept-2-ene-2-carboxylic acid",
+      "formula": "C12H17N3O4S",
+      "smiles": "",
+      "mw": "299.35",
+      "source": "PubChem"
+    },
+    {
+      "name": "Meropenem",
+      "cid": 441130,
+      "iupacName": "(4R,5S,6S)-3-[(3S,5S)-5-(dimethylcarbamoyl)pyrrolidin-3-yl]sulfanyl-6-[(1R)-1-hydroxyethyl]-4-methyl-7-oxo-1-azabicyclo[3.2.0]hept-2-ene-2-carboxylic acid",
+      "formula": "C17H25N3O5S",
+      "smiles": "",
+      "mw": "383.5",
+      "source": "PubChem"
+    },
+    {
+      "name": "Ertapenem",
+      "cid": 150610,
+      "iupacName": "(4R,5S,6S)-3-[(3S,5S)-5-[(3-carboxyphenyl)carbamoyl]pyrrolidin-3-yl]sulfanyl-6-[(1R)-1-hydroxyethyl]-4-methyl-7-oxo-1-azabicyclo[3.2.0]hept-2-ene-2-carboxylic acid",
+      "formula": "C22H25N3O7S",
+      "smiles": "",
+      "mw": "475.5",
+      "source": "PubChem"
+    },
+    {
+      "name": "Doripenem",
+      "cid": 73303,
+      "iupacName": "(4R,5S,6S)-6-[(1R)-1-hydroxyethyl]-4-methyl-7-oxo-3-[(3S,5S)-5-[(sulfamoylamino)methyl]pyrrolidin-3-yl]sulfanyl-1-azabicyclo[3.2.0]hept-2-ene-2-carboxylic acid",
+      "formula": "C15H24N4O6S2",
+      "smiles": "",
+      "mw": "420.5",
+      "source": "PubChem"
+    },
+    {
+      "name": "Erythromycin",
+      "cid": 12560,
+      "iupacName": "(3R,4S,5S,6R,7R,9R,11R,12R,13S,14R)-6-[(2S,3R,4S,6R)-4-(dimethylamino)-3-hydroxy-6-methyloxan-2-yl]oxy-14-ethyl-7,12,13-trihydroxy-4-[(2R,4R,5S,6S)-5-hydroxy-4-methoxy-4,6-dimethyloxan-2-yl]oxy-3,5,7,9,11,13-hexamethyl-oxacyclotetradecane-2,10-dione",
+      "formula": "C37H67NO13",
+      "smiles": "",
+      "mw": "733.9",
+      "source": "PubChem"
+    },
+    {
+      "name": "Azithromycin",
+      "cid": 447043,
+      "iupacName": "(2R,3S,4R,5R,8R,10R,11R,12S,13S,14R)-11-[(2S,3R,4S,6R)-4-(dimethylamino)-3-hydroxy-6-methyloxan-2-yl]oxy-2-ethyl-3,4,10-trihydroxy-13-[(2R,4R,5S,6S)-5-hydroxy-4-methoxy-4,6-dimethyloxan-2-yl]oxy-3,5,6,8,10,12,14-heptamethyl-1-oxa-6-azacyclopentadecan-15-one",
+      "formula": "C38H72N2O12",
+      "smiles": "",
+      "mw": "749.0",
+      "source": "PubChem"
+    },
+    {
+      "name": "Clarithromycin",
+      "cid": 84029,
+      "iupacName": "(3R,4S,5S,6R,7R,9R,11R,12R,13S,14R)-6-[(2S,3R,4S,6R)-4-(dimethylamino)-3-hydroxy-6-methyloxan-2-yl]oxy-14-ethyl-12,13-dihydroxy-4-[(2R,4R,5S,6S)-5-hydroxy-4-methoxy-4,6-dimethyloxan-2-yl]oxy-7-methoxy-3,5,7,9,11,13-hexamethyl-oxacyclotetradecane-2,10-dione",
+      "formula": "C38H69NO13",
+      "smiles": "",
+      "mw": "748.0",
+      "source": "PubChem"
+    },
+    {
+      "name": "Telithromycin",
+      "cid": 3002190,
+      "iupacName": "(1S,2R,5R,7R,8R,9R,11R,13R,14R)-8-[(2S,3R,4S,6R)-4-(dimethylamino)-3-hydroxy-6-methyloxan-2-yl]oxy-2-ethyl-9-methoxy-1,5,7,9,11,13-hexamethyl-15-[4-(4-pyridin-3-ylimidazol-1-yl)butyl]-3,17-dioxa-15-azabicyclo[12.3.0]heptadecane-4,6,12,16-tetrone",
+      "formula": "C43H65N5O10",
+      "smiles": "",
+      "mw": "812.0",
+      "source": "PubChem"
+    },
+    {
+      "name": "Fidaxomicin",
+      "cid": 10034073,
+      "iupacName": "[(2R,3S,4S,5S,6R)-6-[[(3E,5E,8S,9E,11S,12R,13E,15E,18S)-12-[(2R,3S,4R,5S)-3,4-dihydroxy-6,6-dimethyl-5-(2-methylpropanoyloxy)oxan-2-yl]oxy-11-ethyl-8-hydroxy-18-[(1R)-1-hydroxyethyl]-9,13,15-trimethyl-2-oxo-1-oxacyclooctadeca-3,5,9,13,15-pentaen-3-yl]methoxy]-4-hydroxy-5-methoxy-2-methyloxan-3-yl] 3,5-dichloro-2-ethyl-4,6-dihydroxybenzoate",
+      "formula": "C52H74Cl2O18",
+      "smiles": "",
+      "mw": "1058.0",
+      "source": "PubChem"
+    },
+    {
+      "name": "Tetracycline",
+      "cid": 54675776,
+      "iupacName": "(4S,4aS,5aS,6S,12aR)-4-(dimethylamino)-1,6,10,11,12a-pentahydroxy-6-methyl-3,12-dioxo-4,4a,5,5a-tetrahydrotetracene-2-carboxamide",
+      "formula": "C22H24N2O8",
+      "smiles": "",
+      "mw": "444.4",
+      "source": "PubChem"
+    },
+    {
+      "name": "Doxycycline",
+      "cid": 54671203,
+      "iupacName": "(4S,4aR,5S,5aR,6R,12aR)-4-(dimethylamino)-1,5,10,11,12a-pentahydroxy-6-methyl-3,12-dioxo-4a,5,5a,6-tetrahydro-4H-tetracene-2-carboxamide",
+      "formula": "C22H24N2O8",
+      "smiles": "",
+      "mw": "444.4",
+      "source": "PubChem"
+    },
+    {
+      "name": "Minocycline",
+      "cid": 54675783,
+      "iupacName": "(4S,4aS,5aR,12aR)-4,7-bis(dimethylamino)-1,10,11,12a-tetrahydroxy-3,12-dioxo-4a,5,5a,6-tetrahydro-4H-tetracene-2-carboxamide",
+      "formula": "C23H27N3O7",
+      "smiles": "",
+      "mw": "457.5",
+      "source": "PubChem"
+    },
+    {
+      "name": "Tigecycline",
+      "cid": 54686904,
+      "iupacName": "(4S,4aS,5aR,12aR)-9-[[2-(tert-butylamino)acetyl]amino]-4,7-bis(dimethylamino)-1,10,11,12a-tetrahydroxy-3,12-dioxo-4a,5,5a,6-tetrahydro-4H-tetracene-2-carboxamide",
+      "formula": "C29H39N5O8",
+      "smiles": "",
+      "mw": "585.6",
+      "source": "PubChem"
+    },
+    {
+      "name": "Eravacycline",
+      "cid": 54726192,
+      "iupacName": "(4S,4aS,5aR,12aR)-4-(dimethylamino)-7-fluoro-1,10,11,12a-tetrahydroxy-3,12-dioxo-9-[(2-pyrrolidin-1-ylacetyl)amino]-4a,5,5a,6-tetrahydro-4H-tetracene-2-carboxamide",
+      "formula": "C27H31FN4O8",
+      "smiles": "",
+      "mw": "558.6",
+      "source": "PubChem"
+    },
+    {
+      "name": "Gentamicin",
+      "cid": 3467,
+      "iupacName": "2-[4,6-diamino-3-[3-amino-6-[1-(methylamino)ethyl]oxan-2-yl]oxy-2-hydroxycyclohexyl]oxy-5-methyl-4-(methylamino)oxane-3,5-diol",
+      "formula": "C21H43N5O7",
+      "smiles": "",
+      "mw": "477.6",
+      "source": "PubChem"
+    },
+    {
+      "name": "Tobramycin",
+      "cid": 36294,
+      "iupacName": "(2S,3R,4S,5S,6R)-4-amino-2-[(1S,2S,3R,4S,6R)-4,6-diamino-3-[(2R,3R,5S,6R)-3-amino-6-(aminomethyl)-5-hydroxyoxan-2-yl]oxy-2-hydroxycyclohexyl]oxy-6-(hydroxymethyl)oxane-3,5-diol",
+      "formula": "C18H37N5O9",
+      "smiles": "",
+      "mw": "467.5",
+      "source": "PubChem"
+    },
+    {
+      "name": "Amikacin",
+      "cid": 37768,
+      "iupacName": "(2S)-4-amino-N-[(1R,2S,3S,4R,5S)-5-amino-2-[(2S,3R,4S,5S,6R)-4-amino-3,5-dihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-4-[(2R,3R,4S,5S,6R)-6-(aminomethyl)-3,4,5-trihydroxyoxan-2-yl]oxy-3-hydroxycyclohexyl]-2-hydroxybutanamide",
+      "formula": "C22H43N5O13",
+      "smiles": "",
+      "mw": "585.6",
+      "source": "PubChem"
+    },
+    {
+      "name": "Streptomycin",
+      "cid": 19649,
+      "iupacName": "2-[(1R,2R,3S,4R,5R,6S)-3-(diaminomethylideneamino)-4-[(2R,3R,4R,5S)-3-[(2S,3S,4S,5R,6S)-4,5-dihydroxy-6-(hydroxymethyl)-3-(methylamino)oxan-2-yl]oxy-4-formyl-4-hydroxy-5-methyloxolan-2-yl]oxy-2,5,6-trihydroxycyclohexyl]guanidine",
+      "formula": "C21H39N7O12",
+      "smiles": "",
+      "mw": "581.6",
+      "source": "PubChem"
+    },
+    {
+      "name": "Neomycin",
+      "cid": 8378,
+      "iupacName": "(2R,3S,4R,5R,6R)-5-amino-2-(aminomethyl)-6-[(1R,2R,3S,4R,6S)-4,6-diamino-2-[(2S,3R,4S,5R)-4-[(2R,3R,4R,5S,6S)-3-amino-6-(aminomethyl)-4,5-dihydroxyoxan-2-yl]oxy-3-hydroxy-5-(hydroxymethyl)oxolan-2-yl]oxy-3-hydroxycyclohexyl]oxyoxane-3,4-diol",
+      "formula": "C23H46N6O13",
+      "smiles": "",
+      "mw": "614.6",
+      "source": "PubChem"
+    },
+    {
+      "name": "Kanamycin",
+      "cid": 6032,
+      "iupacName": "(2R,3S,4S,5R,6R)-2-(aminomethyl)-6-[(1R,2R,3S,4R,6S)-4,6-diamino-3-[(2S,3R,4S,5S,6R)-4-amino-3,5-dihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-2-hydroxycyclohexyl]oxyoxane-3,4,5-triol",
+      "formula": "C18H36N4O11",
+      "smiles": "",
+      "mw": "484.5",
+      "source": "PubChem"
+    },
+    {
+      "name": "Ciprofloxacin",
+      "cid": 2764,
+      "iupacName": "1-cyclopropyl-6-fluoro-4-oxo-7-piperazin-1-ylquinoline-3-carboxylic acid",
+      "formula": "C17H18FN3O3",
+      "smiles": "",
+      "mw": "331.34",
+      "source": "PubChem"
+    },
+    {
+      "name": "Levofloxacin",
+      "cid": 149096,
+      "iupacName": "(2S)-7-fluoro-2-methyl-6-(4-methylpiperazin-1-yl)-10-oxo-4-oxa-1-azatricyclo[7.3.1.05,13]trideca-5(13),6,8,11-tetraene-11-carboxylic acid",
+      "formula": "C18H20FN3O4",
+      "smiles": "",
+      "mw": "361.4",
+      "source": "PubChem"
+    },
+    {
+      "name": "Moxifloxacin",
+      "cid": 152946,
+      "iupacName": "7-[(4aS,7aS)-1,2,3,4,4a,5,7,7a-octahydropyrrolo[3,4-b]pyridin-6-yl]-1-cyclopropyl-6-fluoro-8-methoxy-4-oxoquinoline-3-carboxylic acid",
+      "formula": "C21H24FN3O4",
+      "smiles": "",
+      "mw": "401.4",
+      "source": "PubChem"
+    },
+    {
+      "name": "Ofloxacin",
+      "cid": 4583,
+      "iupacName": "7-fluoro-2-methyl-6-(4-methylpiperazin-1-yl)-10-oxo-4-oxa-1-azatricyclo[7.3.1.05,13]trideca-5(13),6,8,11-tetraene-11-carboxylic acid",
+      "formula": "C18H20FN3O4",
+      "smiles": "",
+      "mw": "361.4",
+      "source": "PubChem"
+    },
+    {
+      "name": "Norfloxacin",
+      "cid": 4539,
+      "iupacName": "1-ethyl-6-fluoro-4-oxo-7-piperazin-1-ylquinoline-3-carboxylic acid",
+      "formula": "C16H18FN3O3",
+      "smiles": "",
+      "mw": "319.33",
+      "source": "PubChem"
+    },
+    {
+      "name": "Gemifloxacin",
+      "cid": 9571107,
+      "iupacName": "7-[(4Z)-3-(aminomethyl)-4-methoxyiminopyrrolidin-1-yl]-1-cyclopropyl-6-fluoro-4-oxo-1,8-naphthyridine-3-carboxylic acid",
+      "formula": "C18H20FN5O4",
+      "smiles": "",
+      "mw": "389.4",
+      "source": "PubChem"
+    },
+    {
+      "name": "Delafloxacin",
+      "cid": 487101,
+      "iupacName": "1-(6-amino-3,5-difluoro-2-pyridinyl)-8-chloro-6-fluoro-7-(3-hydroxyazetidin-1-yl)-4-oxoquinoline-3-carboxylic acid",
+      "formula": "C18H12ClF3N4O4",
+      "smiles": "",
+      "mw": "440.8",
+      "source": "PubChem"
+    },
+    {
+      "name": "Vancomycin",
+      "cid": 14969,
+      "iupacName": "(1S,2R,18R,19R,22S,25R,28R,40S)-48-[(2S,3R,4S,5S,6R)-3-[(2S,4S,5S,6S)-4-amino-5-hydroxy-4,6-dimethyloxan-2-yl]oxy-4,5-dihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-22-(2-amino-2-oxoethyl)-5,15-dichloro-2,18,32,35,37-pentahydroxy-19-[[(2R)-4-methyl-2-(methylamino)pentanoyl]amino]-20,23,26,42,44-pentaoxo-7,13-dioxa-21,24,27,41,43-pentazaoctacyclo[26.14.2.23,6.214,17.18,12.129,33.010,25.034,39]pentaconta-3,5,8(48),9,11,14,16,29(45),30,32,34(39),35,37,46,49-pentadecaene-40-carboxylic acid",
+      "formula": "C66H75Cl2N9O24",
+      "smiles": "",
+      "mw": "1449.2",
+      "source": "PubChem"
+    },
+    {
+      "name": "Teicoplanin",
+      "cid": 133065662,
+      "iupacName": "(1S,2R,19R,22R,34S,37R,40R,52S)-2-[(2R,3R,4R,5S,6R)-3-acetamido-4,5-dihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-22-amino-5,15-dichloro-64-[(2S,3R,4R,5S,6R)-3-(decanoylamino)-4,5-dihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-26,31,44,49-tetrahydroxy-21,35,38,54,56,59-hexaoxo-47-[(3S,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-7,13,28-trioxa-20,36,39,53,55,58-hexazaundecacyclo[38.14.2.23,6.214,17.219,34.18,12.123,27.129,33.141,45.010,37.046,51]hexahexaconta-3,5,8,10,12(64),14,16,23(61),24,26,29(60),30,32,41(57),42,44,46(51),47,49,62,65-henicosaene-52-carboxylic acid",
+      "formula": "C88H97Cl2N9O33",
+      "smiles": "",
+      "mw": "1879.7",
+      "source": "PubChem"
+    },
+    {
+      "name": "Dalbavancin",
+      "cid": 16134627,
+      "iupacName": "(2S,3S,4R,5R,6S)-6-[[(1S,2R,19R,22R,34S,37R,40R,52S)-5,32-dichloro-52-[3-(dimethylamino)propylcarbamoyl]-2,26,31,44,49-pentahydroxy-22-(methylamino)-21,35,38,54,56,59-hexaoxo-47-[(2R,3S,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-7,13,28-trioxa-20,36,39,53,55,58-hexazaundecacyclo[38.14.2.23,6.214,17.219,34.18,12.123,27.129,33.141,45.010,37.046,51]hexahexaconta-3,5,8,10,12(64),14(63),15,17(62),23(61),24,26,29(60),30,32,41(57),42,44,46(51),47,49,65-henicosaen-64-yl]oxy]-3,4-dihydroxy-5-(10-methylundecanoylamino)oxane-2-carboxylic acid",
+      "formula": "C88H100Cl2N10O28",
+      "smiles": "",
+      "mw": "1816.7",
+      "source": "PubChem"
+    },
+    {
+      "name": "Oritavancin",
+      "cid": 16136912,
+      "iupacName": "(1S,2R,18R,19R,22S,25R,28R,40S)-2-[(2R,4S,5R,6S)-4-amino-5-hydroxy-4,6-dimethyloxan-2-yl]oxy-22-(2-amino-2-oxoethyl)-5,15-dichloro-48-[(2S,3R,4S,5S,6R)-3-[(2S,4S,5R,6S)-4-[[4-(4-chlorophenyl)phenyl]methylamino]-5-hydroxy-4,6-dimethyloxan-2-yl]oxy-4,5-dihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-18,32,35,37-tetrahydroxy-19-[[(2R)-4-methyl-2-(methylamino)pentanoyl]amino]-20,23,26,42,44-pentaoxo-7,13-dioxa-21,24,27,41,43-pentazaoctacyclo[26.14.2.23,6.214,17.18,12.129,33.010,25.034,39]pentaconta-3,5,8,10,12(48),14,16,29(45),30,32,34(39),35,37,46,49-pentadecaene-40-carboxylic acid",
+      "formula": "C86H97Cl3N10O26",
+      "smiles": "",
+      "mw": "1793.1",
+      "source": "PubChem"
+    },
+    {
+      "name": "Telavancin",
+      "cid": 3081362,
+      "iupacName": "(1S,2R,18R,19R,22S,25R,28R,40S)-22-(2-amino-2-oxoethyl)-5,15-dichloro-48-[(2S,3R,4S,5S,6R)-3-[(2S,4S,5S,6S)-4-[2-(decylamino)ethylamino]-5-hydroxy-4,6-dimethyloxan-2-yl]oxy-4,5-dihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-2,18,32,35,37-pentahydroxy-19-[[(2R)-4-methyl-2-(methylamino)pentanoyl]amino]-20,23,26,42,44-pentaoxo-36-[(phosphonomethylamino)methyl]-7,13-dioxa-21,24,27,41,43-pentazaoctacyclo[26.14.2.23,6.214,17.18,12.129,33.010,25.034,39]pentaconta-3,5,8(48),9,11,14,16,29(45),30,32,34,36,38,46,49-pentadecaene-40-carboxylic acid",
+      "formula": "C80H106Cl2N11O27P",
+      "smiles": "",
+      "mw": "1755.6",
+      "source": "PubChem"
+    },
+    {
+      "name": "Clindamycin",
+      "cid": 446598,
+      "iupacName": "(2S,4R)-N-[(1S,2S)-2-chloro-1-[(2R,3R,4S,5R,6R)-3,4,5-trihydroxy-6-methylsulfanyloxan-2-yl]propyl]-1-methyl-4-propylpyrrolidine-2-carboxamide",
+      "formula": "C18H33ClN2O5S",
+      "smiles": "",
+      "mw": "425.0",
+      "source": "PubChem"
+    },
+    {
+      "name": "Lincomycin",
+      "cid": 3000540,
+      "iupacName": "(2S,4R)-N-[(1R,2R)-2-hydroxy-1-[(2R,3R,4S,5R,6R)-3,4,5-trihydroxy-6-methylsulfanyloxan-2-yl]propyl]-1-methyl-4-propylpyrrolidine-2-carboxamide",
+      "formula": "C18H34N2O6S",
+      "smiles": "",
+      "mw": "406.5",
+      "source": "PubChem"
+    },
+    {
+      "name": "Linezolid",
+      "cid": 441401,
+      "iupacName": "N-[[(5S)-3-(3-fluoro-4-morpholin-4-ylphenyl)-2-oxo-1,3-oxazolidin-5-yl]methyl]acetamide",
+      "formula": "C16H20FN3O4",
+      "smiles": "",
+      "mw": "337.35",
+      "source": "PubChem"
+    },
+    {
+      "name": "Tedizolid",
+      "cid": 11234049,
+      "iupacName": "(5R)-3-[3-fluoro-4-[6-(2-methyltetrazol-5-yl)-3-pyridinyl]phenyl]-5-(hydroxymethyl)-1,3-oxazolidin-2-one",
+      "formula": "C17H15FN6O3",
+      "smiles": "",
+      "mw": "370.3",
+      "source": "PubChem"
+    },
+    {
+      "name": "Sulfamethoxazole",
+      "cid": 5329,
+      "iupacName": "4-amino-N-(5-methyl-1,2-oxazol-3-yl)benzenesulfonamide",
+      "formula": "C10H11N3O3S",
+      "smiles": "",
+      "mw": "253.28",
+      "source": "PubChem"
+    },
+    {
+      "name": "Trimethoprim",
+      "cid": 5578,
+      "iupacName": "5-[(3,4,5-trimethoxyphenyl)methyl]pyrimidine-2,4-diamine",
+      "formula": "C14H18N4O3",
+      "smiles": "",
+      "mw": "290.32",
+      "source": "PubChem"
+    },
+    {
+      "name": "Sulfadiazine",
+      "cid": 5215,
+      "iupacName": "4-amino-N-pyrimidin-2-ylbenzenesulfonamide",
+      "formula": "C10H10N4O2S",
+      "smiles": "",
+      "mw": "250.28",
+      "source": "PubChem"
+    },
+    {
+      "name": "Metronidazole",
+      "cid": 4173,
+      "iupacName": "2-(2-methyl-5-nitroimidazol-1-yl)ethanol",
+      "formula": "C6H9N3O3",
+      "smiles": "",
+      "mw": "171.15",
+      "source": "PubChem"
+    },
+    {
+      "name": "Nitrofurantoin",
+      "cid": 6604200,
+      "iupacName": "1-[(E)-(5-nitrofuran-2-yl)methylideneamino]imidazolidine-2,4-dione",
+      "formula": "C8H6N4O5",
+      "smiles": "",
+      "mw": "238.16",
+      "source": "PubChem"
+    },
+    {
+      "name": "Fosfomycin",
+      "cid": 446987,
+      "iupacName": "[(2R,3S)-3-methyloxiran-2-yl]phosphonic acid",
+      "formula": "C3H7O4P",
+      "smiles": "",
+      "mw": "138.06",
+      "source": "PubChem"
+    },
+    {
+      "name": "Colistin",
+      "cid": 5311054,
+      "iupacName": "N-[(2S)-4-amino-1-[[(2S,3R)-1-[[(2S)-4-amino-1-oxo-1-[[(3S,6S,9S,12S,15R,18S,21S)-6,9,18-tris(2-aminoethyl)-3-[(1R)-1-hydroxyethyl]-12,15-bis(2-methylpropyl)-2,5,8,11,14,17,20-heptaoxo-1,4,7,10,13,16,19-heptazacyclotricos-21-yl]amino]butan-2-yl]amino]-3-hydroxy-1-oxobutan-2-yl]amino]-1-oxobutan-2-yl]-5-methylheptanamide",
+      "formula": "C52H98N16O13",
+      "smiles": "",
+      "mw": "1155.4",
+      "source": "PubChem"
+    },
+    {
+      "name": "Polymyxin B",
+      "source": "Manual"
+    },
+    {
+      "name": "Rifampin",
+      "cid": 135398735,
+      "iupacName": "[(7S,9E,11S,12R,13S,14R,15R,16R,17S,18S,19E,21Z)-2,15,17,27,29-pentahydroxy-11-methoxy-3,7,12,14,16,18,22-heptamethyl-26-[(E)-(4-methylpiperazin-1-yl)iminomethyl]-6,23-dioxo-8,30-dioxa-24-azatetracyclo[23.3.1.14,7.05,28]triaconta-1(29),2,4,9,19,21,25,27-octaen-13-yl] acetate",
+      "formula": "C43H58N4O12",
+      "smiles": "",
+      "mw": "822.9",
+      "source": "PubChem"
+    },
+    {
+      "name": "Rifabutin",
+      "cid": 135415564,
+      "iupacName": "[(7S,9E,11S,12R,13S,14R,15R,16R,17S,18S,19E,21Z)-2,15,17,32-tetrahydroxy-11-methoxy-3,7,12,14,16,18,22-heptamethyl-1'-(2-methylpropyl)-6,23-dioxospiro[8,33-dioxa-24,27,29-triazapentacyclo[23.6.1.14,7.05,31.026,30]tritriaconta-1(31),2,4,9,19,21,25(32),26,29-nonaene-28,4'-piperidine]-13-yl] acetate",
+      "formula": "C46H62N4O11",
+      "smiles": "",
+      "mw": "847.0",
+      "source": "PubChem"
+    },
+    {
+      "name": "Rifaximin",
+      "cid": 6436173,
+      "iupacName": "[(7S,9E,11S,12R,13S,14R,15R,16R,17S,18S,19E,21Z)-2,15,17,36-tetrahydroxy-11-methoxy-3,7,12,14,16,18,22,30-octamethyl-6,23-dioxo-8,37-dioxa-24,27,33-triazahexacyclo[23.10.1.14,7.05,35.026,34.027,32]heptatriaconta-1(35),2,4,9,19,21,25(36),26(34),28,30,32-undecaen-13-yl] acetate",
+      "formula": "C43H51N3O11",
+      "smiles": "",
+      "mw": "785.9",
+      "source": "PubChem"
+    },
+    {
+      "name": "Daptomycin",
+      "cid": 21585658,
+      "iupacName": "(3S)-3-[[(2R)-4-amino-2-[[(2S)-2-(decanoylamino)-3-(1H-indol-3-yl)propanoyl]amino]-4-oxobutanoyl]amino]-4-[[(3S,6S,9R,15S,18R,21S,24S,30S,31R)-3-[2-(2-aminophenyl)-2-oxoethyl]-24-(3-aminopropyl)-15,21-bis(carboxymethyl)-6-[(2R)-1-carboxypropan-2-yl]-9-(hydroxymethyl)-18,31-dimethyl-2,5,8,11,14,17,20,23,26,29-decaoxo-1-oxa-4,7,10,13,16,19,22,25,28-nonazacyclohentriacont-30-yl]amino]-4-oxobutanoic acid",
+      "formula": "C72H101N17O26",
+      "smiles": "",
+      "mw": "1620.7",
+      "source": "PubChem"
+    },
+    {
+      "name": "Quinupristin",
+      "cid": 5388937,
+      "iupacName": "N-[(3S,6S,12R,15S,16R,19S,22S,25R)-25-[[(3S)-1-azabicyclo[2.2.2]octan-3-yl]sulfanylmethyl]-3-[[4-(dimethylamino)phenyl]methyl]-12-ethyl-4,16-dimethyl-2,5,11,14,18,21,24-heptaoxo-19-phenyl-17-oxa-1,4,10,13,20-pentazatricyclo[20.4.0.06,10]hexacosan-15-yl]-3-hydroxypyridine-2-carboxamide",
+      "formula": "C53H67N9O10S",
+      "smiles": "",
+      "mw": "1022.2",
+      "source": "PubChem"
+    },
+    {
+      "name": "Chloramphenicol",
+      "cid": 5959,
+      "iupacName": "2,2-dichloro-N-[(1R,2R)-1,3-dihydroxy-1-(4-nitrophenyl)propan-2-yl]acetamide",
+      "formula": "C11H12Cl2N2O5",
+      "smiles": "",
+      "mw": "323.13",
+      "source": "PubChem"
+    },
+    {
+      "name": "Mupirocin",
+      "cid": 446596,
+      "iupacName": "9-[(E)-4-[(2S,3R,4R,5S)-3,4-dihydroxy-5-[[(2S,3S)-3-[(2S,3S)-3-hydroxybutan-2-yl]oxiran-2-yl]methyl]oxan-2-yl]-3-methylbut-2-enoyl]oxynonanoic acid",
+      "formula": "C26H44O9",
+      "smiles": "",
+      "mw": "500.6",
+      "source": "PubChem"
+    },
+    {
+      "name": "Bacitracin",
+      "cid": 10909430,
+      "iupacName": "(4R)-4-[[(2S)-2-[[(4R)-2-[(1S,2S)-1-amino-2-methylbutyl]-4,5-dihydro-1,3-thiazole-4-carbonyl]amino]-4-methylpentanoyl]amino]-5-[[(2S,3S)-1-[[(3S,6R,9S,12R,15S,18R,21S)-3-(2-amino-2-oxoethyl)-18-(3-aminopropyl)-12-benzyl-15-[(2S)-butan-2-yl]-6-(carboxymethyl)-9-(1H-imidazol-5-ylmethyl)-2,5,8,11,14,17,20-heptaoxo-1,4,7,10,13,16,19-heptazacyclopentacos-21-yl]amino]-3-methyl-1-oxopentan-2-yl]amino]-5-oxopentanoic acid",
+      "formula": "C66H103N17O16S",
+      "smiles": "",
+      "mw": "1422.7",
+      "source": "PubChem"
+    },
+    {
+      "name": "Fusidic Acid",
+      "cid": 3000226,
+      "iupacName": "(2Z)-2-[(3R,4S,5S,8S,9S,10S,11R,13R,14S,16S)-16-acetyloxy-3,11-dihydroxy-4,8,10,14-tetramethyl-2,3,4,5,6,7,9,11,12,13,15,16-dodecahydro-1H-cyclopenta[a]phenanthren-17-ylidene]-6-methylhept-5-enoic acid",
+      "formula": "C31H48O6",
+      "smiles": "",
+      "mw": "516.7",
+      "source": "PubChem"
+    }
+  ],
+  "count": 79,
+  "source": "PubChem"
+}

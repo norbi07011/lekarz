@@ -1,0 +1,743 @@
+[
+  {
+    "id": "peptic_ulcer",
+    "name": "Terapia potrójna/poczwórna",
+    "nameEN": "Peptic Ulcer Disease",
+    "icd10": "K25-K27",
+    "category": "digestive",
+    "pathogens": [
+      "helicobacter_pylori"
+    ],
+    "description": "Wrzody żołądka i dwunastnicy, głównie wywołane przez H. pylori lub NLPZ.",
+    "symptoms": [
+      "Ból brzucha",
+      "Pieczenie",
+      "Nudności",
+      "Wymioty",
+      "Krwawienie (ciężkie przypadki)"
+    ],
+    "curability": "curable",
+    "curabilityDetails": "WYLECZALNA w 90%+ przypadków. Eradykacja H. pylori antybiotykami + IPP prowadzi do trwałego wyleczenia.",
+    "type": "disease",
+    "effectiveness": "proven",
+    "mechanism": "Antybiotyki (klarytromycyna + amoksycylina) + IPP eliminują H. pylori",
+    "evidence": "Złoty standard - skuteczność 80-90%",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "uti",
+    "name": "Antybiotykoterapia celowana",
+    "nameEN": "Urinary Tract Infection",
+    "icd10": "N39.0",
+    "category": "infectious_bacterial",
+    "pathogens": [
+      "escherichia_coli"
+    ],
+    "description": "Infekcja dróg moczowych, najczęściej wywołana przez E. coli. Częstsza u kobiet.",
+    "symptoms": [
+      "Pieczenie przy oddawaniu moczu",
+      "Częstomocz",
+      "Parcie na mocz",
+      "Mętny mocz",
+      "Ból w podbrzuszu"
+    ],
+    "curability": "curable",
+    "curabilityDetails": "WYLECZALNE antybiotykami w 90%+ przypadków. Nawroty możliwe ale każdy epizod można wyleczyć.",
+    "type": "disease",
+    "effectiveness": "proven",
+    "mechanism": "Eliminacja bakterii (nitrofurantoina, fosfomycyna, TMP-SMX)",
+    "evidence": "3-7 dni terapii zazwyczaj wystarczy",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "lyme_disease",
+    "name": "Doksycyklina (wczesne stadium)",
+    "nameEN": "Lyme Disease",
+    "icd10": "A69.2",
+    "category": "infectious_bacterial",
+    "pathogens": [
+      "borrelia_burgdorferi"
+    ],
+    "description": "Choroba przenoszona przez kleszcze. Wczesne leczenie kluczowe dla pełnego wyleczenia.",
+    "symptoms": [
+      "Rumień wędrujący",
+      "Objawy grypopodobne",
+      "Bóle stawów",
+      "Zaburzenia neurologiczne"
+    ],
+    "curability": "curable",
+    "curabilityDetails": "WYLECZALNA we wczesnym stadium (>90%). Późna borelioza trudniejsza - możliwe PTLDS (syndrom poboreliozowy).",
+    "type": "disease",
+    "effectiveness": "proven",
+    "mechanism": "Eliminuje B. burgdorferi",
+    "evidence": "14-21 dni = 90%+ skuteczności we wczesnym stadium",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "vaginal_candidiasis",
+    "name": "Flukonazol jednorazowo",
+    "nameEN": "Vaginal Candidiasis",
+    "icd10": "B37.3",
+    "category": "infectious_fungal",
+    "pathogens": [
+      "candida_albicans"
+    ],
+    "description": "Zakażenie pochwy drożdżakami Candida. Częste, nawracające u niektórych kobiet.",
+    "symptoms": [
+      "Świąd",
+      "Białe, serowate upławy",
+      "Pieczenie",
+      "Ból przy stosunku"
+    ],
+    "curability": "curable",
+    "curabilityDetails": "WYLECZALNA - pojedynczy epizod łatwo wyleczyć. Nawracająca kandydoza wymaga dłuższej terapii.",
+    "type": "disease",
+    "effectiveness": "proven",
+    "mechanism": "Hamuje syntezę ergosterolu ściany komórkowej grzyba",
+    "evidence": "150mg jednorazowo - 90%+ skuteczności",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "oral_herpes",
+    "name": "Acyklowir/Walacyklowir",
+    "nameEN": "Oral Herpes (Cold Sores)",
+    "icd10": "B00.1",
+    "category": "infectious_viral",
+    "pathogens": [
+      "herpes_simplex"
+    ],
+    "description": "Nawracająca infekcja HSV-1. Wirus pozostaje w zwojach nerwowych latentnie.",
+    "symptoms": [
+      "Mrowienie/pieczenie przed wysypką",
+      "Pęcherzyki na wardze",
+      "Strupy"
+    ],
+    "curability": "manageable",
+    "curabilityDetails": "NIEWYLECZALNA - wirus pozostaje w organizmie dożywotnio. Można kontrolować nawroty i skracać epizody.",
+    "definitiveСures": [],
+    "type": "disease",
+    "effectiveness": "proven",
+    "mechanism": "Hamuje replikację wirusa",
+    "evidence": "Skraca czas trwania i nasilenie epizodów",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "dental_caries",
+    "name": "Leczenie stomatologiczne (wypełnienie)",
+    "nameEN": "Dental Caries",
+    "icd10": "K02",
+    "category": "infectious_bacterial",
+    "pathogens": [
+      "streptococcus_mutans"
+    ],
+    "description": "Demineralizacja szkliwa przez kwasy produkowane przez bakterie z cukrów.",
+    "symptoms": [
+      "Białe/brązowe plamy na zębach",
+      "Wrażliwość",
+      "Ból",
+      "Ubytki"
+    ],
+    "curability": "manageable",
+    "curabilityDetails": "Wczesna próchnica (białe plamy) ODWRACALNA przez remineralizację. Ubytki wymagają leczenia stomatologicznego.",
+    "type": "disease",
+    "effectiveness": "proven",
+    "mechanism": "Usunięcie próchnicy i odbudowa zęba",
+    "evidence": "Jedyne skuteczne leczenie ubytków",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "influenza",
+    "name": "Wyzdrowianie samoistne",
+    "nameEN": "Influenza",
+    "icd10": "J09-J11",
+    "category": "infectious_viral",
+    "pathogens": [
+      "influenza"
+    ],
+    "description": "Ostra infekcja wirusowa dróg oddechowych. Sezonowe epidemie.",
+    "symptoms": [
+      "Gorączka > 38°C",
+      "Bóle mięśni",
+      "Ból głowy",
+      "Kaszel",
+      "Osłabienie",
+      "Ból gardła"
+    ],
+    "curability": "curable",
+    "curabilityDetails": "SAMOOGRANICZAJĄCA się w 1-2 tygodnie u większości. Leki przeciwwirusowe skracają czas trwania.",
+    "type": "disease",
+    "effectiveness": "proven",
+    "mechanism": "Układ odpornościowy eliminuje wirusa",
+    "evidence": "Większość zdrowych osób wyzdrowieje bez leczenia",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "helicobacter_pylori",
+    "name": "Helicobacter pylori",
+    "nameLatin": "Helicobacter pylori",
+    "type": "pathogen",
+    "description": "Gram-ujemna bakteria kolonizująca żołądek. Główna przyczyna wrzodów żołądka i dwunastnicy. Czynnik ryzyka raka żołądka.",
+    "diseases": [
+      "peptic_ulcer",
+      "gastritis",
+      "stomach_cancer"
+    ],
+    "weaknesses": [
+      "Niskie pH < 2 (paradoksalnie - produkuje ureazę dla ochrony)",
+      "Antybiotyki: klarytromycyna, amoksycylina, metronidazol",
+      "Związki bizmutowe",
+      "Laktoferyna",
+      "Sulforafan (brokuły)"
+    ],
+    "resistances": [
+      "Kwas żołądkowy (dzięki ureazie)",
+      "Niektóre antybiotyki (narastająca oporność)"
+    ],
+    "naturalEnemies": [
+      "Sulforafan (brokuły) - udowodnione działanie bakteriobójcze",
+      "Allicyna (czosnek) - hamuje wzrost",
+      "Olej z czarnuszki - działanie anty-H.pylori",
+      "Miód Manuka - działanie bakteriostatyczne",
+      "Żurawina - zapobiega adhezji",
+      "Probiotyki Lactobacillus - konkurencja",
+      "Kurkumina - hamuje ureazę",
+      "Ekstrakt z lukrecji (DGL)"
+    ],
+    "syntheticEnemies": [
+      "Klarytromycyna",
+      "Amoksycylina",
+      "Metronidazol",
+      "Levofloksacyna",
+      "Sole bizmutu"
+    ],
+    "pH": "6.0-7.0 (mikroaerofilna)",
+    "oxygen": "facultative",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "staphylococcus_aureus",
+    "name": "Gronkowiec złocisty",
+    "nameLatin": "Staphylococcus aureus",
+    "type": "pathogen",
+    "description": "Gram-dodatnia bakteria, częsty patogen skóry i tkanek miękkich. Szczepy MRSA są oporne na metycylinę.",
+    "diseases": [
+      "skin_infections",
+      "pneumonia",
+      "sepsis",
+      "endocarditis"
+    ],
+    "weaknesses": [
+      "Wankomycyna",
+      "Daptomycyna",
+      "Linezolid",
+      "Temperatury > 60°C",
+      "Niektóre olejki eteryczne"
+    ],
+    "resistances": [
+      "MRSA - oporny na beta-laktamy",
+      "Penicylina (większość szczepów)"
+    ],
+    "naturalEnemies": [
+      "Olejek z drzewa herbacianego (Tea Tree Oil)",
+      "Allicyna (czosnek)",
+      "Miód Manuka (metyloglioksal)",
+      "Oregano (karwakrol, tymol)",
+      "Eukaliptus",
+      "Propolis",
+      "Berberyna",
+      "Olejek cynamonowy"
+    ],
+    "syntheticEnemies": [
+      "Wankomycyna",
+      "Daptomycyna",
+      "Linezolid",
+      "Kloksacylina (nie-MRSA)"
+    ],
+    "temperature": "30-37°C",
+    "pH": "7.0-7.5",
+    "oxygen": "facultative",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "escherichia_coli",
+    "name": "Pałeczka okrężnicy",
+    "nameLatin": "Escherichia coli",
+    "type": "pathogen",
+    "description": "Gram-ujemna bakteria, część normalnej flory jelitowej, ale patogenne szczepy powodują infekcje.",
+    "diseases": [
+      "uti",
+      "travelers_diarrhea",
+      "sepsis",
+      "meningitis_neonatal"
+    ],
+    "weaknesses": [
+      "Fluorochinolony",
+      "Aminoglikozydy",
+      "Cefalosporyny III generacji",
+      "Środowisko kwaśne"
+    ],
+    "resistances": [
+      "ESBL - oporność na cefalosporyny",
+      "Narastająca oporność na fluorochinolony"
+    ],
+    "naturalEnemies": [
+      "Żurawina (proantocyjanidyny) - zapobiega adhezji",
+      "D-mannoza - blokuje adhezję",
+      "Berberyna",
+      "Oregano (karwakrol)",
+      "Czosnek (allicyna)",
+      "Imbir"
+    ],
+    "syntheticEnemies": [
+      "Nitrofurantoina",
+      "Fosfomycyna",
+      "Ciprofloksacyna",
+      "Trimetoprim/sulfametoksazol"
+    ],
+    "temperature": "37°C",
+    "pH": "6.0-7.0",
+    "oxygen": "facultative",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "candida_albicans",
+    "name": "Candida albicans",
+    "nameLatin": "Candida albicans",
+    "type": "pathogen",
+    "description": "Drożdżak oportunistyczny, część normalnej flory. Przyczyna kandydozy przy osłabionej odporności.",
+    "diseases": [
+      "oral_thrush",
+      "vaginal_candidiasis",
+      "systemic_candidiasis"
+    ],
+    "weaknesses": [
+      "Azole (flukonazol, itrakonazol)",
+      "Amfoterycyna B",
+      "Echinokandyny",
+      "Środowisko kwaśne",
+      "Konkurencja z Lactobacillus"
+    ],
+    "resistances": [
+      "Narastająca oporność na flukonazol",
+      "Biofilm - ochrona przed lekami"
+    ],
+    "naturalEnemies": [
+      "Kwas kaprylowy (olej kokosowy)",
+      "Oregano (karwakrol)",
+      "Czosnek (allicyna, ajoene)",
+      "Olejek z drzewa herbacianego",
+      "Propolis",
+      "Berberyna",
+      "Kwas undecylenowy",
+      "Probiotyki (Lactobacillus)",
+      "Pau d\"Arco (lapacho)",
+      "Olejek goździkowy (eugenol)"
+    ],
+    "syntheticEnemies": [
+      "Flukonazol",
+      "Itrakonazol",
+      "Nystatyna",
+      "Amfoterycyna B",
+      "Kaspofungina"
+    ],
+    "temperature": "25-37°C",
+    "pH": "4.0-7.0",
+    "oxygen": "facultative",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "borrelia_burgdorferi",
+    "name": "Krętek boreliozy",
+    "nameLatin": "Borrelia burgdorferi",
+    "type": "pathogen",
+    "description": "Krętek przenoszony przez kleszcze, wywołuje boreliozę (chorobę z Lyme).",
+    "diseases": [
+      "lyme_disease"
+    ],
+    "weaknesses": [
+      "Doksycyklina",
+      "Amoksycylina",
+      "Ceftriakson",
+      "Niektóre związki roślinne"
+    ],
+    "resistances": [
+      "Może tworzyć formy przetrwałe (persystory)",
+      "Biofilm"
+    ],
+    "naturalEnemies": [
+      "Artemizyna (bylica roczna)",
+      "Samento (Uncaria tomentosa)",
+      "Banderol (Otoba)",
+      "Berberyna",
+      "Japońska rdestowiec (resweratrol)",
+      "Andrographis",
+      "Stevia (badania in vitro)",
+      "Olejek oregano",
+      "Czosnek"
+    ],
+    "syntheticEnemies": [
+      "Doksycyklina",
+      "Amoksycylina",
+      "Ceftriakson",
+      "Azytromycyna"
+    ],
+    "temperature": "33-35°C",
+    "oxygen": "anaerobic",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "streptococcus_mutans",
+    "name": "Paciorkowiec próchnicotwórczy",
+    "nameLatin": "Streptococcus mutans",
+    "type": "pathogen",
+    "description": "Główna bakteria odpowiedzialna za próchnicę zębów. Metabolizuje cukry do kwasów.",
+    "diseases": [
+      "dental_caries"
+    ],
+    "weaknesses": [
+      "Fluorki",
+      "Ksylitol",
+      "Środowisko zasadowe",
+      "Chlorheksydyna"
+    ],
+    "resistances": [
+      "Środowisko kwaśne (sam je wytwarza)"
+    ],
+    "naturalEnemies": [
+      "Ksylitol - hamuje metabolizm",
+      "Zielona herbata (EGCG)",
+      "Propolis",
+      "Olejek z drzewa herbacianego",
+      "Ekstrakt z żurawiny",
+      "Lukrecja",
+      "Miswak (Salvadora persica)",
+      "Olejek goździkowy"
+    ],
+    "syntheticEnemies": [
+      "Fluorki",
+      "Chlorheksydyna"
+    ],
+    "pH": "5.0-7.0",
+    "oxygen": "facultative",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "mycobacterium_tuberculosis",
+    "name": "Prątek gruźlicy",
+    "nameLatin": "Mycobacterium tuberculosis",
+    "type": "pathogen",
+    "description": "Prątek wywołujący gruźlicę. Waxy cell wall - trudny do leczenia.",
+    "diseases": [
+      "tuberculosis"
+    ],
+    "weaknesses": [
+      "Izoniazyd",
+      "Ryfampicyna",
+      "Pyrazynamid",
+      "Etambutol",
+      "Długotrwała terapia skojarzona"
+    ],
+    "resistances": [
+      "MDR-TB - oporność wielolekowa",
+      "XDR-TB - rozszerzona oporność"
+    ],
+    "naturalEnemies": [
+      "Allicyna (czosnek)",
+      "Kurkumina",
+      "Berberyna",
+      "Andrographis",
+      "Olejek eukaliptusowy",
+      "Witamina D3 (wspomaga odporność)"
+    ],
+    "syntheticEnemies": [
+      "Izoniazyd",
+      "Ryfampicyna",
+      "Pyrazynamid",
+      "Etambutol",
+      "Streptomycyna"
+    ],
+    "temperature": "37°C",
+    "oxygen": "aerobic",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "hpv",
+    "name": "Wirus brodawczaka ludzkiego",
+    "nameLatin": "Human Papillomavirus",
+    "type": "pathogen",
+    "description": "Grupa wirusów DNA. Typy wysokiego ryzyka (16, 18) związane z rakiem szyjki macicy.",
+    "diseases": [
+      "genital_warts",
+      "cervical_cancer",
+      "common_warts"
+    ],
+    "weaknesses": [
+      "Układ odpornościowy (większość infekcji samoograniczająca)",
+      "Krioterapia",
+      "Imikwimod (stymuluje odporność)",
+      "Szczepionka profilaktyczna"
+    ],
+    "resistances": [
+      "Brak specyficznego leku przeciwwirusowego"
+    ],
+    "naturalEnemies": [
+      "AHCC (grzyby shiitake) - badania kliniczne",
+      "Zielona herbata (EGCG) - miejscowo",
+      "Kurkumina",
+      "Indol-3-karbinol (warzywa krzyżowe)",
+      "Cynk",
+      "Beta-glukany",
+      "Ekstrakt z zielonej herbaty (Veregen - zatwierdzony FDA)"
+    ],
+    "syntheticEnemies": [
+      "Imikwimod",
+      "Podofilotoksyna",
+      "Kwas trójchlorooctowy"
+    ],
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "herpes_simplex",
+    "name": "Wirus opryszczki",
+    "nameLatin": "Herpes Simplex Virus",
+    "type": "pathogen",
+    "description": "HSV-1 (opryszczka wargowa) i HSV-2 (opryszczka narządów płciowych). Pozostaje w organizmie latentnie.",
+    "diseases": [
+      "oral_herpes",
+      "genital_herpes",
+      "herpes_encephalitis"
+    ],
+    "weaknesses": [
+      "Acyklowir (i analogi)",
+      "Silna odporność - rzadsze nawroty"
+    ],
+    "resistances": [
+      "Latencja w zwojach nerwowych - nie można wyeliminować"
+    ],
+    "naturalEnemies": [
+      "Lizyna - aminokwas hamujący replikację",
+      "Melisa (Melissa officinalis)",
+      "Propolis",
+      "Aloes",
+      "Ekstrakt z lukrecji",
+      "Cynk (miejscowo)",
+      "Olejek z drzewa herbacianego",
+      "Resweratrol"
+    ],
+    "syntheticEnemies": [
+      "Acyklowir",
+      "Walacyklowir",
+      "Famcyklowir"
+    ],
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "influenza",
+    "name": "Wirus grypy",
+    "nameLatin": "Influenza virus",
+    "type": "pathogen",
+    "description": "Wirusy grypy typu A, B, C. Częste mutacje wymagają corocznych szczepień.",
+    "diseases": [
+      "influenza"
+    ],
+    "weaknesses": [
+      "Inhibitory neuraminidazy (oseltamiwir)",
+      "Szczepionka",
+      "Silna odporność"
+    ],
+    "resistances": [
+      "Szybkie mutacje",
+      "Niektóre szczepy oporne na oseltamiwir"
+    ],
+    "naturalEnemies": [
+      "Czarny bez (Sambucus nigra) - hamuje neuraminidazę",
+      "Andrographis",
+      "Echinacea",
+      "Czosnek",
+      "Imbir",
+      "Witamina C (wysokie dawki)",
+      "Witamina D3",
+      "Cynk",
+      "Zielona herbata (EGCG)",
+      "Astragalus"
+    ],
+    "syntheticEnemies": [
+      "Oseltamiwir (Tamiflu)",
+      "Zanamiwir",
+      "Baloksawir"
+    ],
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "peptic_ulcer",
+    "name": "Terapia potrójna/poczwórna",
+    "nameEN": "Peptic Ulcer Disease",
+    "icd10": "K25-K27",
+    "category": "digestive",
+    "pathogens": [
+      "helicobacter_pylori"
+    ],
+    "description": "Wrzody żołądka i dwunastnicy, głównie wywołane przez H. pylori lub NLPZ.",
+    "symptoms": [
+      "Ból brzucha",
+      "Pieczenie",
+      "Nudności",
+      "Wymioty",
+      "Krwawienie (ciężkie przypadki)"
+    ],
+    "curability": "curable",
+    "curabilityDetails": "WYLECZALNA w 90%+ przypadków. Eradykacja H. pylori antybiotykami + IPP prowadzi do trwałego wyleczenia.",
+    "type": "pathogen",
+    "effectiveness": "proven",
+    "mechanism": "Antybiotyki (klarytromycyna + amoksycylina) + IPP eliminują H. pylori",
+    "evidence": "Złoty standard - skuteczność 80-90%",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "uti",
+    "name": "Antybiotykoterapia celowana",
+    "nameEN": "Urinary Tract Infection",
+    "icd10": "N39.0",
+    "category": "infectious_bacterial",
+    "pathogens": [
+      "escherichia_coli"
+    ],
+    "description": "Infekcja dróg moczowych, najczęściej wywołana przez E. coli. Częstsza u kobiet.",
+    "symptoms": [
+      "Pieczenie przy oddawaniu moczu",
+      "Częstomocz",
+      "Parcie na mocz",
+      "Mętny mocz",
+      "Ból w podbrzuszu"
+    ],
+    "curability": "curable",
+    "curabilityDetails": "WYLECZALNE antybiotykami w 90%+ przypadków. Nawroty możliwe ale każdy epizod można wyleczyć.",
+    "type": "pathogen",
+    "effectiveness": "proven",
+    "mechanism": "Eliminacja bakterii (nitrofurantoina, fosfomycyna, TMP-SMX)",
+    "evidence": "3-7 dni terapii zazwyczaj wystarczy",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "lyme_disease",
+    "name": "Doksycyklina (wczesne stadium)",
+    "nameEN": "Lyme Disease",
+    "icd10": "A69.2",
+    "category": "infectious_bacterial",
+    "pathogens": [
+      "borrelia_burgdorferi"
+    ],
+    "description": "Choroba przenoszona przez kleszcze. Wczesne leczenie kluczowe dla pełnego wyleczenia.",
+    "symptoms": [
+      "Rumień wędrujący",
+      "Objawy grypopodobne",
+      "Bóle stawów",
+      "Zaburzenia neurologiczne"
+    ],
+    "curability": "curable",
+    "curabilityDetails": "WYLECZALNA we wczesnym stadium (>90%). Późna borelioza trudniejsza - możliwe PTLDS (syndrom poboreliozowy).",
+    "type": "pathogen",
+    "effectiveness": "proven",
+    "mechanism": "Eliminuje B. burgdorferi",
+    "evidence": "14-21 dni = 90%+ skuteczności we wczesnym stadium",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "vaginal_candidiasis",
+    "name": "Flukonazol jednorazowo",
+    "nameEN": "Vaginal Candidiasis",
+    "icd10": "B37.3",
+    "category": "infectious_fungal",
+    "pathogens": [
+      "candida_albicans"
+    ],
+    "description": "Zakażenie pochwy drożdżakami Candida. Częste, nawracające u niektórych kobiet.",
+    "symptoms": [
+      "Świąd",
+      "Białe, serowate upławy",
+      "Pieczenie",
+      "Ból przy stosunku"
+    ],
+    "curability": "curable",
+    "curabilityDetails": "WYLECZALNA - pojedynczy epizod łatwo wyleczyć. Nawracająca kandydoza wymaga dłuższej terapii.",
+    "type": "pathogen",
+    "effectiveness": "proven",
+    "mechanism": "Hamuje syntezę ergosterolu ściany komórkowej grzyba",
+    "evidence": "150mg jednorazowo - 90%+ skuteczności",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "oral_herpes",
+    "name": "Acyklowir/Walacyklowir",
+    "nameEN": "Oral Herpes (Cold Sores)",
+    "icd10": "B00.1",
+    "category": "infectious_viral",
+    "pathogens": [
+      "herpes_simplex"
+    ],
+    "description": "Nawracająca infekcja HSV-1. Wirus pozostaje w zwojach nerwowych latentnie.",
+    "symptoms": [
+      "Mrowienie/pieczenie przed wysypką",
+      "Pęcherzyki na wardze",
+      "Strupy"
+    ],
+    "curability": "manageable",
+    "curabilityDetails": "NIEWYLECZALNA - wirus pozostaje w organizmie dożywotnio. Można kontrolować nawroty i skracać epizody.",
+    "definitiveСures": [],
+    "type": "pathogen",
+    "effectiveness": "proven",
+    "mechanism": "Hamuje replikację wirusa",
+    "evidence": "Skraca czas trwania i nasilenie epizodów",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "dental_caries",
+    "name": "Leczenie stomatologiczne (wypełnienie)",
+    "nameEN": "Dental Caries",
+    "icd10": "K02",
+    "category": "infectious_bacterial",
+    "pathogens": [
+      "streptococcus_mutans"
+    ],
+    "description": "Demineralizacja szkliwa przez kwasy produkowane przez bakterie z cukrów.",
+    "symptoms": [
+      "Białe/brązowe plamy na zębach",
+      "Wrażliwość",
+      "Ból",
+      "Ubytki"
+    ],
+    "curability": "manageable",
+    "curabilityDetails": "Wczesna próchnica (białe plamy) ODWRACALNA przez remineralizację. Ubytki wymagają leczenia stomatologicznego.",
+    "type": "pathogen",
+    "effectiveness": "proven",
+    "mechanism": "Usunięcie próchnicy i odbudowa zęba",
+    "evidence": "Jedyne skuteczne leczenie ubytków",
+    "source": "medicalKnowledgeDB"
+  },
+  {
+    "id": "influenza",
+    "name": "Wyzdrowianie samoistne",
+    "nameEN": "Influenza",
+    "icd10": "J09-J11",
+    "category": "infectious_viral",
+    "pathogens": [
+      "influenza"
+    ],
+    "description": "Ostra infekcja wirusowa dróg oddechowych. Sezonowe epidemie.",
+    "symptoms": [
+      "Gorączka > 38°C",
+      "Bóle mięśni",
+      "Ból głowy",
+      "Kaszel",
+      "Osłabienie",
+      "Ból gardła"
+    ],
+    "curability": "curable",
+    "curabilityDetails": "SAMOOGRANICZAJĄCA się w 1-2 tygodnie u większości. Leki przeciwwirusowe skracają czas trwania.",
+    "type": "pathogen",
+    "effectiveness": "proven",
+    "mechanism": "Układ odpornościowy eliminuje wirusa",
+    "evidence": "Większość zdrowych osób wyzdrowieje bez leczenia",
+    "source": "medicalKnowledgeDB"
+  }
+]

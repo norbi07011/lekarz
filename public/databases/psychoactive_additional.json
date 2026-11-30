@@ -1,0 +1,1226 @@
+{
+  "compounds": [
+    {
+      "id": "pubchem_3821",
+      "cid": 3821,
+      "name": "ketamine",
+      "category": "Arylcyclohexylamine",
+      "formula": "C13H16ClNO",
+      "molecularWeight": "237.72",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6468",
+      "cid": 6468,
+      "name": "phencyclidine",
+      "category": "Arylcyclohexylamine",
+      "formula": "C17H25N",
+      "molecularWeight": "243.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_52911279",
+      "cid": 52911279,
+      "name": "methoxetamine",
+      "category": "Arylcyclohexylamine",
+      "formula": "C15H21NO2",
+      "molecularWeight": "247.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_437168",
+      "cid": 437168,
+      "name": "deschloroketamine",
+      "category": "Arylcyclohexylamine",
+      "formula": "C13H17NO",
+      "molecularWeight": "203.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11778080",
+      "cid": 11778080,
+      "name": "3-MeO-PCP",
+      "category": "Arylcyclohexylamine",
+      "formula": "C18H27NO",
+      "molecularWeight": "273.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_133277",
+      "cid": 133277,
+      "name": "3-HO-PCP",
+      "category": "Arylcyclohexylamine",
+      "formula": "C17H25NO",
+      "molecularWeight": "259.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_15100753",
+      "cid": 15100753,
+      "name": "4-MeO-PCP",
+      "category": "Arylcyclohexylamine",
+      "formula": "C18H27NO",
+      "molecularWeight": "273.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_57461569",
+      "cid": 57461569,
+      "name": "3-MeO-PCE",
+      "category": "Arylcyclohexylamine",
+      "formula": "C15H23NO",
+      "molecularWeight": "233.35",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_132605908",
+      "cid": 132605908,
+      "name": "3-MeO-PCMo",
+      "category": "Arylcyclohexylamine",
+      "formula": "C17H25NO2",
+      "molecularWeight": "275.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_132989542",
+      "cid": 132989542,
+      "name": "O-PCE",
+      "category": "Arylcyclohexylamine",
+      "formula": "C14H19NO",
+      "molecularWeight": "217.31",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_206666",
+      "cid": 206666,
+      "name": "diphenidine",
+      "category": "Arylcyclohexylamine",
+      "formula": "C19H23N",
+      "molecularWeight": "265.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_110821",
+      "cid": 110821,
+      "name": "ephenidine",
+      "category": "Arylcyclohexylamine",
+      "formula": "C16H19N",
+      "molecularWeight": "225.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_137332216",
+      "cid": 137332216,
+      "name": "fluorolintane",
+      "category": "Arylcyclohexylamine",
+      "formula": "C18H20FN",
+      "molecularWeight": "269.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_13771619",
+      "cid": 13771619,
+      "name": "2-FDCK",
+      "category": "Arylcyclohexylamine",
+      "formula": "C13H17ClFNO",
+      "molecularWeight": "257.73",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_67833251",
+      "cid": 67833251,
+      "name": "MXP",
+      "category": "Arylcyclohexylamine",
+      "formula": "C20H25NO",
+      "molecularWeight": "295.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_26533",
+      "cid": 26533,
+      "name": "tiletamine",
+      "category": "Arylcyclohexylamine",
+      "formula": "C12H17NOS",
+      "molecularWeight": "223.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16622",
+      "cid": 16622,
+      "name": "eticyclidine",
+      "category": "Arylcyclohexylamine",
+      "formula": "C14H21N",
+      "molecularWeight": "203.32",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_62436",
+      "cid": 62436,
+      "name": "rolicyclidine",
+      "category": "Arylcyclohexylamine",
+      "formula": "C16H23N",
+      "molecularWeight": "229.36",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10413",
+      "cid": 10413,
+      "name": "GHB",
+      "category": "GABAergic",
+      "formula": "C4H8O3",
+      "molecularWeight": "104.10",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_7302",
+      "cid": 7302,
+      "name": "GBL",
+      "category": "GABAergic",
+      "formula": "C4H6O2",
+      "molecularWeight": "86.09",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_14113",
+      "cid": 14113,
+      "name": "phenibut",
+      "category": "GABAergic",
+      "formula": "C10H13NO2",
+      "molecularWeight": "179.22",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2284",
+      "cid": 2284,
+      "name": "baclofen",
+      "category": "GABAergic",
+      "formula": "C10H12ClNO2",
+      "molecularWeight": "213.66",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3446",
+      "cid": 3446,
+      "name": "gabapentin",
+      "category": "GABAergic",
+      "formula": "C9H17NO2",
+      "molecularWeight": "171.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5486971",
+      "cid": 5486971,
+      "name": "pregabalin",
+      "category": "GABAergic",
+      "formula": "C8H17NO2",
+      "molecularWeight": "159.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2576",
+      "cid": 2576,
+      "name": "carisoprodol",
+      "category": "GABAergic",
+      "formula": "C12H24N2O4",
+      "molecularWeight": "260.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4064",
+      "cid": 4064,
+      "name": "meprobamate",
+      "category": "GABAergic",
+      "formula": "C9H18N2O4",
+      "molecularWeight": "218.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5281077",
+      "cid": 5281077,
+      "name": "ethchlorvynol",
+      "category": "GABAergic",
+      "formula": "C7H9ClO",
+      "molecularWeight": "144.60",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6292",
+      "cid": 6292,
+      "name": "methaqualone",
+      "category": "GABAergic",
+      "formula": "C16H14N2O",
+      "molecularWeight": "250.29",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3487",
+      "cid": 3487,
+      "name": "glutethimide",
+      "category": "GABAergic",
+      "formula": "C13H15NO2",
+      "molecularWeight": "217.26",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_31264",
+      "cid": 31264,
+      "name": "paraldehyde",
+      "category": "GABAergic",
+      "formula": "C6H12O3",
+      "molecularWeight": "132.16",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2294",
+      "cid": 2294,
+      "name": "barbital",
+      "category": "GABAergic",
+      "formula": "C8H12N2O3",
+      "molecularWeight": "184.19",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3000715",
+      "cid": 3000715,
+      "name": "thiopental",
+      "category": "GABAergic",
+      "formula": "C11H18N2O2S",
+      "molecularWeight": "242.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5732",
+      "cid": 5732,
+      "name": "zolpidem",
+      "category": "GABAergic",
+      "formula": "C19H21N3O",
+      "molecularWeight": "307.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5735",
+      "cid": 5735,
+      "name": "zopiclone",
+      "category": "GABAergic",
+      "formula": "C17H17ClN6O3",
+      "molecularWeight": "388.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_969472",
+      "cid": 969472,
+      "name": "eszopiclone",
+      "category": "GABAergic",
+      "formula": "C17H17ClN6O3",
+      "molecularWeight": "388.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5719",
+      "cid": 5719,
+      "name": "zaleplon",
+      "category": "GABAergic",
+      "formula": "C17H15N5O",
+      "molecularWeight": "305.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_24965990",
+      "cid": 24965990,
+      "name": "suvorexant",
+      "category": "GABAergic",
+      "formula": "C23H23ClN6O2",
+      "molecularWeight": "450.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_8064",
+      "cid": 8064,
+      "name": "1,4-butanediol",
+      "category": "GABAergic",
+      "formula": "C4H10O2",
+      "molecularWeight": "90.12",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_60608",
+      "cid": 60608,
+      "name": "picamilon",
+      "category": "GABAergic",
+      "formula": "C10H12N2O3",
+      "molecularWeight": "208.21",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_119",
+      "cid": 119,
+      "name": "GABA",
+      "category": "GABAergic",
+      "formula": "C4H9NO2",
+      "molecularWeight": "103.12",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6013",
+      "cid": 6013,
+      "name": "testosterone",
+      "category": "Anabolic_Steroid",
+      "formula": "C19H28O2",
+      "molecularWeight": "288.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9904",
+      "cid": 9904,
+      "name": "nandrolone",
+      "category": "Anabolic_Steroid",
+      "formula": "C18H26O2",
+      "molecularWeight": "274.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_25249",
+      "cid": 25249,
+      "name": "stanozolol",
+      "category": "Anabolic_Steroid",
+      "formula": "C21H32N2O",
+      "molecularWeight": "328.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6300",
+      "cid": 6300,
+      "name": "methandienone",
+      "category": "Anabolic_Steroid",
+      "formula": "C20H28O2",
+      "molecularWeight": "300.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5878",
+      "cid": 5878,
+      "name": "oxandrolone",
+      "category": "Anabolic_Steroid",
+      "formula": "C19H30O3",
+      "molecularWeight": "306.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5281034",
+      "cid": 5281034,
+      "name": "oxymetholone",
+      "category": "Anabolic_Steroid",
+      "formula": "C21H32O3",
+      "molecularWeight": "332.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_25015",
+      "cid": 25015,
+      "name": "trenbolone",
+      "category": "Anabolic_Steroid",
+      "formula": "C18H22O2",
+      "molecularWeight": "270.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_13308",
+      "cid": 13308,
+      "name": "boldenone",
+      "category": "Anabolic_Steroid",
+      "formula": "C19H26O2",
+      "molecularWeight": "286.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_224004",
+      "cid": 224004,
+      "name": "masteron",
+      "category": "Anabolic_Steroid",
+      "formula": "C23H36O3",
+      "molecularWeight": "360.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_252372",
+      "cid": 252372,
+      "name": "primobolan",
+      "category": "Anabolic_Steroid",
+      "formula": "C22H32O3",
+      "molecularWeight": "344.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_13327",
+      "cid": 13327,
+      "name": "turinabol",
+      "category": "Anabolic_Steroid",
+      "formula": "C21H29ClO3",
+      "molecularWeight": "364.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6446",
+      "cid": 6446,
+      "name": "halotestin",
+      "category": "Anabolic_Steroid",
+      "formula": "C20H29FO3",
+      "molecularWeight": "336.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9677",
+      "cid": 9677,
+      "name": "deca-durabolin",
+      "category": "Anabolic_Steroid",
+      "formula": "C28H44O3",
+      "molecularWeight": "428.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11954310",
+      "cid": 11954310,
+      "name": "equipoise",
+      "category": "Anabolic_Steroid",
+      "formula": "C30H44O3",
+      "molecularWeight": "452.7",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5881",
+      "cid": 5881,
+      "name": "DHEA",
+      "category": "Anabolic_Steroid",
+      "formula": "C19H28O2",
+      "molecularWeight": "288.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6128",
+      "cid": 6128,
+      "name": "androstenedione",
+      "category": "Anabolic_Steroid",
+      "formula": "C19H26O2",
+      "molecularWeight": "286.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4843",
+      "cid": 4843,
+      "name": "piracetam",
+      "category": "Nootropic",
+      "formula": "C6H10N2O2",
+      "molecularWeight": "142.16",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2196",
+      "cid": 2196,
+      "name": "aniracetam",
+      "category": "Nootropic",
+      "formula": "C12H13NO3",
+      "molecularWeight": "219.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4626",
+      "cid": 4626,
+      "name": "oxiracetam",
+      "category": "Nootropic",
+      "formula": "C6H10N2O3",
+      "molecularWeight": "158.16",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_51712",
+      "cid": 51712,
+      "name": "pramiracetam",
+      "category": "Nootropic",
+      "formula": "C14H27N3O2",
+      "molecularWeight": "269.38",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_132441",
+      "cid": 132441,
+      "name": "phenylpiracetam",
+      "category": "Nootropic",
+      "formula": "C12H14N2O2",
+      "molecularWeight": "218.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_180496",
+      "cid": 180496,
+      "name": "noopept",
+      "category": "Nootropic",
+      "formula": "C17H22N2O4",
+      "molecularWeight": "318.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4236",
+      "cid": 4236,
+      "name": "modafinil",
+      "category": "Nootropic",
+      "formula": "C15H15NO2S",
+      "molecularWeight": "273.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9690109",
+      "cid": 9690109,
+      "name": "armodafinil",
+      "category": "Nootropic",
+      "formula": "C15H15NO2S",
+      "molecularWeight": "273.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3033226",
+      "cid": 3033226,
+      "name": "adrafinil",
+      "category": "Nootropic",
+      "formula": "C15H15NO3S",
+      "molecularWeight": "289.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4223812",
+      "cid": 4223812,
+      "name": "sunifiram",
+      "category": "Nootropic",
+      "formula": "C14H18N2O2",
+      "molecularWeight": "246.30",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9861054",
+      "cid": 9861054,
+      "name": "unifiram",
+      "category": "Nootropic",
+      "formula": "C13H15FN2O3S",
+      "molecularWeight": "298.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_214346",
+      "cid": 214346,
+      "name": "coluracetam",
+      "category": "Nootropic",
+      "formula": "C19H23N3O3",
+      "molecularWeight": "341.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_198695",
+      "cid": 198695,
+      "name": "fasoracetam",
+      "category": "Nootropic",
+      "formula": "C10H16N2O2",
+      "molecularWeight": "196.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_71157",
+      "cid": 71157,
+      "name": "nefiracetam",
+      "category": "Nootropic",
+      "formula": "C14H18N2O2",
+      "molecularWeight": "246.30",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_13804",
+      "cid": 13804,
+      "name": "citicoline",
+      "category": "Nootropic",
+      "formula": "C14H26N4O11P2",
+      "molecularWeight": "488.32",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_19379",
+      "cid": 19379,
+      "name": "centrophenoxine",
+      "category": "Nootropic",
+      "formula": "C12H17Cl2NO3",
+      "molecularWeight": "294.17",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3002120",
+      "cid": 3002120,
+      "name": "sulbutiamine",
+      "category": "Nootropic",
+      "formula": "C32H46N8O6S2",
+      "molecularWeight": "702.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_14190",
+      "cid": 14190,
+      "name": "pyritinol",
+      "category": "Nootropic",
+      "formula": "C16H20N2O4S2",
+      "molecularWeight": "368.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_443955",
+      "cid": 443955,
+      "name": "vinpocetine",
+      "category": "Nootropic",
+      "formula": "C22H26N2O2",
+      "molecularWeight": "350.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_1615",
+      "cid": 1615,
+      "name": "MDMA",
+      "category": "Empathogen",
+      "formula": "C11H15NO2",
+      "molecularWeight": "193.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_7767",
+      "cid": 7767,
+      "name": "MDEA",
+      "category": "Empathogen",
+      "formula": "C5H13NO2",
+      "molecularWeight": "119.16",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_124844",
+      "cid": 124844,
+      "name": "MBDB",
+      "category": "Empathogen",
+      "formula": "C12H17NO2",
+      "molecularWeight": "207.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_129870",
+      "cid": 129870,
+      "name": "BDB",
+      "category": "Empathogen",
+      "formula": "C11H15NO2",
+      "molecularWeight": "193.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_45789647",
+      "cid": 45789647,
+      "name": "methylone",
+      "category": "Empathogen",
+      "formula": "C11H13NO3",
+      "molecularWeight": "207.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_56843046",
+      "cid": 56843046,
+      "name": "butylone",
+      "category": "Empathogen",
+      "formula": "C12H15NO3",
+      "molecularWeight": "221.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_57252245",
+      "cid": 57252245,
+      "name": "ethylone",
+      "category": "Empathogen",
+      "formula": "C12H15NO3",
+      "molecularWeight": "221.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_45266826",
+      "cid": 45266826,
+      "name": "mephedrone",
+      "category": "Empathogen",
+      "formula": "C11H15NO",
+      "molecularWeight": "177.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9986",
+      "cid": 9986,
+      "name": "4-FA",
+      "category": "Empathogen",
+      "formula": "C9H12FN",
+      "molecularWeight": "153.20",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9794343",
+      "cid": 9794343,
+      "name": "6-APB",
+      "category": "Empathogen",
+      "formula": "C11H13NO",
+      "molecularWeight": "175.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9837232",
+      "cid": 9837232,
+      "name": "5-APB",
+      "category": "Empathogen",
+      "formula": "C11H13NO",
+      "molecularWeight": "175.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_102336592",
+      "cid": 102336592,
+      "name": "5-MAPB",
+      "category": "Empathogen",
+      "formula": "C12H15NO",
+      "molecularWeight": "189.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_122202866",
+      "cid": 122202866,
+      "name": "6-MAPB",
+      "category": "Empathogen",
+      "formula": "C12H15NO",
+      "molecularWeight": "189.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_71741532",
+      "cid": 71741532,
+      "name": "3-MMC",
+      "category": "Empathogen",
+      "formula": "C11H15NO",
+      "molecularWeight": "177.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_71316576",
+      "cid": 71316576,
+      "name": "4-EMC",
+      "category": "Empathogen",
+      "formula": "C12H17NO",
+      "molecularWeight": "191.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_52988259",
+      "cid": 52988259,
+      "name": "4-MEC",
+      "category": "Empathogen",
+      "formula": "C12H17NO",
+      "molecularWeight": "191.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_8367",
+      "cid": 8367,
+      "name": "alpha-ethyltryptamine",
+      "category": "Empathogen",
+      "formula": "C12H16N2",
+      "molecularWeight": "188.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5288826",
+      "cid": 5288826,
+      "name": "morphine",
+      "category": "Opioid",
+      "formula": "C17H19NO3",
+      "molecularWeight": "285.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284371",
+      "cid": 5284371,
+      "name": "codeine",
+      "category": "Opioid",
+      "formula": "C18H21NO3",
+      "molecularWeight": "299.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5462328",
+      "cid": 5462328,
+      "name": "heroin",
+      "category": "Opioid",
+      "formula": "C21H23NO5",
+      "molecularWeight": "369.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284603",
+      "cid": 5284603,
+      "name": "oxycodone",
+      "category": "Opioid",
+      "formula": "C18H21NO4",
+      "molecularWeight": "315.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284569",
+      "cid": 5284569,
+      "name": "hydrocodone",
+      "category": "Opioid",
+      "formula": "C18H21NO3",
+      "molecularWeight": "299.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284570",
+      "cid": 5284570,
+      "name": "hydromorphone",
+      "category": "Opioid",
+      "formula": "C17H19NO3",
+      "molecularWeight": "285.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284604",
+      "cid": 5284604,
+      "name": "oxymorphone",
+      "category": "Opioid",
+      "formula": "C17H19NO4",
+      "molecularWeight": "301.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4095",
+      "cid": 4095,
+      "name": "methadone",
+      "category": "Opioid",
+      "formula": "C21H27NO",
+      "molecularWeight": "309.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_644073",
+      "cid": 644073,
+      "name": "buprenorphine",
+      "category": "Opioid",
+      "formula": "C29H41NO4",
+      "molecularWeight": "467.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_33741",
+      "cid": 33741,
+      "name": "tramadol",
+      "category": "Opioid",
+      "formula": "C16H25NO2",
+      "molecularWeight": "263.37",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9838022",
+      "cid": 9838022,
+      "name": "tapentadol",
+      "category": "Opioid",
+      "formula": "C14H23NO",
+      "molecularWeight": "221.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4058",
+      "cid": 4058,
+      "name": "meperidine",
+      "category": "Opioid",
+      "formula": "C15H21NO2",
+      "molecularWeight": "247.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10100",
+      "cid": 10100,
+      "name": "propoxyphene",
+      "category": "Opioid",
+      "formula": "C22H29NO2",
+      "molecularWeight": "339.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5359272",
+      "cid": 5359272,
+      "name": "levorphanol",
+      "category": "Opioid",
+      "formula": "C17H23NO",
+      "molecularWeight": "257.37",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5361092",
+      "cid": 5361092,
+      "name": "butorphanol",
+      "category": "Opioid",
+      "formula": "C21H29NO2",
+      "molecularWeight": "327.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_441278",
+      "cid": 441278,
+      "name": "pentazocine",
+      "category": "Opioid",
+      "formula": "C19H27NO",
+      "molecularWeight": "285.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5311304",
+      "cid": 5311304,
+      "name": "nalbuphine",
+      "category": "Opioid",
+      "formula": "C21H27NO4",
+      "molecularWeight": "357.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3033053",
+      "cid": 3033053,
+      "name": "dezocine",
+      "category": "Opioid",
+      "formula": "C16H23NO",
+      "molecularWeight": "245.36",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284596",
+      "cid": 5284596,
+      "name": "naloxone",
+      "category": "Opioid",
+      "formula": "C19H21NO4",
+      "molecularWeight": "327.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5360515",
+      "cid": 5360515,
+      "name": "naltrexone",
+      "category": "Opioid",
+      "formula": "C20H23NO4",
+      "molecularWeight": "341.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284594",
+      "cid": 5284594,
+      "name": "nalmefene",
+      "category": "Opioid",
+      "formula": "C21H25NO3",
+      "molecularWeight": "339.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3955",
+      "cid": 3955,
+      "name": "loperamide",
+      "category": "Opioid",
+      "formula": "C29H33ClN2O2",
+      "molecularWeight": "477.0",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_13505",
+      "cid": 13505,
+      "name": "diphenoxylate",
+      "category": "Opioid",
+      "formula": "C30H32N2O2",
+      "molecularWeight": "452.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3034396",
+      "cid": 3034396,
+      "name": "mitragynine",
+      "category": "Opioid",
+      "formula": "C23H30N2O4",
+      "molecularWeight": "398.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_44301524",
+      "cid": 44301524,
+      "name": "7-hydroxymitragynine",
+      "category": "Opioid",
+      "formula": "C23H30N2O5",
+      "molecularWeight": "414.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9838803",
+      "cid": 9838803,
+      "name": "O-desmethyltramadol",
+      "category": "Opioid",
+      "formula": "C15H23NO2",
+      "molecularWeight": "249.35",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_71719125",
+      "cid": 71719125,
+      "name": "U-47700",
+      "category": "Opioid",
+      "formula": "C16H22Cl2N2O",
+      "molecularWeight": "329.3",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_145721979",
+      "cid": 145721979,
+      "name": "isotonitazene",
+      "category": "Opioid",
+      "formula": "C23H30N4O3",
+      "molecularWeight": "410.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_53316366",
+      "cid": 53316366,
+      "name": "metonitazene",
+      "category": "Opioid",
+      "formula": "C21H26N4O3",
+      "molecularWeight": "382.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_13493",
+      "cid": 13493,
+      "name": "etonitazene",
+      "category": "Opioid",
+      "formula": "C22H28N4O3",
+      "molecularWeight": "396.5",
+      "smiles": "",
+      "source": "PubChem"
+    }
+  ],
+  "count": 122,
+  "source": "PubChem"
+}

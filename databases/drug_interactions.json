@@ -1,0 +1,186 @@
+{
+  "interactions": [
+    {
+      "id": "int_1",
+      "drug1": "Warfarin",
+      "drug2": "Aspirin",
+      "severity": "Major",
+      "effect": "Increased bleeding risk",
+      "mechanism": "Both affect hemostasis",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_2",
+      "drug1": "Warfarin",
+      "drug2": "NSAIDs",
+      "severity": "Major",
+      "effect": "Increased bleeding risk",
+      "mechanism": "NSAIDs inhibit platelet function",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_3",
+      "drug1": "Methotrexate",
+      "drug2": "NSAIDs",
+      "severity": "Major",
+      "effect": "Methotrexate toxicity",
+      "mechanism": "Reduced renal clearance",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_4",
+      "drug1": "MAOIs",
+      "drug2": "SSRIs",
+      "severity": "Contraindicated",
+      "effect": "Serotonin syndrome",
+      "mechanism": "Excessive serotonin",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_5",
+      "drug1": "MAOIs",
+      "drug2": "Tyramine-rich foods",
+      "severity": "Major",
+      "effect": "Hypertensive crisis",
+      "mechanism": "Tyramine accumulation",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_6",
+      "drug1": "Digoxin",
+      "drug2": "Amiodarone",
+      "severity": "Major",
+      "effect": "Digoxin toxicity",
+      "mechanism": "Reduced clearance",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_7",
+      "drug1": "Statins",
+      "drug2": "Fibrates",
+      "severity": "Major",
+      "effect": "Myopathy/rhabdomyolysis",
+      "mechanism": "Additive muscle toxicity",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_8",
+      "drug1": "ACE inhibitors",
+      "drug2": "Potassium supplements",
+      "severity": "Major",
+      "effect": "Hyperkalemia",
+      "mechanism": "Reduced K+ excretion",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_9",
+      "drug1": "Ciprofloxacin",
+      "drug2": "Theophylline",
+      "severity": "Major",
+      "effect": "Theophylline toxicity",
+      "mechanism": "CYP1A2 inhibition",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_10",
+      "drug1": "Clarithromycin",
+      "drug2": "Simvastatin",
+      "severity": "Contraindicated",
+      "effect": "Myopathy risk",
+      "mechanism": "CYP3A4 inhibition",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_11",
+      "drug1": "Fluconazole",
+      "drug2": "Warfarin",
+      "severity": "Major",
+      "effect": "Increased INR",
+      "mechanism": "CYP2C9 inhibition",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_12",
+      "drug1": "Metronidazole",
+      "drug2": "Alcohol",
+      "severity": "Major",
+      "effect": "Disulfiram-like reaction",
+      "mechanism": "Acetaldehyde accumulation",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_13",
+      "drug1": "Grapefruit juice",
+      "drug2": "Felodipine",
+      "severity": "Major",
+      "effect": "Hypotension",
+      "mechanism": "CYP3A4 inhibition",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_14",
+      "drug1": "Antacids",
+      "drug2": "Fluoroquinolones",
+      "severity": "Major",
+      "effect": "Reduced absorption",
+      "mechanism": "Chelation",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_15",
+      "drug1": "Proton pump inhibitors",
+      "drug2": "Clopidogrel",
+      "severity": "Major",
+      "effect": "Reduced antiplatelet effect",
+      "mechanism": "CYP2C19 inhibition",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_16",
+      "drug1": "Lithium",
+      "drug2": "NSAIDs",
+      "severity": "Major",
+      "effect": "Lithium toxicity",
+      "mechanism": "Reduced renal clearance",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_17",
+      "drug1": "Phenytoin",
+      "drug2": "Oral contraceptives",
+      "severity": "Major",
+      "effect": "Contraceptive failure",
+      "mechanism": "CYP induction",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_18",
+      "drug1": "Rifampin",
+      "drug2": "HIV protease inhibitors",
+      "severity": "Contraindicated",
+      "effect": "Reduced HIV drug levels",
+      "mechanism": "CYP3A4 induction",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_19",
+      "drug1": "Aminoglycosides",
+      "drug2": "Loop diuretics",
+      "severity": "Major",
+      "effect": "Ototoxicity",
+      "mechanism": "Additive toxicity",
+      "source": "drug_interactions_db"
+    },
+    {
+      "id": "int_20",
+      "drug1": "QT-prolonging drugs",
+      "drug2": "Other QT-prolonging drugs",
+      "severity": "Major",
+      "effect": "Torsades de pointes",
+      "mechanism": "Additive QT prolongation",
+      "source": "drug_interactions_db"
+    }
+  ],
+  "count": 20,
+  "source": "Drug Interactions Database"
+}

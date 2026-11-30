@@ -1,0 +1,186 @@
+{
+  "bindings": [
+    {
+      "id": "binding_1",
+      "target": "ACE (Angiotensin-converting enzyme)",
+      "ligand": "Captopril",
+      "ki_nM": 1.7,
+      "ic50_nM": 2.3,
+      "mechanism": "Inhibitor",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_2",
+      "target": "ACE",
+      "ligand": "Enalaprilat",
+      "ki_nM": 0.18,
+      "ic50_nM": 0.5,
+      "mechanism": "Inhibitor",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_3",
+      "target": "COX-2",
+      "ligand": "Celecoxib",
+      "ki_nM": null,
+      "ic50_nM": 40,
+      "mechanism": "Selective inhibitor",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_4",
+      "target": "COX-2",
+      "ligand": "Rofecoxib",
+      "ki_nM": null,
+      "ic50_nM": 18,
+      "mechanism": "Selective inhibitor",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_5",
+      "target": "EGFR",
+      "ligand": "Gefitinib",
+      "ki_nM": 1,
+      "ic50_nM": 2.5,
+      "mechanism": "Tyrosine kinase inhibitor",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_6",
+      "target": "EGFR",
+      "ligand": "Erlotinib",
+      "ki_nM": 0.7,
+      "ic50_nM": 2,
+      "mechanism": "Tyrosine kinase inhibitor",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_7",
+      "target": "HER2",
+      "ligand": "Lapatinib",
+      "ki_nM": 3,
+      "ic50_nM": 10,
+      "mechanism": "Dual kinase inhibitor",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_8",
+      "target": "BCR-ABL",
+      "ligand": "Imatinib",
+      "ki_nM": 85,
+      "ic50_nM": 200,
+      "mechanism": "Tyrosine kinase inhibitor",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_9",
+      "target": "BCR-ABL",
+      "ligand": "Dasatinib",
+      "ki_nM": 0.55,
+      "ic50_nM": 0.8,
+      "mechanism": "Tyrosine kinase inhibitor",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_10",
+      "target": "HIV protease",
+      "ligand": "Ritonavir",
+      "ki_nM": 15,
+      "ic50_nM": 25,
+      "mechanism": "Protease inhibitor",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_11",
+      "target": "HIV protease",
+      "ligand": "Lopinavir",
+      "ki_nM": 1.3,
+      "ic50_nM": 17,
+      "mechanism": "Protease inhibitor",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_12",
+      "target": "HIV RT",
+      "ligand": "Efavirenz",
+      "ki_nM": 3,
+      "ic50_nM": 9.2,
+      "mechanism": "NNRTI",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_13",
+      "target": "Dopamine D2",
+      "ligand": "Haloperidol",
+      "ki_nM": 1.2,
+      "ic50_nM": null,
+      "mechanism": "Antagonist",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_14",
+      "target": "Dopamine D2",
+      "ligand": "Risperidone",
+      "ki_nM": 3.3,
+      "ic50_nM": null,
+      "mechanism": "Antagonist",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_15",
+      "target": "Serotonin 5-HT2A",
+      "ligand": "Clozapine",
+      "ki_nM": 4,
+      "ic50_nM": null,
+      "mechanism": "Antagonist",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_16",
+      "target": "GABA-A",
+      "ligand": "Diazepam",
+      "ki_nM": 3,
+      "ic50_nM": null,
+      "mechanism": "Positive modulator",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_17",
+      "target": "Opioid mu",
+      "ligand": "Morphine",
+      "ki_nM": 1.8,
+      "ic50_nM": null,
+      "mechanism": "Agonist",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_18",
+      "target": "Opioid mu",
+      "ligand": "Fentanyl",
+      "ki_nM": 0.39,
+      "ic50_nM": null,
+      "mechanism": "Agonist",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_19",
+      "target": "Cannabinoid CB1",
+      "ligand": "THC",
+      "ki_nM": 41,
+      "ic50_nM": null,
+      "mechanism": "Partial agonist",
+      "source": "bindingdb_sample"
+    },
+    {
+      "id": "binding_20",
+      "target": "Histamine H1",
+      "ligand": "Cetirizine",
+      "ki_nM": 6,
+      "ic50_nM": null,
+      "mechanism": "Antagonist",
+      "source": "bindingdb_sample"
+    }
+  ],
+  "count": 20,
+  "source": "BindingDB Sample"
+}

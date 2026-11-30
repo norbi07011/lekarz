@@ -1,0 +1,572 @@
+{
+  "bindings": [
+    {
+      "id": "binding_1",
+      "ligand": "Morphine",
+      "receptor": "MOR",
+      "ki_nM": 1.8,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_2",
+      "ligand": "Morphine",
+      "receptor": "DOR",
+      "ki_nM": 90,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_3",
+      "ligand": "Morphine",
+      "receptor": "KOR",
+      "ki_nM": 317,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_4",
+      "ligand": "Fentanyl",
+      "receptor": "MOR",
+      "ki_nM": 0.39,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_5",
+      "ligand": "Carfentanil",
+      "receptor": "MOR",
+      "ki_nM": 0.024,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_6",
+      "ligand": "Oxycodone",
+      "receptor": "MOR",
+      "ki_nM": 18,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_7",
+      "ligand": "Hydromorphone",
+      "receptor": "MOR",
+      "ki_nM": 0.36,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_8",
+      "ligand": "Buprenorphine",
+      "receptor": "MOR",
+      "ki_nM": 0.21,
+      "action": "Partial Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_9",
+      "ligand": "Buprenorphine",
+      "receptor": "KOR",
+      "ki_nM": 0.3,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_10",
+      "ligand": "Naloxone",
+      "receptor": "MOR",
+      "ki_nM": 0.26,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_11",
+      "ligand": "Naltrexone",
+      "receptor": "MOR",
+      "ki_nM": 0.26,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_12",
+      "ligand": "Methadone",
+      "receptor": "MOR",
+      "ki_nM": 3.4,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_13",
+      "ligand": "Tramadol",
+      "receptor": "MOR",
+      "ki_nM": 2000,
+      "action": "Weak Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_14",
+      "ligand": "Heroin",
+      "receptor": "MOR",
+      "ki_nM": 1.5,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_15",
+      "ligand": "Codeine",
+      "receptor": "MOR",
+      "ki_nM": 200,
+      "action": "Weak Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_16",
+      "ligand": "U-47700",
+      "receptor": "MOR",
+      "ki_nM": 10.7,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_17",
+      "ligand": "Salvinorin A",
+      "receptor": "KOR",
+      "ki_nM": 1.9,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_18",
+      "ligand": "Pentazocine",
+      "receptor": "KOR",
+      "ki_nM": 7.0,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_19",
+      "ligand": "Diazepam",
+      "receptor": "GABA-A",
+      "ki_nM": 3.0,
+      "action": "PAM",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_20",
+      "ligand": "Alprazolam",
+      "receptor": "GABA-A",
+      "ki_nM": 0.6,
+      "action": "PAM",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_21",
+      "ligand": "Clonazepam",
+      "receptor": "GABA-A",
+      "ki_nM": 0.5,
+      "action": "PAM",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_22",
+      "ligand": "Lorazepam",
+      "receptor": "GABA-A",
+      "ki_nM": 1.4,
+      "action": "PAM",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_23",
+      "ligand": "Midazolam",
+      "receptor": "GABA-A",
+      "ki_nM": 3.1,
+      "action": "PAM",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_24",
+      "ligand": "Triazolam",
+      "receptor": "GABA-A",
+      "ki_nM": 0.3,
+      "action": "PAM",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_25",
+      "ligand": "Flumazenil",
+      "receptor": "GABA-A",
+      "ki_nM": 0.8,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_26",
+      "ligand": "Zolpidem",
+      "receptor": "GABA-A a1",
+      "ki_nM": 20,
+      "action": "PAM",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_27",
+      "ligand": "Phenobarbital",
+      "receptor": "GABA-A",
+      "ki_nM": 100,
+      "action": "PAM",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_28",
+      "ligand": "Etizolam",
+      "receptor": "GABA-A",
+      "ki_nM": 1.5,
+      "action": "PAM",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_29",
+      "ligand": "Clonazolam",
+      "receptor": "GABA-A",
+      "ki_nM": 0.2,
+      "action": "PAM",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_30",
+      "ligand": "Flualprazolam",
+      "receptor": "GABA-A",
+      "ki_nM": 0.4,
+      "action": "PAM",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_31",
+      "ligand": "GHB",
+      "receptor": "GABA-B",
+      "ki_nM": 1000,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_32",
+      "ligand": "Baclofen",
+      "receptor": "GABA-B",
+      "ki_nM": 75,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_33",
+      "ligand": "Phenibut",
+      "receptor": "GABA-B",
+      "ki_nM": 177,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_34",
+      "ligand": "LSD",
+      "receptor": "5-HT2A",
+      "ki_nM": 2.9,
+      "action": "Partial Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_35",
+      "ligand": "Psilocybin",
+      "receptor": "5-HT2A",
+      "ki_nM": 6.0,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_36",
+      "ligand": "DMT",
+      "receptor": "5-HT2A",
+      "ki_nM": 75,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_37",
+      "ligand": "Mescaline",
+      "receptor": "5-HT2A",
+      "ki_nM": 5900,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_38",
+      "ligand": "2C-B",
+      "receptor": "5-HT2A",
+      "ki_nM": 4.9,
+      "action": "Partial Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_39",
+      "ligand": "DOI",
+      "receptor": "5-HT2A",
+      "ki_nM": 0.6,
+      "action": "Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_40",
+      "ligand": "MDMA",
+      "receptor": "SERT",
+      "ki_nM": 238,
+      "action": "Releaser",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_41",
+      "ligand": "Fluoxetine",
+      "receptor": "SERT",
+      "ki_nM": 0.81,
+      "action": "Inhibitor",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_42",
+      "ligand": "Sertraline",
+      "receptor": "SERT",
+      "ki_nM": 0.29,
+      "action": "Inhibitor",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_43",
+      "ligand": "Amphetamine",
+      "receptor": "DAT",
+      "ki_nM": 34,
+      "action": "Releaser",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_44",
+      "ligand": "Methamphetamine",
+      "receptor": "DAT",
+      "ki_nM": 24,
+      "action": "Releaser",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_45",
+      "ligand": "Cocaine",
+      "receptor": "DAT",
+      "ki_nM": 0.23,
+      "action": "Inhibitor",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_46",
+      "ligand": "Methylphenidate",
+      "receptor": "DAT",
+      "ki_nM": 34,
+      "action": "Inhibitor",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_47",
+      "ligand": "Modafinil",
+      "receptor": "DAT",
+      "ki_nM": 4000,
+      "action": "Weak Inhibitor",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_48",
+      "ligand": "Haloperidol",
+      "receptor": "D2",
+      "ki_nM": 0.7,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_49",
+      "ligand": "Risperidone",
+      "receptor": "D2",
+      "ki_nM": 3.3,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_50",
+      "ligand": "Olanzapine",
+      "receptor": "D2",
+      "ki_nM": 31,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_51",
+      "ligand": "Aripiprazole",
+      "receptor": "D2",
+      "ki_nM": 0.45,
+      "action": "Partial Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_52",
+      "ligand": "Clozapine",
+      "receptor": "D2",
+      "ki_nM": 157,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_53",
+      "ligand": "THC",
+      "receptor": "CB1",
+      "ki_nM": 40.7,
+      "action": "Partial Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_54",
+      "ligand": "THC",
+      "receptor": "CB2",
+      "ki_nM": 36.4,
+      "action": "Partial Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_55",
+      "ligand": "CBD",
+      "receptor": "CB1",
+      "ki_nM": 4350,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_56",
+      "ligand": "CBD",
+      "receptor": "CB2",
+      "ki_nM": 2860,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_57",
+      "ligand": "JWH-018",
+      "receptor": "CB1",
+      "ki_nM": 9.0,
+      "action": "Full Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_58",
+      "ligand": "JWH-018",
+      "receptor": "CB2",
+      "ki_nM": 2.9,
+      "action": "Full Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_59",
+      "ligand": "WIN 55212-2",
+      "receptor": "CB1",
+      "ki_nM": 1.89,
+      "action": "Full Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_60",
+      "ligand": "CP 55940",
+      "receptor": "CB1",
+      "ki_nM": 0.58,
+      "action": "Full Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_61",
+      "ligand": "AB-FUBINACA",
+      "receptor": "CB1",
+      "ki_nM": 0.9,
+      "action": "Full Agonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_62",
+      "ligand": "Rimonabant",
+      "receptor": "CB1",
+      "ki_nM": 1.98,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_63",
+      "ligand": "Ketamine",
+      "receptor": "NMDA",
+      "ki_nM": 500,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_64",
+      "ligand": "PCP",
+      "receptor": "NMDA",
+      "ki_nM": 60,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_65",
+      "ligand": "MXE",
+      "receptor": "NMDA",
+      "ki_nM": 259,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_66",
+      "ligand": "Memantine",
+      "receptor": "NMDA",
+      "ki_nM": 500,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_67",
+      "ligand": "DXM",
+      "receptor": "NMDA",
+      "ki_nM": 7253,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_68",
+      "ligand": "Nitrous oxide",
+      "receptor": "NMDA",
+      "ki_nM": 20000,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    },
+    {
+      "id": "binding_69",
+      "ligand": "3-MeO-PCP",
+      "receptor": "NMDA",
+      "ki_nM": 20,
+      "action": "Antagonist",
+      "source": "Literature/PDSP"
+    }
+  ],
+  "count": 69,
+  "source": "Scientific Literature / PDSP Ki Database",
+  "receptors": [
+    "MOR",
+    "DOR",
+    "KOR",
+    "GABA-A",
+    "GABA-B",
+    "5-HT2A",
+    "SERT",
+    "DAT",
+    "D2",
+    "CB1",
+    "CB2",
+    "NMDA"
+  ]
+}

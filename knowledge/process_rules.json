@@ -1,0 +1,269 @@
+{
+  "version": "1.0",
+  "source": "PDF: 6cw-krystalizacja.pdf, MONOGRAFIA_05_2021.pdf",
+  
+  "process_rules": {
+    "dissolution": {
+      "id": "RULE_DISS_001",
+      "stage": "Rozpuszczanie",
+      "rules": [
+        {
+          "condition": "solvent_type == 'organic'",
+          "action": "use_water_bath_only",
+          "reason": "NIGDY nie używać otwartego płomienia z rozpuszczalnikami organicznymi!",
+          "severity": "CRITICAL"
+        },
+        {
+          "condition": "solvent_type == 'aqueous'",
+          "action": "can_use_direct_heat",
+          "reason": "Roztwory wodne można ogrzewać bezpośrednio na siatce azbestowej"
+        },
+        {
+          "condition": "solvent_volatile == true",
+          "action": "use_reflux_condenser",
+          "reason": "Dla lotnych rozpuszczalników użyć chłodnicy zwrotnej"
+        },
+        {
+          "condition": "solution_saturated == false",
+          "action": "add_small_amounts_solvent",
+          "amount": "2-5 ml portions",
+          "reason": "Jeśli substancja się nie rozpuszcza - dodawać rozpuszczalnik małymi porcjami"
+        }
+      ]
+    },
+    
+    "purification": {
+      "id": "RULE_PURIF_001",
+      "stage": "Oczyszczanie",
+      "rules": [
+        {
+          "condition": "solution_colored == true",
+          "action": "add_activated_carbon",
+          "amount": "0.1% masy roztworu",
+          "temperature": "CHŁODNY roztwór",
+          "warning": "NIGDY nie dodawać węgla do gorącego roztworu - silne pienienie!",
+          "severity": "CRITICAL"
+        },
+        {
+          "condition": "solution_cloudy == true",
+          "action": "hot_filter_through_fluted_paper",
+          "reason": "Przesączyć na gorąco przez sączek karbowany"
+        },
+        {
+          "condition": "filtering_hot_solution == true",
+          "action": "filter_quickly",
+          "reason": "Gorące roztwory sączyć szybko - mogą zacząć krystalizować w lejku!"
+        }
+      ]
+    },
+    
+    "crystallization": {
+      "id": "RULE_CRYST_001",
+      "stage": "Krystalizacja",
+      "rules": [
+        {
+          "condition": "target == 'large_crystals'",
+          "action": "cool_slowly",
+          "reason": "Wolne chłodzenie = duże, czyste kryształy"
+        },
+        {
+          "condition": "target == 'small_crystals'",
+          "action": "cool_quickly_with_stirring",
+          "reason": "Szybkie chłodzenie z mieszaniem = drobne kryształy"
+        },
+        {
+          "condition": "crystallization_not_starting == true",
+          "action_sequence": [
+            "scratch_glass_wall_with_rod",
+            "add_seed_crystal",
+            "evaporate_some_solvent",
+            "cool_deeper_ice_salt_bath",
+            "add_poor_solvent",
+            "leave_longer_in_fridge"
+          ]
+        },
+        {
+          "condition": "substance_oiling_out == true",
+          "action": "add_less_polar_solvent",
+          "alternative": "vigorous_stirring_while_cooling",
+          "reason": "Olej zamiast kryształów - zmienić rozpuszczalnik lub energicznie mieszać"
+        }
+      ]
+    },
+    
+    "filtration": {
+      "id": "RULE_FILT_001",
+      "stage": "Sączenie",
+      "rules": [
+        {
+          "condition": "solubility_low == true",
+          "action": "filter_immediately",
+          "reason": "Substancje trudno rozpuszczalne - odsączać natychmiast"
+        },
+        {
+          "condition": "solubility_high == true",
+          "action": "wait_12_24_hours",
+          "reason": "Substancje łatwo rozpuszczalne - odczekać dla maksymalnego uzysku"
+        },
+        {
+          "condition": "before_filtration",
+          "action": "ensure_solution_cold",
+          "reason": "Roztwór przed sączeniem musi być chłodniejszy od temp. pokojowej"
+        }
+      ]
+    },
+    
+    "washing": {
+      "id": "RULE_WASH_001",
+      "stage": "Przemywanie",
+      "rules": [
+        {
+          "condition": "optimal_wash",
+          "action": "use_saturated_solution_of_pure_substance",
+          "reason": "Najlepiej nasycony roztwór czystej substancji - nie rozpuszcza produktu"
+        },
+        {
+          "condition": "practical_wash",
+          "action": "use_cold_pure_solvent",
+          "amount": "small_volume",
+          "repetitions": 2,
+          "reason": "Dwukrotne przemywanie małą ilością zimnego rozpuszczalnika"
+        }
+      ]
+    },
+    
+    "drying": {
+      "id": "RULE_DRY_001",
+      "stage": "Suszenie",
+      "rules": [
+        {
+          "condition": "solvent_volatile == true",
+          "action": "air_suction_through_crystals",
+          "reason": "Dla lotnych rozpuszczalników - przepuszczać powietrze przez warstwę kryształów"
+        },
+        {
+          "condition": "substance_moisture_resistant == true",
+          "action": "dry_in_air_or_oven",
+          "warning": "Temperatura suszarki musi być NIŻSZA od temp. topnienia!",
+          "severity": "HIGH"
+        },
+        {
+          "condition": "substance_moisture_sensitive == true",
+          "action": "dry_in_desiccator",
+          "drying_agents": {
+            "general": ["CaCl2 bezwodny", "żel krzemionkowy"],
+            "basic_substances": ["CaO", "KOH"],
+            "acidic_substances": ["H2SO4", "P2O5"]
+          }
+        }
+      ]
+    }
+  },
+  
+  "temperature_rules": {
+    "dissolution": {
+      "target": "boiling_point_of_solvent",
+      "tolerance": "-5°C to boiling",
+      "reason": "Maksymalna rozpuszczalność przy temp. wrzenia"
+    },
+    "hot_filtration": {
+      "target": "near_boiling",
+      "reason": "Substancja musi pozostać rozpuszczona"
+    },
+    "crystallization_start": {
+      "target": "slow_cooling_to_room_temp",
+      "reason": "Wolne chłodzenie dla ładnych kryształów"
+    },
+    "crystallization_complete": {
+      "target": "ice_bath_0_to_5_C",
+      "reason": "Minimalna rozpuszczalność = maksymalny uzysk"
+    },
+    "drying_oven": {
+      "target": "below_melting_point",
+      "safety_margin": "10-20°C below",
+      "reason": "Substancja nie może się stopić!"
+    }
+  },
+  
+  "quantity_rules": {
+    "solvent_amount": {
+      "initial": "calculate_for_saturation_at_boiling",
+      "formula": "V = masa_substancji / rozpuszczalność_na_gorąco",
+      "margin": "add_10%_excess_for_safety"
+    },
+    "activated_carbon": {
+      "amount": "0.1% of solution mass",
+      "max": "1-2% for heavily colored solutions"
+    },
+    "seed_crystal": {
+      "amount": "tiny_amount",
+      "description": "Kilka małych kryształów"
+    },
+    "washing_solvent": {
+      "per_wash": "just_enough_to_cover_crystals",
+      "repetitions": 2
+    }
+  },
+  
+  "quality_decision_rules": {
+    "purity_check": {
+      "method": "melting_point",
+      "interpretation": {
+        "sharp_melting_1C": "PASS - substancja czysta",
+        "broad_melting_2C_plus": "FAIL - wymaga rekrystalizacji",
+        "lower_than_literature": "FAIL - zanieczyszczona, wymaga oczyszczenia"
+      }
+    },
+    "color_check": {
+      "white": "PASS",
+      "off_white": "ACCEPTABLE - może wymagać dodatkowej krystalizacji",
+      "yellow": "FAIL - dodać węgiel aktywny, rekrystalizować",
+      "brown": "FAIL - zbyt wysoka temperatura, powtórzyć proces ostrożniej"
+    },
+    "yield_assessment": {
+      "above_80%": "EXCELLENT",
+      "60_80%": "GOOD",
+      "40_60%": "ACCEPTABLE",
+      "below_40%": "POOR - sprawdzić procedurę, zoptymalizować"
+    }
+  },
+  
+  "if_then_rules_for_ai": [
+    {
+      "id": "AI_RULE_001",
+      "if": "user_asks_about_crystallization_temperature",
+      "then": "explain_hot_dissolution_cold_crystallization_principle",
+      "response_must_include": ["temperatura wrzenia rozpuszczalnika", "rozpuszczalność na gorąco vs zimno", "kąpiel lodowa"]
+    },
+    {
+      "id": "AI_RULE_002",
+      "if": "user_has_colored_solution",
+      "then": "recommend_activated_carbon_treatment",
+      "warnings": ["Dodać do CHŁODNEGO roztworu!", "0.1% masy roztworu"]
+    },
+    {
+      "id": "AI_RULE_003",
+      "if": "crystallization_not_occurring",
+      "then": "provide_troubleshooting_sequence",
+      "sequence": ["potrzeć bagietką", "szczepienie", "odparowanie", "głębsze chłodzenie", "zmiana rozpuszczalnika"]
+    },
+    {
+      "id": "AI_RULE_004",
+      "if": "user_asks_about_solvent_selection",
+      "then": "apply_similia_similibus_principle",
+      "steps": ["określ polarność substancji", "dopasuj polarność rozpuszczalnika", "sprawdź rozpuszczalność gorąco/zimno"]
+    },
+    {
+      "id": "AI_RULE_005",
+      "if": "low_yield_reported",
+      "then": "analyze_possible_causes",
+      "checklist": ["za dużo rozpuszczalnika?", "za ciepły roztwór przy sączeniu?", "straty przy przemywaniu?"]
+    },
+    {
+      "id": "AI_RULE_006",
+      "if": "organic_solvent_used",
+      "then": "enforce_safety_rules",
+      "mandatory_warnings": ["tylko łaźnia wodna!", "NIGDY otwarty płomień!", "wentylacja!"]
+    }
+  ]
+}

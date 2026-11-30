@@ -1,0 +1,997 @@
+{
+  "compounds": [
+    {
+      "id": "pubchem_5288826",
+      "cid": 5288826,
+      "name": "morphine",
+      "iupacName": "(4R,4aR,7S,7aR,12bS)-3-methyl-2,4,4a,7,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinoline-7,9-diol",
+      "formula": "C17H19NO3",
+      "molecularWeight": "285.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284371",
+      "cid": 5284371,
+      "name": "codeine",
+      "iupacName": "(4R,4aR,7S,7aR,12bS)-9-methoxy-3-methyl-2,4,4a,7,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinolin-7-ol",
+      "formula": "C18H21NO3",
+      "molecularWeight": "299.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284603",
+      "cid": 5284603,
+      "name": "oxycodone",
+      "iupacName": "(4R,4aS,7aR,12bS)-4a-hydroxy-9-methoxy-3-methyl-2,4,5,6,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinolin-7-one",
+      "formula": "C18H21NO4",
+      "molecularWeight": "315.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284569",
+      "cid": 5284569,
+      "name": "hydrocodone",
+      "iupacName": "(4R,4aR,7aR,12bS)-9-methoxy-3-methyl-1,2,4,4a,5,6,7a,13-octahydro-4,12-methanobenzofuro[3,2-e]isoquinolin-7-one",
+      "formula": "C18H21NO3",
+      "molecularWeight": "299.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3345",
+      "cid": 3345,
+      "name": "fentanyl",
+      "iupacName": "N-phenyl-N-[1-(2-phenylethyl)piperidin-4-yl]propanamide",
+      "formula": "C22H28N2O",
+      "molecularWeight": "336.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4095",
+      "cid": 4095,
+      "name": "methadone",
+      "iupacName": "6-(dimethylamino)-4,4-diphenylheptan-3-one",
+      "formula": "C21H27NO",
+      "molecularWeight": "309.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_644073",
+      "cid": 644073,
+      "name": "buprenorphine",
+      "iupacName": "(1S,2S,6R,14R,15R,16R)-5-(cyclopropylmethyl)-16-[(2S)-2-hydroxy-3,3-dimethylbutan-2-yl]-15-methoxy-13-oxa-5-azahexacyclo[13.2.2.12,8.01,6.02,14.012,20]icosa-8(20),9,11-trien-11-ol",
+      "formula": "C29H41NO4",
+      "molecularWeight": "467.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_33741",
+      "cid": 33741,
+      "name": "tramadol",
+      "iupacName": "cis-(1R,2R)-2-[(dimethylamino)methyl]-1-(3-methoxyphenyl)cyclohexan-1-ol",
+      "formula": "C16H25NO2",
+      "molecularWeight": "263.37",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4058",
+      "cid": 4058,
+      "name": "meperidine",
+      "iupacName": "ethyl 1-methyl-4-phenylpiperidine-4-carboxylate",
+      "formula": "C15H21NO2",
+      "molecularWeight": "247.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284570",
+      "cid": 5284570,
+      "name": "hydromorphone",
+      "iupacName": "(4R,4aR,7aR,12bS)-9-hydroxy-3-methyl-1,2,4,4a,5,6,7a,13-octahydro-4,12-methanobenzofuro[3,2-e]isoquinolin-7-one",
+      "formula": "C17H19NO3",
+      "molecularWeight": "285.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284604",
+      "cid": 5284604,
+      "name": "oxymorphone",
+      "iupacName": "(4R,4aS,7aR,12bS)-4a,9-dihydroxy-3-methyl-2,4,5,6,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinolin-7-one",
+      "formula": "C17H19NO4",
+      "molecularWeight": "301.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9838022",
+      "cid": 9838022,
+      "name": "tapentadol",
+      "iupacName": "3-[(2R,3R)-1-(dimethylamino)-2-methylpentan-3-yl]phenol",
+      "formula": "C14H23NO",
+      "molecularWeight": "221.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_41693",
+      "cid": 41693,
+      "name": "sufentanil",
+      "iupacName": "N-[4-(methoxymethyl)-1-(2-thiophen-2-ylethyl)piperidin-4-yl]-N-phenylpropanamide",
+      "formula": "C22H30N2O2S",
+      "molecularWeight": "386.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_51263",
+      "cid": 51263,
+      "name": "alfentanil",
+      "iupacName": "N-[1-[2-(4-ethyl-5-oxotetrazol-1-yl)ethyl]-4-(methoxymethyl)piperidin-4-yl]-N-phenylpropanamide",
+      "formula": "C21H32N6O3",
+      "molecularWeight": "416.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_60815",
+      "cid": 60815,
+      "name": "remifentanil",
+      "iupacName": "methyl 1-(3-methoxy-3-oxopropyl)-4-(N-propanoylanilino)piperidine-4-carboxylate",
+      "formula": "C20H28N2O5",
+      "molecularWeight": "376.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284596",
+      "cid": 5284596,
+      "name": "naloxone",
+      "iupacName": "(4R,4aS,7aR,12bS)-4a,9-dihydroxy-3-prop-2-enyl-2,4,5,6,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinolin-7-one",
+      "formula": "C19H21NO4",
+      "molecularWeight": "327.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5360515",
+      "cid": 5360515,
+      "name": "naltrexone",
+      "iupacName": "(4R,4aS,7aR,12bS)-3-(cyclopropylmethyl)-4a,9-dihydroxy-2,4,5,6,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinolin-7-one",
+      "formula": "C20H23NO4",
+      "molecularWeight": "341.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3016",
+      "cid": 3016,
+      "name": "diazepam",
+      "iupacName": "7-chloro-1-methyl-5-phenyl-3H-1,4-benzodiazepin-2-one",
+      "formula": "C16H13ClN2O",
+      "molecularWeight": "284.74",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2118",
+      "cid": 2118,
+      "name": "alprazolam",
+      "iupacName": "8-chloro-1-methyl-6-phenyl-4H-[1,2,4]triazolo[4,3-a][1,4]benzodiazepine",
+      "formula": "C17H13ClN4",
+      "molecularWeight": "308.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3958",
+      "cid": 3958,
+      "name": "lorazepam",
+      "iupacName": "7-chloro-5-(2-chlorophenyl)-3-hydroxy-1,3-dihydro-1,4-benzodiazepin-2-one",
+      "formula": "C15H10Cl2N2O2",
+      "molecularWeight": "321.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2802",
+      "cid": 2802,
+      "name": "clonazepam",
+      "iupacName": "5-(2-chlorophenyl)-7-nitro-1,3-dihydro-1,4-benzodiazepin-2-one",
+      "formula": "C15H10ClN3O3",
+      "molecularWeight": "315.71",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5391",
+      "cid": 5391,
+      "name": "temazepam",
+      "iupacName": "7-chloro-3-hydroxy-1-methyl-5-phenyl-3H-1,4-benzodiazepin-2-one",
+      "formula": "C16H13ClN2O2",
+      "molecularWeight": "300.74",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4192",
+      "cid": 4192,
+      "name": "midazolam",
+      "iupacName": "8-chloro-6-(2-fluorophenyl)-1-methyl-4H-imidazo[1,5-a][1,4]benzodiazepine",
+      "formula": "C18H13ClFN3",
+      "molecularWeight": "325.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5556",
+      "cid": 5556,
+      "name": "triazolam",
+      "iupacName": "8-chloro-6-(2-chlorophenyl)-1-methyl-4H-[1,2,4]triazolo[4,3-a][1,4]benzodiazepine",
+      "formula": "C17H12Cl2N4",
+      "molecularWeight": "343.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4616",
+      "cid": 4616,
+      "name": "oxazepam",
+      "iupacName": "7-chloro-3-hydroxy-5-phenyl-1,3-dihydro-1,4-benzodiazepin-2-one",
+      "formula": "C15H11ClN2O2",
+      "molecularWeight": "286.71",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2712",
+      "cid": 2712,
+      "name": "chlordiazepoxide",
+      "iupacName": "7-chloro-4-hydroxy-N-methyl-5-phenyl-3H-1,4-benzodiazepin-2-imine",
+      "formula": "C16H14ClN3O",
+      "molecularWeight": "299.75",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3393",
+      "cid": 3393,
+      "name": "flurazepam",
+      "iupacName": "7-chloro-1-[2-(diethylamino)ethyl]-5-(2-fluorophenyl)-3H-1,4-benzodiazepin-2-one",
+      "formula": "C21H23ClFN3O",
+      "molecularWeight": "387.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4506",
+      "cid": 4506,
+      "name": "nitrazepam",
+      "iupacName": "7-nitro-5-phenyl-1,3-dihydro-1,4-benzodiazepin-2-one",
+      "formula": "C15H11N3O3",
+      "molecularWeight": "281.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2441",
+      "cid": 2441,
+      "name": "bromazepam",
+      "iupacName": "7-bromo-5-pyridin-2-yl-1,3-dihydro-1,4-benzodiazepin-2-one",
+      "formula": "C14H10BrN3O",
+      "molecularWeight": "316.15",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2809",
+      "cid": 2809,
+      "name": "clorazepate",
+      "iupacName": "7-chloro-2-oxo-5-phenyl-1,3-dihydro-1,4-benzodiazepine-3-carboxylic acid",
+      "formula": "C16H11ClN2O3",
+      "molecularWeight": "314.72",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3261",
+      "cid": 3261,
+      "name": "estazolam",
+      "iupacName": "8-chloro-6-phenyl-4H-[1,2,4]triazolo[4,3-a][1,4]benzodiazepine",
+      "formula": "C16H11ClN4",
+      "molecularWeight": "294.74",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3380",
+      "cid": 3380,
+      "name": "flunitrazepam",
+      "iupacName": "5-(2-fluorophenyl)-1-methyl-7-nitro-3H-1,4-benzodiazepin-2-one",
+      "formula": "C16H12FN3O3",
+      "molecularWeight": "313.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2789",
+      "cid": 2789,
+      "name": "clobazam",
+      "iupacName": "7-chloro-1-methyl-5-phenyl-1,5-benzodiazepine-2,4-dione",
+      "formula": "C16H13ClN2O2",
+      "molecularWeight": "300.74",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4763",
+      "cid": 4763,
+      "name": "phenobarbital",
+      "iupacName": "5-ethyl-5-phenyl-1,3-diazinane-2,4,6-trione",
+      "formula": "C12H12N2O3",
+      "molecularWeight": "232.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4737",
+      "cid": 4737,
+      "name": "pentobarbital",
+      "iupacName": "5-ethyl-5-pentan-2-yl-1,3-diazinane-2,4,6-trione",
+      "formula": "C11H18N2O3",
+      "molecularWeight": "226.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5193",
+      "cid": 5193,
+      "name": "secobarbital",
+      "iupacName": "5-pentan-2-yl-5-prop-2-enyl-1,3-diazinane-2,4,6-trione",
+      "formula": "C12H18N2O3",
+      "molecularWeight": "238.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2164",
+      "cid": 2164,
+      "name": "amobarbital",
+      "iupacName": "5-ethyl-5-(3-methylbutyl)-1,3-diazinane-2,4,6-trione",
+      "formula": "C11H18N2O3",
+      "molecularWeight": "226.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2481",
+      "cid": 2481,
+      "name": "butalbital",
+      "iupacName": "5-(2-methylpropyl)-5-prop-2-enyl-1,3-diazinane-2,4,6-trione",
+      "formula": "C11H16N2O3",
+      "molecularWeight": "224.26",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3007",
+      "cid": 3007,
+      "name": "amphetamine",
+      "iupacName": "1-phenylpropan-2-amine",
+      "formula": "C9H13N",
+      "molecularWeight": "135.21",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10836",
+      "cid": 10836,
+      "name": "methamphetamine",
+      "iupacName": "(2S)-N-methyl-1-phenylpropan-2-amine",
+      "formula": "C10H15N",
+      "molecularWeight": "149.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4158",
+      "cid": 4158,
+      "name": "methylphenidate",
+      "iupacName": "methyl 2-phenyl-2-piperidin-2-ylacetate",
+      "formula": "C14H19NO2",
+      "molecularWeight": "233.31",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4236",
+      "cid": 4236,
+      "name": "modafinil",
+      "iupacName": "2-benzhydrylsulfinylacetamide",
+      "formula": "C15H15NO2S",
+      "molecularWeight": "273.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9690109",
+      "cid": 9690109,
+      "name": "armodafinil",
+      "iupacName": "2-[(R)-benzhydrylsulfinyl]acetamide",
+      "formula": "C15H15NO2S",
+      "molecularWeight": "273.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11597698",
+      "cid": 11597698,
+      "name": "lisdexamfetamine",
+      "iupacName": "(2S)-2,6-diamino-N-[(2S)-1-phenylpropan-2-yl]hexanamide",
+      "formula": "C15H25N3O",
+      "molecularWeight": "263.38",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5826",
+      "cid": 5826,
+      "name": "dextroamphetamine",
+      "iupacName": "(2S)-1-phenylpropan-2-amine",
+      "formula": "C9H13N",
+      "molecularWeight": "135.21",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4771",
+      "cid": 4771,
+      "name": "phentermine",
+      "iupacName": "2-methyl-1-phenylpropan-2-amine",
+      "formula": "C10H15N",
+      "molecularWeight": "149.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_54841",
+      "cid": 54841,
+      "name": "atomoxetine",
+      "iupacName": "(3R)-N-methyl-3-(2-methylphenoxy)-3-phenylpropan-1-amine",
+      "formula": "C17H21NO",
+      "molecularWeight": "255.35",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3386",
+      "cid": 3386,
+      "name": "fluoxetine",
+      "iupacName": "N-methyl-3-phenyl-3-[4-(trifluoromethyl)phenoxy]propan-1-amine",
+      "formula": "C17H18F3NO",
+      "molecularWeight": "309.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_68617",
+      "cid": 68617,
+      "name": "sertraline",
+      "iupacName": "(1S,4S)-4-(3,4-dichlorophenyl)-N-methyl-1,2,3,4-tetrahydronaphthalen-1-amine",
+      "formula": "C17H17Cl2N",
+      "molecularWeight": "306.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_43815",
+      "cid": 43815,
+      "name": "paroxetine",
+      "iupacName": "(3S,4R)-3-(1,3-benzodioxol-5-yloxymethyl)-4-(4-fluorophenyl)piperidine",
+      "formula": "C19H20FNO3",
+      "molecularWeight": "329.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2771",
+      "cid": 2771,
+      "name": "citalopram",
+      "iupacName": "1-[3-(dimethylamino)propyl]-1-(4-fluorophenyl)-3H-2-benzofuran-5-carbonitrile",
+      "formula": "C20H21FN2O",
+      "molecularWeight": "324.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_146570",
+      "cid": 146570,
+      "name": "escitalopram",
+      "iupacName": "(1S)-1-[3-(dimethylamino)propyl]-1-(4-fluorophenyl)-3H-2-benzofuran-5-carbonitrile",
+      "formula": "C20H21FN2O",
+      "molecularWeight": "324.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5656",
+      "cid": 5656,
+      "name": "venlafaxine",
+      "iupacName": "1-[2-(dimethylamino)-1-(4-methoxyphenyl)ethyl]cyclohexan-1-ol",
+      "formula": "C17H27NO2",
+      "molecularWeight": "277.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_60835",
+      "cid": 60835,
+      "name": "duloxetine",
+      "iupacName": "(3S)-N-methyl-3-naphthalen-1-yloxy-3-thiophen-2-ylpropan-1-amine",
+      "formula": "C18H19NOS",
+      "molecularWeight": "297.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_444",
+      "cid": 444,
+      "name": "bupropion",
+      "iupacName": "2-(tert-butylamino)-1-(3-chlorophenyl)propan-1-one",
+      "formula": "C13H18ClNO",
+      "molecularWeight": "239.74",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4205",
+      "cid": 4205,
+      "name": "mirtazapine",
+      "iupacName": "5-methyl-2,5,19-triazatetracyclo[13.4.0.02,7.08,13]nonadeca-1(15),8,10,12,16,18-hexaene",
+      "formula": "C17H19N3",
+      "molecularWeight": "265.35",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5533",
+      "cid": 5533,
+      "name": "trazodone",
+      "iupacName": "2-[3-[4-(3-chlorophenyl)piperazin-1-yl]propyl]-[1,2,4]triazolo[4,3-a]pyridin-3-one",
+      "formula": "C19H22ClN5O",
+      "molecularWeight": "371.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2160",
+      "cid": 2160,
+      "name": "amitriptyline",
+      "iupacName": "N,N-dimethyl-3-(2-tricyclo[9.4.0.03,8]pentadeca-1(15),3,5,7,11,13-hexaenylidene)propan-1-amine",
+      "formula": "C20H23N",
+      "molecularWeight": "277.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4543",
+      "cid": 4543,
+      "name": "nortriptyline",
+      "iupacName": "N-methyl-3-(2-tricyclo[9.4.0.03,8]pentadeca-1(15),3,5,7,11,13-hexaenylidene)propan-1-amine",
+      "formula": "C19H21N",
+      "molecularWeight": "263.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3696",
+      "cid": 3696,
+      "name": "imipramine",
+      "iupacName": "3-(5,6-dihydrobenzo[b][1]benzazepin-11-yl)-N,N-dimethylpropan-1-amine",
+      "formula": "C19H24N2",
+      "molecularWeight": "280.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2995",
+      "cid": 2995,
+      "name": "desipramine",
+      "iupacName": "3-(5,6-dihydrobenzo[b][1]benzazepin-11-yl)-N-methylpropan-1-amine",
+      "formula": "C18H22N2",
+      "molecularWeight": "266.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2801",
+      "cid": 2801,
+      "name": "clomipramine",
+      "iupacName": "3-(2-chloro-5,6-dihydrobenzo[b][1]benzazepin-11-yl)-N,N-dimethylpropan-1-amine",
+      "formula": "C19H23ClN2",
+      "molecularWeight": "314.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3675",
+      "cid": 3675,
+      "name": "phenelzine",
+      "iupacName": "2-phenylethylhydrazine",
+      "formula": "C8H12N2",
+      "molecularWeight": "136.19",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5530",
+      "cid": 5530,
+      "name": "tranylcypromine",
+      "iupacName": "2-phenylcyclopropan-1-amine",
+      "formula": "C9H11N",
+      "molecularWeight": "133.19",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_26757",
+      "cid": 26757,
+      "name": "selegiline",
+      "iupacName": "(2R)-N-methyl-1-phenyl-N-prop-2-ynylpropan-2-amine",
+      "formula": "C13H17N",
+      "molecularWeight": "187.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4235",
+      "cid": 4235,
+      "name": "moclobemide",
+      "iupacName": "4-chloro-N-(2-morpholin-4-ylethyl)benzamide",
+      "formula": "C13H17ClN2O2",
+      "molecularWeight": "268.74",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3559",
+      "cid": 3559,
+      "name": "haloperidol",
+      "iupacName": "4-[4-(4-chlorophenyl)-4-hydroxypiperidin-1-yl]-1-(4-fluorophenyl)butan-1-one",
+      "formula": "C21H23ClFNO2",
+      "molecularWeight": "375.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2726",
+      "cid": 2726,
+      "name": "chlorpromazine",
+      "iupacName": "3-(2-chlorophenothiazin-10-yl)-N,N-dimethylpropan-1-amine",
+      "formula": "C17H19ClN2S",
+      "molecularWeight": "318.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5073",
+      "cid": 5073,
+      "name": "risperidone",
+      "iupacName": "3-[2-[4-(6-fluoro-1,2-benzoxazol-3-yl)piperidin-1-yl]ethyl]-2-methyl-6,7,8,9-tetrahydropyrido[1,2-a]pyrimidin-4-one",
+      "formula": "C23H27FN4O2",
+      "molecularWeight": "410.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_135398745",
+      "cid": 135398745,
+      "name": "olanzapine",
+      "iupacName": "2-methyl-4-(4-methylpiperazin-1-yl)-10H-thieno[2,3-b][1,5]benzodiazepine",
+      "formula": "C17H20N4S",
+      "molecularWeight": "312.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5002",
+      "cid": 5002,
+      "name": "quetiapine",
+      "iupacName": "2-[2-(4-benzo[b][1,4]benzothiazepin-6-ylpiperazin-1-yl)ethoxy]ethanol",
+      "formula": "C21H25N3O2S",
+      "molecularWeight": "383.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_60795",
+      "cid": 60795,
+      "name": "aripiprazole",
+      "iupacName": "7-[4-[4-(2,3-dichlorophenyl)piperazin-1-yl]butoxy]-3,4-dihydro-1H-quinolin-2-one",
+      "formula": "C23H27Cl2N3O2",
+      "molecularWeight": "448.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_60854",
+      "cid": 60854,
+      "name": "ziprasidone",
+      "iupacName": "5-[2-[4-(1,2-benzothiazol-3-yl)piperazin-1-yl]ethyl]-6-chloro-1,3-dihydroindol-2-one",
+      "formula": "C21H21ClN4OS",
+      "molecularWeight": "412.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_135398737",
+      "cid": 135398737,
+      "name": "clozapine",
+      "iupacName": "3-chloro-6-(4-methylpiperazin-1-yl)-11H-benzo[b][1,4]benzodiazepine",
+      "formula": "C18H19ClN4",
+      "molecularWeight": "326.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_115237",
+      "cid": 115237,
+      "name": "paliperidone",
+      "iupacName": "3-[2-[4-(6-fluoro-1,2-benzoxazol-3-yl)piperidin-1-yl]ethyl]-9-hydroxy-2-methyl-6,7,8,9-tetrahydropyrido[1,2-a]pyrimidin-4-one",
+      "formula": "C23H27FN4O3",
+      "molecularWeight": "426.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_163091",
+      "cid": 163091,
+      "name": "asenapine",
+      "iupacName": "(2S,6S)-9-chloro-4-methyl-13-oxa-4-azatetracyclo[12.4.0.02,6.07,12]octadeca-1(18),7(12),8,10,14,16-hexaene",
+      "formula": "C17H16ClNO",
+      "molecularWeight": "285.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3519",
+      "cid": 3519,
+      "name": "guanfacine",
+      "iupacName": "N-(diaminomethylidene)-2-(2,6-dichlorophenyl)acetamide",
+      "formula": "C9H9Cl2N3O",
+      "molecularWeight": "246.09",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2803",
+      "cid": 2803,
+      "name": "clonidine",
+      "iupacName": "N-(2,6-dichlorophenyl)-4,5-dihydro-1H-imidazol-2-amine",
+      "formula": "C9H9Cl2N3",
+      "molecularWeight": "230.09",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2477",
+      "cid": 2477,
+      "name": "buspirone",
+      "iupacName": "8-[4-(4-pyrimidin-2-ylpiperazin-1-yl)butyl]-8-azaspiro[4.5]decane-7,9-dione",
+      "formula": "C21H31N5O2",
+      "molecularWeight": "385.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3658",
+      "cid": 3658,
+      "name": "hydroxyzine",
+      "iupacName": "2-[2-[4-[(4-chlorophenyl)-phenylmethyl]piperazin-1-yl]ethoxy]ethanol",
+      "formula": "C21H27ClN2O2",
+      "molecularWeight": "374.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3446",
+      "cid": 3446,
+      "name": "gabapentin",
+      "iupacName": "2-[1-(aminomethyl)cyclohexyl]acetic acid",
+      "formula": "C9H17NO2",
+      "molecularWeight": "171.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5486971",
+      "cid": 5486971,
+      "name": "pregabalin",
+      "iupacName": "(3S)-3-(aminomethyl)-5-methylhexanoic acid",
+      "formula": "C8H17NO2",
+      "molecularWeight": "159.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3821",
+      "cid": 3821,
+      "name": "ketamine",
+      "iupacName": "2-(2-chlorophenyl)-2-(methylamino)cyclohexan-1-one",
+      "formula": "C13H16ClNO",
+      "molecularWeight": "237.72",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6468",
+      "cid": 6468,
+      "name": "phencyclidine",
+      "iupacName": "1-(1-phenylcyclohexyl)piperidine",
+      "formula": "C17H25N",
+      "molecularWeight": "243.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10624",
+      "cid": 10624,
+      "name": "psilocybin",
+      "iupacName": "[3-[2-(dimethylamino)ethyl]-1H-indol-4-yl] dihydrogen phosphate",
+      "formula": "C12H17N2O4P",
+      "molecularWeight": "284.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4076",
+      "cid": 4076,
+      "name": "mescaline",
+      "iupacName": "2-(3,4,5-trimethoxyphenyl)ethanamine",
+      "formula": "C11H17NO3",
+      "molecularWeight": "211.26",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16078",
+      "cid": 16078,
+      "name": "dronabinol",
+      "iupacName": "(6aR,10aR)-6,6,9-trimethyl-3-pentyl-6a,7,8,10a-tetrahydrobenzo[c]chromen-1-ol",
+      "formula": "C21H30O2",
+      "molecularWeight": "314.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284592",
+      "cid": 5284592,
+      "name": "nabilone",
+      "iupacName": "(6aR,10aR)-1-hydroxy-6,6-dimethyl-3-(2-methyloctan-2-yl)-7,8,10,10a-tetrahydro-6aH-benzo[c]chromen-9-one",
+      "formula": "C24H36O3",
+      "molecularWeight": "372.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_644019",
+      "cid": 644019,
+      "name": "cannabidiol",
+      "iupacName": "2-[(1R,6R)-3-methyl-6-prop-1-en-2-ylcyclohex-2-en-1-yl]-5-pentylbenzene-1,3-diol",
+      "formula": "C21H30O2",
+      "molecularWeight": "314.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5732",
+      "cid": 5732,
+      "name": "zolpidem",
+      "iupacName": "N,N-dimethyl-2-[6-methyl-2-(4-methylphenyl)imidazo[1,2-a]pyridin-3-yl]acetamide",
+      "formula": "C19H21N3O",
+      "molecularWeight": "307.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5719",
+      "cid": 5719,
+      "name": "zaleplon",
+      "iupacName": "N-[3-(3-cyanopyrazolo[1,5-a]pyrimidin-7-yl)phenyl]-N-ethylacetamide",
+      "formula": "C17H15N5O",
+      "molecularWeight": "305.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_969472",
+      "cid": 969472,
+      "name": "eszopiclone",
+      "iupacName": "[(7S)-6-(5-chloro-2-pyridinyl)-5-oxo-7H-pyrrolo[3,4-b]pyrazin-7-yl] 4-methylpiperazine-1-carboxylate",
+      "formula": "C17H17ClN6O3",
+      "molecularWeight": "388.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_208902",
+      "cid": 208902,
+      "name": "ramelteon",
+      "iupacName": "N-[2-[(8S)-2,6,7,8-tetrahydro-1H-cyclopenta[e][1]benzofuran-8-yl]ethyl]propanamide",
+      "formula": "C16H21NO2",
+      "molecularWeight": "259.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_24965990",
+      "cid": 24965990,
+      "name": "suvorexant",
+      "iupacName": "[(7R)-4-(5-chloro-1,3-benzoxazol-2-yl)-7-methyl-1,4-diazepan-1-yl]-[5-methyl-2-(triazol-2-yl)phenyl]methanone",
+      "formula": "C23H23ClN6O2",
+      "molecularWeight": "450.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2284",
+      "cid": 2284,
+      "name": "baclofen",
+      "iupacName": "4-amino-3-(4-chlorophenyl)butanoic acid",
+      "formula": "C10H12ClNO2",
+      "molecularWeight": "213.66",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2576",
+      "cid": 2576,
+      "name": "carisoprodol",
+      "iupacName": "[2-(carbamoyloxymethyl)-2-methylpentyl] N-propan-2-ylcarbamate",
+      "formula": "C12H24N2O4",
+      "molecularWeight": "260.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2895",
+      "cid": 2895,
+      "name": "cyclobenzaprine",
+      "iupacName": "N,N-dimethyl-3-(2-tricyclo[9.4.0.03,8]pentadeca-1(15),3,5,7,9,11,13-heptaenylidene)propan-1-amine",
+      "formula": "C20H21N",
+      "molecularWeight": "275.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5487",
+      "cid": 5487,
+      "name": "tizanidine",
+      "iupacName": "5-chloro-N-(4,5-dihydro-1H-imidazol-2-yl)-2,1,3-benzothiadiazol-4-amine",
+      "formula": "C9H8ClN5S",
+      "molecularWeight": "253.71",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6914273",
+      "cid": 6914273,
+      "name": "dantrolene",
+      "iupacName": "1-[(E)-[5-(4-nitrophenyl)furan-2-yl]methylideneamino]imidazolidine-2,4-dione",
+      "formula": "C14H10N4O5",
+      "molecularWeight": "314.25",
+      "smiles": "",
+      "source": "PubChem"
+    }
+  ],
+  "count": 99,
+  "source": "PubChem",
+  "description": "Complete CNS/Psychoactive Drugs Database"
+}

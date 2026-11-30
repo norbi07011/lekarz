@@ -1,0 +1,186 @@
+{
+  "products": [
+    {
+      "id": "np_1",
+      "name": "Morphine",
+      "class": "Alkaloid",
+      "natural_source": "Papaver somniferum (Opium poppy)",
+      "biological_activity": "Opioid agonist",
+      "smiles": "CN1CC[C@]23C4=C5C=CC(O)=C4O[C@H]2[C@@H](O)C=C[C@H]3[C@H]1C5",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_2",
+      "name": "Caffeine",
+      "class": "Alkaloid",
+      "natural_source": "Coffea arabica (Coffee)",
+      "biological_activity": "CNS stimulant",
+      "smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_3",
+      "name": "Quinine",
+      "class": "Alkaloid",
+      "natural_source": "Cinchona bark",
+      "biological_activity": "Antimalarial",
+      "smiles": "COC1=CC2=C(C=CN=C2C=C1)[C@H](O)[C@H]1CC2CCN1CC2C=C",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_4",
+      "name": "Vincristine",
+      "class": "Alkaloid",
+      "natural_source": "Catharanthus roseus (Periwinkle)",
+      "biological_activity": "Antineoplastic",
+      "smiles": "",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_5",
+      "name": "Paclitaxel",
+      "class": "Terpenoid",
+      "natural_source": "Taxus brevifolia (Pacific yew)",
+      "biological_activity": "Antineoplastic",
+      "smiles": "",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_6",
+      "name": "Artemisinin",
+      "class": "Sesquiterpene lactone",
+      "natural_source": "Artemisia annua (Sweet wormwood)",
+      "biological_activity": "Antimalarial",
+      "smiles": "C[C@@H]1CC[C@H]2[C@@H](C)C(=O)O[C@@H]3O[C@]4(C)CC[C@@H]1[C@@]23OO4",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_7",
+      "name": "Menthol",
+      "class": "Monoterpenoid",
+      "natural_source": "Mentha (Mint)",
+      "biological_activity": "Cooling agent",
+      "smiles": "CC(C)[C@H]1CC[C@@H](C)C[C@H]1O",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_8",
+      "name": "Camphor",
+      "class": "Terpenoid",
+      "natural_source": "Cinnamomum camphora",
+      "biological_activity": "Topical analgesic",
+      "smiles": "CC1(C)[C@@H]2CC[C@@](C)(C2)C1=O",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_9",
+      "name": "Quercetin",
+      "class": "Flavonoid",
+      "natural_source": "Many fruits/vegetables",
+      "biological_activity": "Antioxidant, anti-inflammatory",
+      "smiles": "OC1=CC(O)=C2C(=O)C(O)=C(OC2=C1)C1=CC(O)=C(O)C=C1",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_10",
+      "name": "Resveratrol",
+      "class": "Stilbenoid",
+      "natural_source": "Grapes, berries",
+      "biological_activity": "Antioxidant",
+      "smiles": "OC1=CC=C(C=CC2=CC(O)=CC(O)=C2)C=C1",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_11",
+      "name": "Curcumin",
+      "class": "Diarylheptanoid",
+      "natural_source": "Curcuma longa (Turmeric)",
+      "biological_activity": "Anti-inflammatory",
+      "smiles": "COC1=CC(=CC(=C1O)OC)C=CC(=O)CC(=O)C=CC1=CC(OC)=C(O)C=C1",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_12",
+      "name": "EGCG",
+      "class": "Catechin",
+      "natural_source": "Camellia sinensis (Green tea)",
+      "biological_activity": "Antioxidant",
+      "smiles": "",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_13",
+      "name": "Penicillin G",
+      "class": "Beta-lactam",
+      "natural_source": "Penicillium chrysogenum",
+      "biological_activity": "Antibiotic",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CC3=CC=CC=C3)C(=O)N2[C@H]1C(O)=O",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_14",
+      "name": "Streptomycin",
+      "class": "Aminoglycoside",
+      "natural_source": "Streptomyces griseus",
+      "biological_activity": "Antibiotic",
+      "smiles": "",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_15",
+      "name": "Erythromycin",
+      "class": "Macrolide",
+      "natural_source": "Saccharopolyspora erythraea",
+      "biological_activity": "Antibiotic",
+      "smiles": "",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_16",
+      "name": "Vancomycin",
+      "class": "Glycopeptide",
+      "natural_source": "Amycolatopsis orientalis",
+      "biological_activity": "Antibiotic",
+      "smiles": "",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_17",
+      "name": "Tetrodotoxin",
+      "class": "Alkaloid",
+      "natural_source": "Puffer fish",
+      "biological_activity": "Sodium channel blocker",
+      "smiles": "",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_18",
+      "name": "Batrachotoxin",
+      "class": "Steroidal alkaloid",
+      "natural_source": "Poison dart frogs",
+      "biological_activity": "Sodium channel activator",
+      "smiles": "",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_19",
+      "name": "Vitamin C",
+      "class": "Vitamin",
+      "natural_source": "Citrus fruits",
+      "biological_activity": "Antioxidant, cofactor",
+      "smiles": "OC[C@H](O)[C@H]1OC(=O)C(O)=C1O",
+      "source": "natural_products_db"
+    },
+    {
+      "id": "np_20",
+      "name": "Vitamin E (alpha-tocopherol)",
+      "class": "Vitamin",
+      "natural_source": "Vegetable oils, nuts",
+      "biological_activity": "Antioxidant",
+      "smiles": "",
+      "source": "natural_products_db"
+    }
+  ],
+  "count": 20,
+  "source": "Natural Products Database"
+}

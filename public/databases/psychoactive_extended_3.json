@@ -1,0 +1,1066 @@
+{
+  "compounds": [
+    {
+      "id": "pubchem_89594",
+      "cid": 89594,
+      "name": "nicotine",
+      "category": "Plant_Alkaloid",
+      "formula": "C10H14N2",
+      "molecularWeight": "162.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_854019",
+      "cid": 854019,
+      "name": "cotinine",
+      "category": "Plant_Alkaloid",
+      "formula": "C10H12N2O",
+      "molecularWeight": "176.21",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_91462",
+      "cid": 91462,
+      "name": "nornicotine",
+      "category": "Plant_Alkaloid",
+      "formula": "C9H12N2",
+      "molecularWeight": "148.20",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_205586",
+      "cid": 205586,
+      "name": "anabasine",
+      "category": "Plant_Alkaloid",
+      "formula": "C10H14N2",
+      "molecularWeight": "162.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11388",
+      "cid": 11388,
+      "name": "anatabine",
+      "category": "Plant_Alkaloid",
+      "formula": "C10H12N2",
+      "molecularWeight": "160.22",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2519",
+      "cid": 2519,
+      "name": "caffeine",
+      "category": "Plant_Alkaloid",
+      "formula": "C8H10N4O2",
+      "molecularWeight": "194.19",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5429",
+      "cid": 5429,
+      "name": "theobromine",
+      "category": "Plant_Alkaloid",
+      "formula": "C7H8N4O2",
+      "molecularWeight": "180.16",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2153",
+      "cid": 2153,
+      "name": "theophylline",
+      "category": "Plant_Alkaloid",
+      "formula": "C7H8N4O2",
+      "molecularWeight": "180.16",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4687",
+      "cid": 4687,
+      "name": "paraxanthine",
+      "category": "Plant_Alkaloid",
+      "formula": "C7H8N4O2",
+      "molecularWeight": "180.16",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_446220",
+      "cid": 446220,
+      "name": "cocaine",
+      "category": "Plant_Alkaloid",
+      "formula": "C17H21NO4",
+      "molecularWeight": "303.35",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_91460",
+      "cid": 91460,
+      "name": "ecgonine",
+      "category": "Plant_Alkaloid",
+      "formula": "C9H15NO3",
+      "molecularWeight": "185.22",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_448223",
+      "cid": 448223,
+      "name": "benzoylecgonine",
+      "category": "Plant_Alkaloid",
+      "formula": "C16H19NO4",
+      "molecularWeight": "289.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_644006",
+      "cid": 644006,
+      "name": "cocaethylene",
+      "category": "Plant_Alkaloid",
+      "formula": "C18H23NO4",
+      "molecularWeight": "317.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9294",
+      "cid": 9294,
+      "name": "ephedrine",
+      "category": "Plant_Alkaloid",
+      "formula": "C10H15NO",
+      "molecularWeight": "165.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_7028",
+      "cid": 7028,
+      "name": "pseudoephedrine",
+      "category": "Plant_Alkaloid",
+      "formula": "C10H15NO",
+      "molecularWeight": "165.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_441457",
+      "cid": 441457,
+      "name": "cathine",
+      "category": "Plant_Alkaloid",
+      "formula": "C9H13NO",
+      "molecularWeight": "151.21",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_62258",
+      "cid": 62258,
+      "name": "cathinone",
+      "category": "Plant_Alkaloid",
+      "formula": "C9H11NO",
+      "molecularWeight": "149.19",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10297",
+      "cid": 10297,
+      "name": "phenylpropanolamine",
+      "category": "Plant_Alkaloid",
+      "formula": "C9H13NO",
+      "molecularWeight": "151.21",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_441071",
+      "cid": 441071,
+      "name": "strychnine",
+      "category": "Plant_Alkaloid",
+      "formula": "C21H22N2O2",
+      "molecularWeight": "334.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_442021",
+      "cid": 442021,
+      "name": "brucine",
+      "category": "Plant_Alkaloid",
+      "formula": "C23H26N2O4",
+      "molecularWeight": "394.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5390854",
+      "cid": 5390854,
+      "name": "gelsemine",
+      "category": "Plant_Alkaloid",
+      "formula": "C20H22N2O2",
+      "molecularWeight": "322.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6100671",
+      "cid": 6100671,
+      "name": "ajmaline",
+      "category": "Plant_Alkaloid",
+      "formula": "C20H26N2O2",
+      "molecularWeight": "326.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5770",
+      "cid": 5770,
+      "name": "reserpine",
+      "category": "Plant_Alkaloid",
+      "formula": "C33H40N2O9",
+      "molecularWeight": "608.7",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_8969",
+      "cid": 8969,
+      "name": "yohimbine",
+      "category": "Plant_Alkaloid",
+      "formula": "C21H26N2O3",
+      "molecularWeight": "354.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_92766",
+      "cid": 92766,
+      "name": "corynanthine",
+      "category": "Plant_Alkaloid",
+      "formula": "C21H26N2O3",
+      "molecularWeight": "354.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_643606",
+      "cid": 643606,
+      "name": "rauwolscine",
+      "category": "Plant_Alkaloid",
+      "formula": "C21H26N2O3",
+      "molecularWeight": "354.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_441975",
+      "cid": 441975,
+      "name": "ajmalicine",
+      "category": "Plant_Alkaloid",
+      "formula": "C21H24N2O3",
+      "molecularWeight": "352.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5978",
+      "cid": 5978,
+      "name": "vincristine",
+      "category": "Plant_Alkaloid",
+      "formula": "C46H56N4O10",
+      "molecularWeight": "825.0",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_13342",
+      "cid": 13342,
+      "name": "vinblastine",
+      "category": "Plant_Alkaloid",
+      "formula": "C46H58N4O9",
+      "molecularWeight": "811.0",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6167",
+      "cid": 6167,
+      "name": "colchicine",
+      "category": "Plant_Alkaloid",
+      "formula": "C22H25NO6",
+      "molecularWeight": "399.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6000",
+      "cid": 6000,
+      "name": "tubocurarine",
+      "category": "Plant_Alkaloid",
+      "formula": "C37H41N2O6+",
+      "molecularWeight": "609.7",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5280953",
+      "cid": 5280953,
+      "name": "harmine",
+      "category": "Beta_Carboline",
+      "formula": "C13H12N2O",
+      "molecularWeight": "212.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3564",
+      "cid": 3564,
+      "name": "harmaline",
+      "category": "Beta_Carboline",
+      "formula": "C13H14N2O",
+      "molecularWeight": "214.26",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_442118",
+      "cid": 442118,
+      "name": "tetrahydroharmine",
+      "category": "Beta_Carboline",
+      "formula": "C13H16N2O",
+      "molecularWeight": "216.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_68094",
+      "cid": 68094,
+      "name": "harmol",
+      "category": "Beta_Carboline",
+      "formula": "C12H10N2O",
+      "molecularWeight": "198.22",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3565",
+      "cid": 3565,
+      "name": "harmalol",
+      "category": "Beta_Carboline",
+      "formula": "C12H12N2O",
+      "molecularWeight": "200.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_64961",
+      "cid": 64961,
+      "name": "norharman",
+      "category": "Beta_Carboline",
+      "formula": "C11H8N2",
+      "molecularWeight": "168.19",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5281404",
+      "cid": 5281404,
+      "name": "harman",
+      "category": "Beta_Carboline",
+      "formula": "C12H10N2",
+      "molecularWeight": "182.22",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_1868",
+      "cid": 1868,
+      "name": "pinoline",
+      "category": "Beta_Carboline",
+      "formula": "C12H14N2O",
+      "molecularWeight": "202.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_107838",
+      "cid": 107838,
+      "name": "tryptoline",
+      "category": "Beta_Carboline",
+      "formula": "C11H12N2",
+      "molecularWeight": "172.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_439224",
+      "cid": 439224,
+      "name": "carnosine",
+      "category": "Beta_Carboline",
+      "formula": "C9H14N4O3",
+      "molecularWeight": "226.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5761",
+      "cid": 5761,
+      "name": "LSD",
+      "category": "Ergoline",
+      "formula": "C20H25N3O",
+      "molecularWeight": "323.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_442072",
+      "cid": 442072,
+      "name": "ergine",
+      "category": "Ergoline",
+      "formula": "C16H17N3O",
+      "molecularWeight": "267.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_443884",
+      "cid": 443884,
+      "name": "ergometrine",
+      "category": "Ergoline",
+      "formula": "C19H23N3O2",
+      "molecularWeight": "325.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_8223",
+      "cid": 8223,
+      "name": "ergotamine",
+      "category": "Ergoline",
+      "formula": "C33H35N5O5",
+      "molecularWeight": "581.7",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_8226",
+      "cid": 8226,
+      "name": "methylergometrine",
+      "category": "Ergoline",
+      "formula": "C20H25N3O2",
+      "molecularWeight": "339.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9681",
+      "cid": 9681,
+      "name": "methysergide",
+      "category": "Ergoline",
+      "formula": "C21H27N3O2",
+      "molecularWeight": "353.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10531",
+      "cid": 10531,
+      "name": "dihydroergotamine",
+      "category": "Ergoline",
+      "formula": "C33H37N5O5",
+      "molecularWeight": "583.7",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_107715",
+      "cid": 107715,
+      "name": "dihydroergocristine",
+      "category": "Ergoline",
+      "formula": "C35H41N5O5",
+      "molecularWeight": "611.7",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_31101",
+      "cid": 31101,
+      "name": "bromocriptine",
+      "category": "Ergoline",
+      "formula": "C32H40BrN5O5",
+      "molecularWeight": "654.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_54746",
+      "cid": 54746,
+      "name": "cabergoline",
+      "category": "Ergoline",
+      "formula": "C26H37N5O2",
+      "molecularWeight": "451.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_47811",
+      "cid": 47811,
+      "name": "pergolide",
+      "category": "Ergoline",
+      "formula": "C19H26N2S",
+      "molecularWeight": "314.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_28864",
+      "cid": 28864,
+      "name": "lisuride",
+      "category": "Ergoline",
+      "formula": "C20H26N4O",
+      "molecularWeight": "338.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_443951",
+      "cid": 443951,
+      "name": "terguride",
+      "category": "Ergoline",
+      "formula": "C20H28N4O",
+      "molecularWeight": "340.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_34040",
+      "cid": 34040,
+      "name": "nicergoline",
+      "category": "Ergoline",
+      "formula": "C24H26BrN3O3",
+      "molecularWeight": "484.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_28693",
+      "cid": 28693,
+      "name": "metergoline",
+      "category": "Ergoline",
+      "formula": "C25H29N3O2",
+      "molecularWeight": "403.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_14987",
+      "cid": 14987,
+      "name": "lysergol",
+      "category": "Ergoline",
+      "formula": "C16H18N2O",
+      "molecularWeight": "254.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6305",
+      "cid": 6305,
+      "name": "tryptophan",
+      "category": "Indole_Derivative",
+      "formula": "C11H12N2O2",
+      "molecularWeight": "204.22",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_1150",
+      "cid": 1150,
+      "name": "tryptamine",
+      "category": "Indole_Derivative",
+      "formula": "C10H12N2",
+      "molecularWeight": "160.22",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5202",
+      "cid": 5202,
+      "name": "serotonin",
+      "category": "Indole_Derivative",
+      "formula": "C10H12N2O",
+      "molecularWeight": "176.21",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_896",
+      "cid": 896,
+      "name": "melatonin",
+      "category": "Indole_Derivative",
+      "formula": "C13H16N2O2",
+      "molecularWeight": "232.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_903",
+      "cid": 903,
+      "name": "N-acetylserotonin",
+      "category": "Indole_Derivative",
+      "formula": "C12H14N2O2",
+      "molecularWeight": "218.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_144",
+      "cid": 144,
+      "name": "5-hydroxytryptophan",
+      "category": "Indole_Derivative",
+      "formula": "C11H12N2O3",
+      "molecularWeight": "220.22",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_798",
+      "cid": 798,
+      "name": "indole",
+      "category": "Indole_Derivative",
+      "formula": "C8H7N",
+      "molecularWeight": "117.15",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6736",
+      "cid": 6736,
+      "name": "skatole",
+      "category": "Indole_Derivative",
+      "formula": "C9H9N",
+      "molecularWeight": "131.17",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6890",
+      "cid": 6890,
+      "name": "gramine",
+      "category": "Indole_Derivative",
+      "formula": "C11H14N2",
+      "molecularWeight": "174.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10685",
+      "cid": 10685,
+      "name": "tryptophol",
+      "category": "Indole_Derivative",
+      "formula": "C10H11NO",
+      "molecularWeight": "161.20",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3712",
+      "cid": 3712,
+      "name": "indole-3-carbinol",
+      "category": "Indole_Derivative",
+      "formula": "C9H9NO",
+      "molecularWeight": "147.17",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_800",
+      "cid": 800,
+      "name": "indole-3-acetaldehyde",
+      "category": "Indole_Derivative",
+      "formula": "C10H9NO",
+      "molecularWeight": "159.18",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3686",
+      "cid": 3686,
+      "name": "idebenone",
+      "category": "Neuroprotector",
+      "formula": "C19H30O5",
+      "molecularWeight": "338.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5281915",
+      "cid": 5281915,
+      "name": "ubiquinone",
+      "category": "Neuroprotector",
+      "formula": "C59H90O4",
+      "molecularWeight": "863.3",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_7045767",
+      "cid": 7045767,
+      "name": "acetyl-L-carnitine",
+      "category": "Neuroprotector",
+      "formula": "C9H17NO4",
+      "molecularWeight": "203.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_586",
+      "cid": 586,
+      "name": "creatine",
+      "category": "Neuroprotector",
+      "formula": "C4H9N3O2",
+      "molecularWeight": "131.13",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_13804",
+      "cid": 13804,
+      "name": "citicoline",
+      "category": "Neuroprotector",
+      "formula": "C14H26N4O11P2",
+      "molecularWeight": "488.32",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4843",
+      "cid": 4843,
+      "name": "piracetam",
+      "category": "Neuroprotector",
+      "formula": "C6H10N2O2",
+      "molecularWeight": "142.16",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2196",
+      "cid": 2196,
+      "name": "aniracetam",
+      "category": "Neuroprotector",
+      "formula": "C12H13NO3",
+      "molecularWeight": "219.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_51712",
+      "cid": 51712,
+      "name": "pramiracetam",
+      "category": "Neuroprotector",
+      "formula": "C14H27N3O2",
+      "molecularWeight": "269.38",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284583",
+      "cid": 5284583,
+      "name": "levetiracetam",
+      "category": "Neuroprotector",
+      "formula": "C8H14N2O2",
+      "molecularWeight": "170.21",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5070",
+      "cid": 5070,
+      "name": "riluzole",
+      "category": "Neuroprotector",
+      "formula": "C8H5F3N2OS",
+      "molecularWeight": "234.20",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4021",
+      "cid": 4021,
+      "name": "edaravone",
+      "category": "Neuroprotector",
+      "formula": "C10H10N2O",
+      "molecularWeight": "174.20",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_54675783",
+      "cid": 54675783,
+      "name": "minocycline",
+      "category": "Neuroprotector",
+      "formula": "C23H27N3O7",
+      "molecularWeight": "457.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_92043599",
+      "cid": 92043599,
+      "name": "erythropoietin",
+      "category": "Neuroprotector",
+      "formula": "C42H73NO16",
+      "molecularWeight": "848.0",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_443955",
+      "cid": 443955,
+      "name": "vinpocetine",
+      "category": "Neuroprotector",
+      "formula": "C22H26N2O2",
+      "molecularWeight": "350.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_73581",
+      "cid": 73581,
+      "name": "bilobalide",
+      "category": "Neuroprotector",
+      "formula": "C15H18O8",
+      "molecularWeight": "326.30",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_445154",
+      "cid": 445154,
+      "name": "resveratrol",
+      "category": "Neuroprotector",
+      "formula": "C14H12O3",
+      "molecularWeight": "228.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_969516",
+      "cid": 969516,
+      "name": "curcumin",
+      "category": "Neuroprotector",
+      "formula": "C21H20O6",
+      "molecularWeight": "368.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4054",
+      "cid": 4054,
+      "name": "memantine",
+      "category": "Glutamate_Modulator",
+      "formula": "C12H21N",
+      "molecularWeight": "179.30",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2130",
+      "cid": 2130,
+      "name": "amantadine",
+      "category": "Glutamate_Modulator",
+      "formula": "C10H17N",
+      "molecularWeight": "151.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5071",
+      "cid": 5071,
+      "name": "rimantadine",
+      "category": "Glutamate_Modulator",
+      "formula": "C12H21N",
+      "molecularWeight": "179.30",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5360696",
+      "cid": 5360696,
+      "name": "dextromethorphan",
+      "category": "Glutamate_Modulator",
+      "formula": "C18H25NO",
+      "molecularWeight": "271.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3821",
+      "cid": 3821,
+      "name": "ketamine",
+      "category": "Glutamate_Modulator",
+      "formula": "C13H16ClNO",
+      "molecularWeight": "237.72",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3878",
+      "cid": 3878,
+      "name": "lamotrigine",
+      "category": "Glutamate_Modulator",
+      "formula": "C9H7Cl2N5",
+      "molecularWeight": "256.09",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284627",
+      "cid": 5284627,
+      "name": "topiramate",
+      "category": "Glutamate_Modulator",
+      "formula": "C12H21NO8S",
+      "molecularWeight": "339.36",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3331",
+      "cid": 3331,
+      "name": "felbamate",
+      "category": "Glutamate_Modulator",
+      "formula": "C11H14N2O4",
+      "molecularWeight": "238.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9924495",
+      "cid": 9924495,
+      "name": "perampanel",
+      "category": "Glutamate_Modulator",
+      "formula": "C23H15N3O",
+      "molecularWeight": "349.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_71158",
+      "cid": 71158,
+      "name": "acamprosate",
+      "category": "Glutamate_Modulator",
+      "formula": "C5H11NO4S",
+      "molecularWeight": "181.21",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3446",
+      "cid": 3446,
+      "name": "gabapentin",
+      "category": "Glutamate_Modulator",
+      "formula": "C9H17NO2",
+      "molecularWeight": "171.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5486971",
+      "cid": 5486971,
+      "name": "pregabalin",
+      "category": "Glutamate_Modulator",
+      "formula": "C8H17NO2",
+      "molecularWeight": "159.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_14113",
+      "cid": 14113,
+      "name": "phenibut",
+      "category": "Glutamate_Modulator",
+      "formula": "C10H13NO2",
+      "molecularWeight": "179.22",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2284",
+      "cid": 2284,
+      "name": "baclofen",
+      "category": "Glutamate_Modulator",
+      "formula": "C10H12ClNO2",
+      "molecularWeight": "213.66",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_33032",
+      "cid": 33032,
+      "name": "glutamate",
+      "category": "Glutamate_Modulator",
+      "formula": "C5H9NO4",
+      "molecularWeight": "147.13",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5961",
+      "cid": 5961,
+      "name": "glutamine",
+      "category": "Glutamate_Modulator",
+      "formula": "C5H10N2O3",
+      "molecularWeight": "146.14",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_119",
+      "cid": 119,
+      "name": "GABA",
+      "category": "Glutamate_Modulator",
+      "formula": "C4H9NO2",
+      "molecularWeight": "103.12",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_750",
+      "cid": 750,
+      "name": "glycine",
+      "category": "Glutamate_Modulator",
+      "formula": "C2H5NO2",
+      "molecularWeight": "75.07",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_71077",
+      "cid": 71077,
+      "name": "D-serine",
+      "category": "Glutamate_Modulator",
+      "formula": "C3H7NO3",
+      "molecularWeight": "105.09",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6234",
+      "cid": 6234,
+      "name": "D-cycloserine",
+      "category": "Glutamate_Modulator",
+      "formula": "C3H6N2O2",
+      "molecularWeight": "102.09",
+      "smiles": "",
+      "source": "PubChem"
+    }
+  ],
+  "count": 106,
+  "source": "PubChem"
+}

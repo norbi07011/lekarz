@@ -1,0 +1,248 @@
+{
+  "reactions": [
+    {
+      "id": "rxn_1",
+      "name": "Suzuki coupling",
+      "type": "Cross-coupling",
+      "reagents": [
+        "Aryl halide",
+        "Boronic acid",
+        "Pd catalyst",
+        "Base"
+      ],
+      "conditions": "80-100\u00b0C, inert atmosphere",
+      "yield_range": "70-95%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_2",
+      "name": "Heck reaction",
+      "type": "Cross-coupling",
+      "reagents": [
+        "Aryl halide",
+        "Alkene",
+        "Pd catalyst",
+        "Base"
+      ],
+      "conditions": "100-140\u00b0C",
+      "yield_range": "60-90%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_3",
+      "name": "Buchwald-Hartwig amination",
+      "type": "Cross-coupling",
+      "reagents": [
+        "Aryl halide",
+        "Amine",
+        "Pd catalyst",
+        "Base"
+      ],
+      "conditions": "80-110\u00b0C",
+      "yield_range": "70-95%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_4",
+      "name": "Grignard reaction",
+      "type": "Addition",
+      "reagents": [
+        "Organomagnesium halide",
+        "Carbonyl compound"
+      ],
+      "conditions": "Ether, 0\u00b0C to RT",
+      "yield_range": "60-90%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_5",
+      "name": "Wittig reaction",
+      "type": "Olefination",
+      "reagents": [
+        "Phosphonium ylide",
+        "Aldehyde/Ketone"
+      ],
+      "conditions": "RT to reflux",
+      "yield_range": "50-90%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_6",
+      "name": "Diels-Alder",
+      "type": "Cycloaddition",
+      "reagents": [
+        "Diene",
+        "Dienophile"
+      ],
+      "conditions": "Heat or Lewis acid",
+      "yield_range": "60-95%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_7",
+      "name": "Aldol condensation",
+      "type": "Condensation",
+      "reagents": [
+        "Enolate",
+        "Aldehyde"
+      ],
+      "conditions": "Base, low temperature",
+      "yield_range": "40-80%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_8",
+      "name": "Fischer esterification",
+      "type": "Esterification",
+      "reagents": [
+        "Carboxylic acid",
+        "Alcohol",
+        "Acid catalyst"
+      ],
+      "conditions": "Reflux",
+      "yield_range": "60-90%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_9",
+      "name": "Amide coupling (EDC)",
+      "type": "Amidation",
+      "reagents": [
+        "Carboxylic acid",
+        "Amine",
+        "EDC",
+        "HOBt"
+      ],
+      "conditions": "RT, DMF",
+      "yield_range": "70-95%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_10",
+      "name": "Click chemistry (CuAAC)",
+      "type": "Cycloaddition",
+      "reagents": [
+        "Azide",
+        "Alkyne",
+        "Cu(I) catalyst"
+      ],
+      "conditions": "RT, aqueous",
+      "yield_range": "85-99%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_11",
+      "name": "Hydrogenation",
+      "type": "Reduction",
+      "reagents": [
+        "Unsaturated compound",
+        "H2",
+        "Pd/C or Pt"
+      ],
+      "conditions": "1-50 atm H2",
+      "yield_range": "90-99%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_12",
+      "name": "LiAlH4 reduction",
+      "type": "Reduction",
+      "reagents": [
+        "Carbonyl/Ester",
+        "LiAlH4"
+      ],
+      "conditions": "Ether, 0\u00b0C",
+      "yield_range": "80-95%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_13",
+      "name": "NaBH4 reduction",
+      "type": "Reduction",
+      "reagents": [
+        "Aldehyde/Ketone",
+        "NaBH4"
+      ],
+      "conditions": "MeOH, RT",
+      "yield_range": "85-95%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_14",
+      "name": "Swern oxidation",
+      "type": "Oxidation",
+      "reagents": [
+        "Alcohol",
+        "DMSO",
+        "Oxalyl chloride"
+      ],
+      "conditions": "-78\u00b0C to RT",
+      "yield_range": "80-95%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_15",
+      "name": "Dess-Martin oxidation",
+      "type": "Oxidation",
+      "reagents": [
+        "Alcohol",
+        "DMP"
+      ],
+      "conditions": "RT, DCM",
+      "yield_range": "85-98%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_16",
+      "name": "Jones oxidation",
+      "type": "Oxidation",
+      "reagents": [
+        "Alcohol",
+        "CrO3/H2SO4"
+      ],
+      "conditions": "0\u00b0C to RT",
+      "yield_range": "70-90%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_17",
+      "name": "Aspirin synthesis",
+      "type": "Acylation",
+      "reagents": [
+        "Salicylic acid",
+        "Acetic anhydride",
+        "H2SO4"
+      ],
+      "conditions": "60-80\u00b0C",
+      "yield_range": "80-90%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_18",
+      "name": "Paracetamol synthesis",
+      "type": "Amidation",
+      "reagents": [
+        "4-Aminophenol",
+        "Acetic anhydride"
+      ],
+      "conditions": "RT to 50\u00b0C",
+      "yield_range": "85-95%",
+      "source": "reaction_database"
+    },
+    {
+      "id": "rxn_19",
+      "name": "Ibuprofen synthesis",
+      "type": "Friedel-Crafts",
+      "reagents": [
+        "Isobutylbenzene",
+        "Acetyl chloride",
+        "AlCl3"
+      ],
+      "conditions": "0\u00b0C to RT",
+      "yield_range": "70-85%",
+      "source": "reaction_database"
+    }
+  ],
+  "count": 19,
+  "source": "Reaction Database"
+}

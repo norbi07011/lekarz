@@ -1,0 +1,1642 @@
+[
+  {
+    "name": "Mefedron (4-MMC)",
+    "nameEN": "Mephedrone",
+    "synonyms": [
+      "4-Metylometkatynon",
+      "4-MMC",
+      "M-CAT",
+      "Meow Meow",
+      "Drone"
+    ],
+    "formula": "C11H15NO",
+    "molarMass": 177.24,
+    "CAS": "1189805-46-6",
+    "SMILES": "CC(C(=O)C1=CC=C(C)C=C1)NC",
+    "category": "syntetyczny katynon",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "Inhibitor wychwytu zwrotnego dopaminy, noradrenaliny i serotoniny (SNDRI) + uwalniacz",
+      "receptors": [
+        "DAT",
+        "NET",
+        "SERT"
+      ],
+      "IC50_DAT": "762 nM",
+      "IC50_NET": "1771 nM",
+      "IC50_SERT": "422 nM",
+      "ratioDA_5HT": "1.22"
+    },
+    "properties": {
+      "appearance": "biały lub żółtawy krystaliczny proszek",
+      "taste": "gorzki, chemiczny, ściągający",
+      "odor": "charakterystyczny, chemiczny",
+      "solubility": "rozpuszczalny w wodzie i alkoholu",
+      "meltingPoint": "251-253°C (chlorowodorek)",
+      "pKa": "8.69"
+    },
+    "dosage": {
+      "threshold": "15-25 mg",
+      "light": "25-75 mg",
+      "common": "75-150 mg",
+      "strong": "150-250 mg",
+      "heavy": ">250 mg",
+      "routes": [
+        "doustnie",
+        "donosowo",
+        "doodbytniczo"
+      ]
+    },
+    "effects": {
+      "onset": "15-45 min (doustnie), 5-15 min (donosowo)",
+      "peak": "1-2h",
+      "duration": "2-4h",
+      "aftereffects": "2-4h",
+      "positive": [
+        "euforia",
+        "empatia",
+        "stymulacja",
+        "towarzyskość",
+        "energia"
+      ],
+      "negative": [
+        "bruksizm",
+        "tachykardia",
+        "bezsenność",
+        "paranoja",
+        "kompulsywne redozowanie"
+      ]
+    },
+    "legality": "nielegalna w Polsce (Załącznik do Ustawy)",
+    "toxicity": {
+      "LD50": "nieznane u ludzi",
+      "risks": [
+        "kardiotoksyczność",
+        "hipertermia",
+        "zespół serotoninowy",
+        "psychoza"
+      ]
+    },
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "3-MMC",
+    "nameEN": "3-Methylmethcathinone",
+    "synonyms": [
+      "3-Metylometkatynon",
+      "Metaphedrone",
+      "3-Mephedrone"
+    ],
+    "formula": "C11H15NO",
+    "molarMass": 177.24,
+    "CAS": "1246816-62-5",
+    "SMILES": "CC(C(=O)C1=CC(C)=CC=C1)NC",
+    "category": "syntetyczny katynon",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "SNDRI + uwalniacz monoamin",
+      "receptors": [
+        "DAT",
+        "NET",
+        "SERT"
+      ],
+      "IC50_DAT": "1320 nM",
+      "IC50_NET": "2340 nM",
+      "IC50_SERT": "1890 nM",
+      "ratioDA_5HT": "0.70",
+      "notes": "Słabszy efekt serotoninergiczny niż 4-MMC"
+    },
+    "properties": {
+      "appearance": "biały krystaliczny proszek",
+      "taste": "gorzki, chemiczny",
+      "meltingPoint": "185-188°C (chlorowodorek)",
+      "pKa": "8.45"
+    },
+    "dosage": {
+      "threshold": "20-30 mg",
+      "light": "30-80 mg",
+      "common": "80-150 mg",
+      "strong": "150-250 mg",
+      "heavy": ">250 mg"
+    },
+    "effects": {
+      "duration": "3-5h",
+      "character": "Bardziej stymulujący, mniej empatogenny niż 4-MMC"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "2-MMC",
+    "nameEN": "2-Methylmethcathinone",
+    "synonyms": [
+      "2-Metylometkatynon",
+      "ortho-Mephedrone"
+    ],
+    "formula": "C11H15NO",
+    "molarMass": 177.24,
+    "CAS": "1246815-47-3",
+    "SMILES": "CC(C(=O)C1=CC=CC=C1C)NC",
+    "category": "syntetyczny katynon",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "SNDRI",
+      "notes": "Najsłabszy z izomerów MMC ze względu na zawadę steryczną"
+    },
+    "properties": {
+      "appearance": "biały proszek",
+      "meltingPoint": "~170°C"
+    },
+    "dosage": {
+      "common": "100-200 mg",
+      "notes": "Wymaga wyższych dawek niż 4-MMC"
+    },
+    "effects": {
+      "duration": "2-4h",
+      "character": "Słaba aktywność, mało popularny"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "3-CMC",
+    "nameEN": "3-Chloromethcathinone",
+    "synonyms": [
+      "3-Chlorometkatynon",
+      "Clophedrone",
+      "3-Chlor-MMC"
+    ],
+    "formula": "C10H12ClNO",
+    "molarMass": 197.66,
+    "CAS": "1607439-32-6",
+    "SMILES": "CC(C(=O)C1=CC(Cl)=CC=C1)NC",
+    "category": "syntetyczny katynon",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "SNDRI",
+      "receptors": [
+        "DAT",
+        "NET",
+        "SERT"
+      ],
+      "IC50_DAT": "~1500 nM",
+      "notes": "Chlor w pozycji 3 zmniejsza powinowactwo do SERT"
+    },
+    "properties": {
+      "appearance": "biały krystaliczny proszek",
+      "taste": "gorzki",
+      "meltingPoint": "210-215°C (HCl)"
+    },
+    "dosage": {
+      "threshold": "20-30 mg",
+      "light": "30-75 mg",
+      "common": "75-150 mg",
+      "strong": "150-250 mg",
+      "heavy": ">250 mg"
+    },
+    "effects": {
+      "onset": "20-40 min",
+      "duration": "3-5h",
+      "character": "Stymulujący, mniej empatogenny"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "4-CMC",
+    "nameEN": "4-Chloromethcathinone",
+    "synonyms": [
+      "4-Chlorometkatynon",
+      "Clephedrone",
+      "para-Chloromephedrone"
+    ],
+    "formula": "C10H12ClNO",
+    "molarMass": 197.66,
+    "CAS": "1225843-86-6",
+    "SMILES": "CC(C(=O)C1=CC=C(Cl)C=C1)NC",
+    "category": "syntetyczny katynon",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "SNDRI + uwalniacz",
+      "IC50_DAT": "985 nM",
+      "IC50_SERT": "1456 nM",
+      "notes": "Pośredni profil między 4-MMC a amfetaminą"
+    },
+    "properties": {
+      "appearance": "biały proszek",
+      "taste": "gorzki, metaliczny",
+      "meltingPoint": "205-210°C"
+    },
+    "dosage": {
+      "common": "100-175 mg",
+      "strong": "175-300 mg"
+    },
+    "effects": {
+      "duration": "3-5h",
+      "character": "Bardziej stymulujący niż empatogenny"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "2-CMC",
+    "nameEN": "2-Chloromethcathinone",
+    "synonyms": [
+      "2-Chlorometkatynon",
+      "ortho-Chloromephedrone"
+    ],
+    "formula": "C10H12ClNO",
+    "molarMass": 197.66,
+    "CAS": "1607439-33-7",
+    "SMILES": "CC(C(=O)C1=CC=CC=C1Cl)NC",
+    "category": "syntetyczny katynon",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "SNDRI",
+      "notes": "Najsłabszy z izomerów CMC"
+    },
+    "properties": {
+      "appearance": "biały proszek"
+    },
+    "dosage": {
+      "common": "150-250 mg"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "3-FMC",
+    "nameEN": "3-Fluoromethcathinone",
+    "synonyms": [
+      "3-Fluorometkatynon",
+      "3-FMC"
+    ],
+    "formula": "C10H12FNO",
+    "molarMass": 181.21,
+    "CAS": "1225622-14-9",
+    "SMILES": "CC(C(=O)C1=CC(F)=CC=C1)NC",
+    "category": "syntetyczny katynon",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "SNDRI",
+      "notes": "Fluor zwiększa lipofilność i penetrację BBB"
+    },
+    "properties": {
+      "appearance": "biały proszek",
+      "meltingPoint": "195-200°C"
+    },
+    "dosage": {
+      "common": "75-150 mg"
+    },
+    "effects": {
+      "duration": "3-4h"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "4-FMC",
+    "nameEN": "4-Fluoromethcathinone",
+    "synonyms": [
+      "4-Fluorometkatynon",
+      "Flephedrone",
+      "para-Fluoromephedrone"
+    ],
+    "formula": "C10H12FNO",
+    "molarMass": 181.21,
+    "CAS": "447-40-5",
+    "SMILES": "CC(C(=O)C1=CC=C(F)C=C1)NC",
+    "category": "syntetyczny katynon",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "SNDRI + uwalniacz",
+      "IC50_DAT": "1290 nM",
+      "IC50_SERT": "940 nM",
+      "notes": "Stosunkowo selektywny dla SERT - empatogenny"
+    },
+    "properties": {
+      "appearance": "biały krystaliczny proszek",
+      "taste": "gorzki",
+      "meltingPoint": "220-225°C"
+    },
+    "dosage": {
+      "threshold": "25-50 mg",
+      "light": "50-100 mg",
+      "common": "100-200 mg",
+      "strong": "200-300 mg"
+    },
+    "effects": {
+      "onset": "20-45 min",
+      "duration": "2-4h",
+      "character": "Empatogenny, łagodny"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "4-BMC",
+    "nameEN": "4-Bromomethcathinone",
+    "synonyms": [
+      "4-Bromometkatynon",
+      "Brephedrone"
+    ],
+    "formula": "C10H12BrNO",
+    "molarMass": 242.11,
+    "CAS": "486459-03-4",
+    "SMILES": "CC(C(=O)C1=CC=C(Br)C=C1)NC",
+    "category": "syntetyczny katynon",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "SNDRI",
+      "notes": "Brom zwiększa lipofilność, dłuższe działanie"
+    },
+    "properties": {
+      "appearance": "biały lub kremowy proszek",
+      "meltingPoint": "~215°C"
+    },
+    "dosage": {
+      "common": "100-175 mg"
+    },
+    "effects": {
+      "duration": "4-6h"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "3-BMC",
+    "nameEN": "3-Bromomethcathinone",
+    "synonyms": [
+      "3-Bromometkatynon"
+    ],
+    "formula": "C10H12BrNO",
+    "molarMass": 242.11,
+    "CAS": "2097724-60-4",
+    "SMILES": "CC(C(=O)C1=CC(Br)=CC=C1)NC",
+    "category": "syntetyczny katynon",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "SNDRI"
+    },
+    "properties": {
+      "appearance": "biały proszek"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "4-EMC",
+    "nameEN": "4-Ethylmethcathinone",
+    "synonyms": [
+      "4-Etylometkatynon",
+      "4-MEC",
+      "4-Ethyl-N-methylcathinone"
+    ],
+    "formula": "C12H17NO",
+    "molarMass": 191.27,
+    "CAS": "1225617-18-4",
+    "SMILES": "CCC1=CC=C(C(=O)C(C)NC)C=C1",
+    "category": "syntetyczny katynon",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "SNDRI + uwalniacz",
+      "IC50_DAT": "883 nM",
+      "IC50_SERT": "668 nM",
+      "notes": "Podobny profil do 4-MMC, nieco słabszy"
+    },
+    "properties": {
+      "appearance": "biały proszek",
+      "meltingPoint": "210-215°C"
+    },
+    "dosage": {
+      "light": "50-100 mg",
+      "common": "100-200 mg",
+      "strong": "200-350 mg"
+    },
+    "effects": {
+      "duration": "3-5h",
+      "character": "Empatogenny, stymulujący"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "3-MEC",
+    "nameEN": "3-Methylethcathinone",
+    "synonyms": [
+      "3-Metyloetkatynon"
+    ],
+    "formula": "C12H17NO",
+    "molarMass": 191.27,
+    "CAS": "2097724-37-5",
+    "SMILES": "CC1=CC(C(=O)C(CC)NC)=CC=C1",
+    "category": "syntetyczny katynon",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "SNDRI"
+    },
+    "properties": {
+      "appearance": "biały proszek"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "Pentedron",
+    "nameEN": "Pentedrone",
+    "synonyms": [
+      "α-Metyloaminowalerofenon"
+    ],
+    "formula": "C12H17NO",
+    "molarMass": 191.27,
+    "CAS": "879669-95-1",
+    "SMILES": "CCCC(C(=O)C1=CC=CC=C1)NC",
+    "category": "syntetyczny katynon",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "NDRI (brak efektu serotoninowego)",
+      "IC50_DAT": "131 nM",
+      "IC50_NET": "228 nM",
+      "IC50_SERT": ">10000 nM",
+      "notes": "Selektywny dla DAT/NET - czysta stymulacja"
+    },
+    "properties": {
+      "appearance": "biały proszek",
+      "taste": "gorzki"
+    },
+    "dosage": {
+      "light": "5-10 mg",
+      "common": "10-25 mg",
+      "strong": "25-40 mg"
+    },
+    "effects": {
+      "duration": "2-4h",
+      "character": "Silnie stymulujący, brak empatii"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "4-Metylopentedron",
+    "nameEN": "4-Methylpentedrone",
+    "synonyms": [
+      "4-MPD",
+      "4-Me-Pentedrone"
+    ],
+    "formula": "C13H19NO",
+    "molarMass": 205.3,
+    "CAS": "1373918-61-6",
+    "SMILES": "CCCC(C(=O)C1=CC=C(C)C=C1)NC",
+    "category": "syntetyczny katynon",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "NDRI",
+      "notes": "Połączenie 4-MMC i pentedrone"
+    },
+    "properties": {
+      "appearance": "biały krystaliczny proszek"
+    },
+    "dosage": {
+      "common": "15-30 mg"
+    },
+    "effects": {
+      "duration": "3-5h"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "Heksedron",
+    "nameEN": "Hexedrone",
+    "synonyms": [
+      "α-Metyloaminoheksanofenon",
+      "Hexen",
+      "NEH"
+    ],
+    "formula": "C13H19NO",
+    "molarMass": 205.3,
+    "CAS": "1266688-86-1",
+    "SMILES": "CCCCC(C(=O)C1=CC=CC=C1)NC",
+    "category": "syntetyczny katynon",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "NDRI",
+      "IC50_DAT": "~100 nM",
+      "notes": "Bardzo selektywny DAT inhibitor"
+    },
+    "properties": {
+      "appearance": "biały krystaliczny proszek",
+      "taste": "gorzki, ściągający",
+      "odor": "charakterystyczny chemiczny"
+    },
+    "dosage": {
+      "threshold": "5-10 mg",
+      "light": "10-20 mg",
+      "common": "20-40 mg",
+      "strong": "40-60 mg"
+    },
+    "effects": {
+      "onset": "5-15 min (donosowo)",
+      "duration": "1-3h",
+      "character": "Intensywna euforia, kompulsywne redozowanie"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "NEP (N-Etylopentedron)",
+    "nameEN": "N-Ethylpentedrone",
+    "synonyms": [
+      "NEP",
+      "Ethyl-Pentedrone"
+    ],
+    "formula": "C13H19NO",
+    "molarMass": 205.3,
+    "CAS": "779974-89-9",
+    "SMILES": "CCCC(C(=O)C1=CC=CC=C1)NCC",
+    "category": "syntetyczny katynon",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "NDRI",
+      "notes": "N-etylowy analog pentedrone"
+    },
+    "properties": {
+      "appearance": "biały proszek"
+    },
+    "dosage": {
+      "common": "15-35 mg"
+    },
+    "effects": {
+      "duration": "2-4h"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "α-PVP",
+    "nameEN": "alpha-Pyrrolidinopentiophenone",
+    "synonyms": [
+      "Flakka",
+      "α-PVP",
+      "alpha-PVP",
+      "Gravel"
+    ],
+    "formula": "C15H21NO",
+    "molarMass": 231.33,
+    "CAS": "14530-33-7",
+    "SMILES": "CCCC(C(=O)C1=CC=CC=C1)N1CCCC1",
+    "category": "pirowaleron",
+    "class": "pirolidinokatynon",
+    "pharmacology": {
+      "mechanism": "Potężny NDRI (DAT/NET), brak uwalniania",
+      "IC50_DAT": "12.8 nM",
+      "IC50_NET": "14.2 nM",
+      "IC50_SERT": ">10000 nM",
+      "notes": "Jeden z najsilniejszych inhibitorów DAT"
+    },
+    "properties": {
+      "appearance": "białe lub żółtawe kryształy",
+      "taste": "gorzki, chemiczny",
+      "meltingPoint": "172-175°C"
+    },
+    "dosage": {
+      "threshold": "1-3 mg",
+      "light": "3-8 mg",
+      "common": "8-15 mg",
+      "strong": "15-25 mg",
+      "heavy": ">25 mg"
+    },
+    "effects": {
+      "onset": "5-20 min",
+      "duration": "2-5h",
+      "character": "Intensywna euforia, psychoza, kompulsywność"
+    },
+    "toxicity": {
+      "risks": [
+        "psychoza",
+        "hipertermia",
+        "rhabdomyoliza",
+        "zgon"
+      ],
+      "LD50": "nieznane"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "α-PHP",
+    "nameEN": "alpha-Pyrrolidinohexiophenone",
+    "synonyms": [
+      "α-PHP",
+      "alpha-PHP",
+      "PV-7"
+    ],
+    "formula": "C16H23NO",
+    "molarMass": 245.36,
+    "CAS": "13415-59-3",
+    "SMILES": "CCCCC(C(=O)C1=CC=CC=C1)N1CCCC1",
+    "category": "pirowaleron",
+    "class": "pirolidinokatynon",
+    "pharmacology": {
+      "mechanism": "NDRI",
+      "IC50_DAT": "~8 nM",
+      "notes": "Silniejszy od α-PVP, dłuższy łańcuch"
+    },
+    "properties": {
+      "appearance": "białe kryształy"
+    },
+    "dosage": {
+      "light": "3-8 mg",
+      "common": "8-15 mg",
+      "strong": "15-25 mg"
+    },
+    "effects": {
+      "duration": "3-5h"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "α-PiHP",
+    "nameEN": "alpha-Pyrrolidinoisohexiophenone",
+    "synonyms": [
+      "α-PiHP",
+      "alpha-PiHP"
+    ],
+    "formula": "C16H23NO",
+    "molarMass": 245.36,
+    "CAS": "2181620-71-1",
+    "SMILES": "CC(C)CC(C(=O)C1=CC=CC=C1)N1CCCC1",
+    "category": "pirowaleron",
+    "class": "pirolidinokatynon",
+    "pharmacology": {
+      "mechanism": "NDRI",
+      "notes": "Rozgałęziony łańcuch - mniej kompulsywny"
+    },
+    "dosage": {
+      "common": "10-20 mg"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "MDPV",
+    "nameEN": "Methylenedioxypyrovalerone",
+    "synonyms": [
+      "MDPV",
+      "Bath Salts",
+      "Super Coke"
+    ],
+    "formula": "C16H21NO3",
+    "molarMass": 275.34,
+    "CAS": "687603-66-3",
+    "SMILES": "CCCC(C(=O)C1=CC2=C(C=C1)OCO2)N1CCCC1",
+    "category": "pirowaleron",
+    "class": "metylenedioksypirolidinokatynon",
+    "pharmacology": {
+      "mechanism": "Bardzo silny NDRI",
+      "IC50_DAT": "4.1 nM",
+      "IC50_NET": "26 nM",
+      "IC50_SERT": ">10000 nM",
+      "notes": "Najsilniejszy znany inhibitor DAT wśród katynonów"
+    },
+    "properties": {
+      "appearance": "biały proszek lub kryształy",
+      "taste": "gorzki"
+    },
+    "dosage": {
+      "threshold": "1-2 mg",
+      "light": "2-5 mg",
+      "common": "5-10 mg",
+      "strong": "10-20 mg"
+    },
+    "effects": {
+      "duration": "3-6h",
+      "character": "Intensywna euforia, ekstremalna kompulsywność"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "2-Me-PVP",
+    "nameEN": "2-Methyl-α-pyrrolidinopentiophenone",
+    "synonyms": [
+      "2-Metyl-α-PVP",
+      "ortho-Methyl-α-PVP"
+    ],
+    "formula": "C16H23NO",
+    "molarMass": 245.36,
+    "CAS": "1346602-35-6",
+    "SMILES": "CCCC(C(=O)C1=CC=CC=C1C)N1CCCC1",
+    "category": "pirowaleron",
+    "class": "pirolidinokatynon",
+    "pharmacology": {
+      "mechanism": "NDRI",
+      "notes": "Metyl w pozycji 2 - zmniejszona aktywność"
+    },
+    "properties": {
+      "appearance": "biały proszek"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "3-Me-α-PVP",
+    "nameEN": "3-Methyl-α-pyrrolidinopentiophenone",
+    "synonyms": [
+      "3-Metyl-α-PVP",
+      "3-Me-PVP"
+    ],
+    "formula": "C16H23NO",
+    "molarMass": 245.36,
+    "CAS": "2097724-94-4",
+    "SMILES": "CCCC(C(=O)C1=CC(C)=CC=C1)N1CCCC1",
+    "category": "pirowaleron",
+    "pharmacology": {
+      "mechanism": "NDRI"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "4-Me-α-PVP",
+    "nameEN": "4-Methyl-α-pyrrolidinopentiophenone",
+    "synonyms": [
+      "MOPVP",
+      "4-Me-PVP"
+    ],
+    "formula": "C16H23NO",
+    "molarMass": 245.36,
+    "CAS": "850351-98-5",
+    "SMILES": "CCCC(C(=O)C1=CC=C(C)C=C1)N1CCCC1",
+    "category": "pirowaleron",
+    "pharmacology": {
+      "mechanism": "NDRI",
+      "IC50_DAT": "~20 nM"
+    },
+    "dosage": {
+      "common": "5-15 mg"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "Pyrowalerone",
+    "nameEN": "Pyrovalerone",
+    "synonyms": [
+      "MPCF",
+      "Centroton"
+    ],
+    "formula": "C16H23NO",
+    "molarMass": 245.36,
+    "CAS": "3563-49-3",
+    "SMILES": "CCCC(C(=O)C1=CC=C(C)C=C1)N1CCCC1",
+    "category": "pirowaleron",
+    "class": "oryginalna molekuła PVP",
+    "pharmacology": {
+      "mechanism": "NDRI",
+      "notes": "Historycznie używany jako anorektyk"
+    },
+    "properties": {
+      "appearance": "biały proszek"
+    },
+    "legality": "kontrolowana",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "Metamfetamina",
+    "nameEN": "Methamphetamine",
+    "synonyms": [
+      "Meth",
+      "Crystal",
+      "Ice",
+      "Pervitin",
+      "Desoxyn"
+    ],
+    "formula": "C10H15N",
+    "molarMass": 149.23,
+    "CAS": "537-46-2",
+    "SMILES": "CC(CC1=CC=CC=C1)NC",
+    "category": "amfetamina",
+    "class": "fenyloetyloamina",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE/5-HT + słaby inhibitor MAO",
+      "EC50_DA": "24.5 nM",
+      "EC50_NE": "12.3 nM",
+      "EC50_5HT": "736 nM",
+      "notes": "N-metylowa amfetamina, zwiększona penetracja BBB"
+    },
+    "properties": {
+      "appearance": "białe kryształy lub proszek",
+      "taste": "gorzki",
+      "meltingPoint": "170-175°C (d-izomer HCl)",
+      "boilingPoint": "212°C",
+      "pKa": "10.1"
+    },
+    "dosage": {
+      "threshold": "5 mg",
+      "light": "5-15 mg",
+      "common": "15-30 mg",
+      "strong": "30-60 mg",
+      "heavy": ">60 mg"
+    },
+    "effects": {
+      "onset": "20-70 min (doustnie)",
+      "duration": "8-12h",
+      "character": "Intensywna stymulacja, euforia, energia"
+    },
+    "legality": "nielegalna w Polsce (kontrolowana medycznie w niektórych krajach)",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "Amfetamina",
+    "nameEN": "Amphetamine",
+    "synonyms": [
+      "Speed",
+      "Pep",
+      "Amfa",
+      "Adderall (mieszanka)"
+    ],
+    "formula": "C9H13N",
+    "molarMass": 135.21,
+    "CAS": "300-62-9",
+    "SMILES": "CC(CC1=CC=CC=C1)N",
+    "category": "amfetamina",
+    "class": "fenyloetyloamina",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE + słaby uwalniacz 5-HT",
+      "EC50_DA": "24.8 nM",
+      "EC50_NE": "7.07 nM",
+      "EC50_5HT": "1765 nM"
+    },
+    "properties": {
+      "appearance": "biały proszek (pasta na ulicy)",
+      "meltingPoint": "300°C (siarczan)",
+      "pKa": "9.9"
+    },
+    "dosage": {
+      "threshold": "5-10 mg",
+      "light": "10-25 mg",
+      "common": "25-50 mg",
+      "strong": "50-75 mg"
+    },
+    "effects": {
+      "duration": "4-8h"
+    },
+    "legality": "nielegalna w Polsce (poza ADHD - Attentin)",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "4-Metyloamfetamina",
+    "nameEN": "4-Methylamphetamine",
+    "synonyms": [
+      "4-MA",
+      "para-Metyloamfetamina",
+      "PAL-313"
+    ],
+    "formula": "C10H15N",
+    "molarMass": 149.23,
+    "CAS": "64-55-1",
+    "SMILES": "CC(CC1=CC=C(C)C=C1)N",
+    "category": "amfetamina",
+    "class": "fenyloetyloamina",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE/5-HT",
+      "EC50_DA": "44 nM",
+      "EC50_5HT": "53 nM",
+      "notes": "Silniejszy efekt serotoninowy niż amfetamina"
+    },
+    "properties": {
+      "appearance": "biały proszek"
+    },
+    "dosage": {
+      "common": "50-100 mg"
+    },
+    "effects": {
+      "duration": "4-6h",
+      "character": "Stymulacja + empatia"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "2-Metyloamfetamina",
+    "nameEN": "2-Methylamphetamine",
+    "synonyms": [
+      "Ortetamina",
+      "2-MA",
+      "ortho-Metyloamfetamina"
+    ],
+    "formula": "C10H15N",
+    "molarMass": 149.23,
+    "CAS": "5580-32-5",
+    "SMILES": "CC(CC1=CC=CC=C1C)N",
+    "category": "amfetamina",
+    "class": "fenyloetyloamina",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE",
+      "notes": "Metyl w pozycji 2 - zawada steryczna zmniejsza aktywność"
+    },
+    "properties": {
+      "appearance": "biały proszek"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "3-Metyloamfetamina",
+    "nameEN": "3-Methylamphetamine",
+    "synonyms": [
+      "3-MA",
+      "meta-Metyloamfetamina"
+    ],
+    "formula": "C10H15N",
+    "molarMass": 149.23,
+    "CAS": "15266-36-1",
+    "SMILES": "CC(CC1=CC(C)=CC=C1)N",
+    "category": "amfetamina",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "3-FMA",
+    "nameEN": "3-Fluoromethamphetamine",
+    "synonyms": [
+      "3-Fluorometamfetamina",
+      "3-FMA"
+    ],
+    "formula": "C10H14FN",
+    "molarMass": 167.23,
+    "CAS": "1782574-23-5",
+    "SMILES": "CC(CC1=CC(F)=CC=C1)NC",
+    "category": "fluoroamfetamina",
+    "class": "fenyloetyloamina",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE/5-HT",
+      "notes": "Fluor zwiększa lipofilność"
+    },
+    "properties": {
+      "appearance": "biały proszek"
+    },
+    "dosage": {
+      "light": "15-25 mg",
+      "common": "25-50 mg",
+      "strong": "50-75 mg"
+    },
+    "effects": {
+      "duration": "6-10h"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "4-FA",
+    "nameEN": "4-Fluoroamphetamine",
+    "synonyms": [
+      "4-Fluoroamfetamina",
+      "4-FA",
+      "para-Fluoroamfetamina",
+      "Flux"
+    ],
+    "formula": "C9H12FN",
+    "molarMass": 153.2,
+    "CAS": "459-02-9",
+    "SMILES": "CC(CC1=CC=C(F)C=C1)N",
+    "category": "fluoroamfetamina",
+    "class": "fenyloetyloamina",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE/5-HT",
+      "EC50_DA": "52 nM",
+      "EC50_5HT": "939 nM",
+      "notes": "Pośredni profil między amfetaminą a MDMA"
+    },
+    "properties": {
+      "appearance": "biały proszek",
+      "taste": "gorzki"
+    },
+    "dosage": {
+      "threshold": "30-50 mg",
+      "light": "50-90 mg",
+      "common": "90-150 mg",
+      "strong": "150-200 mg"
+    },
+    "effects": {
+      "duration": "4-6h",
+      "character": "Stymulacja z lekką empatią"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "2-FA",
+    "nameEN": "2-Fluoroamphetamine",
+    "synonyms": [
+      "2-Fluoroamfetamina",
+      "2-FA"
+    ],
+    "formula": "C9H12FN",
+    "molarMass": 153.2,
+    "CAS": "1716-60-5",
+    "SMILES": "CC(CC1=CC=CC=C1F)N",
+    "category": "fluoroamfetamina",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE"
+    },
+    "dosage": {
+      "common": "20-50 mg"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "PMA",
+    "nameEN": "para-Methoxyamphetamine",
+    "synonyms": [
+      "para-Metoksyamfetamina",
+      "PMA",
+      "Death",
+      "Dr. Death"
+    ],
+    "formula": "C10H15NO",
+    "molarMass": 165.23,
+    "CAS": "64-13-1",
+    "SMILES": "CC(CC1=CC=C(OC)C=C1)N",
+    "category": "metoksyamfetamina",
+    "class": "fenyloetyloamina",
+    "pharmacology": {
+      "mechanism": "Selektywny uwalniacz 5-HT + inhibitor MAO-A",
+      "EC50_5HT": "13.9 nM",
+      "EC50_DA": "7720 nM",
+      "notes": "BARDZO niebezpieczna - selektywna dla serotoniny, inhibicja MAO"
+    },
+    "properties": {
+      "appearance": "biały proszek",
+      "taste": "gorzki"
+    },
+    "dosage": {
+      "WARNING": "BARDZO TOKSYCZNA - wiele zgonów!",
+      "threshold": "25-50 mg",
+      "dangerous": ">75 mg"
+    },
+    "effects": {
+      "onset": "1-2h (powolne!)",
+      "duration": "6-10h",
+      "character": "Słaba euforia, hipertermia, toksyczność"
+    },
+    "toxicity": {
+      "risks": [
+        "zespół serotoninowy",
+        "hipertermia",
+        "śmierć"
+      ],
+      "notes": "Często błędnie sprzedawana jako MDMA"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "PMMA",
+    "nameEN": "para-Methoxymethamphetamine",
+    "synonyms": [
+      "para-Metoksymetamfetamina",
+      "PMMA"
+    ],
+    "formula": "C11H17NO",
+    "molarMass": 179.26,
+    "CAS": "3398-68-3",
+    "SMILES": "CC(CC1=CC=C(OC)C=C1)NC",
+    "category": "metoksyamfetamina",
+    "pharmacology": {
+      "mechanism": "Uwalniacz 5-HT + inhibitor MAO",
+      "notes": "RÓWNIE NIEBEZPIECZNA jak PMA"
+    },
+    "toxicity": {
+      "WARNING": "WYSOKA TOKSYCZNOŚĆ - wiele zgonów"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "4-MTA",
+    "nameEN": "4-Methylthioamphetamine",
+    "synonyms": [
+      "4-Metylotioamfetamina",
+      "4-MTA",
+      "Flatliners"
+    ],
+    "formula": "C10H15NS",
+    "molarMass": 181.3,
+    "CAS": "14116-06-4",
+    "SMILES": "CC(CC1=CC=C(SC)C=C1)N",
+    "category": "tioamfetamina",
+    "pharmacology": {
+      "mechanism": "Selektywny uwalniacz 5-HT",
+      "EC50_5HT": "14 nM",
+      "notes": "Bardzo selektywna dla serotoniny - NIEBEZPIECZNA"
+    },
+    "toxicity": {
+      "WARNING": "WYSOKA TOKSYCZNOŚĆ - zespół serotoninowy"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "MDA",
+    "nameEN": "3,4-Methylenedioxyamphetamine",
+    "synonyms": [
+      "Metylenodioksyamfetamina",
+      "MDA",
+      "Sally",
+      "Sass",
+      "Tenamfetamina"
+    ],
+    "formula": "C10H13NO2",
+    "molarMass": 179.22,
+    "CAS": "4764-17-4",
+    "SMILES": "CC(CC1=CC2=C(C=C1)OCO2)N",
+    "category": "metylendioksyamfetamina",
+    "class": "empatogen",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE/5-HT",
+      "EC50_DA": "190 nM",
+      "EC50_5HT": "160 nM",
+      "notes": "Prekursor i metabolit MDMA, bardziej psychodeliczny"
+    },
+    "properties": {
+      "appearance": "biały lub brązowy proszek",
+      "meltingPoint": "187-188°C"
+    },
+    "dosage": {
+      "light": "40-60 mg",
+      "common": "60-100 mg",
+      "strong": "100-145 mg"
+    },
+    "effects": {
+      "duration": "5-8h",
+      "character": "Empatia, stymulacja, wizje przy wyższych dawkach"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "MDMA",
+    "nameEN": "3,4-Methylenedioxymethamphetamine",
+    "synonyms": [
+      "Ecstasy",
+      "Molly",
+      "XTC",
+      "E",
+      "Adam"
+    ],
+    "formula": "C11H15NO2",
+    "molarMass": 193.25,
+    "CAS": "42542-10-9",
+    "SMILES": "CC(CC1=CC2=C(C=C1)OCO2)NC",
+    "category": "metylendioksyamfetamina",
+    "class": "empatogen",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE/5-HT (głównie 5-HT)",
+      "EC50_DA": "278 nM",
+      "EC50_NE": "136 nM",
+      "EC50_5HT": "72 nM",
+      "notes": "Klasyczny empatogen"
+    },
+    "properties": {
+      "appearance": "białe kryształy lub kolorowe tabletki",
+      "meltingPoint": "153°C (HCl)",
+      "pKa": "9.9"
+    },
+    "dosage": {
+      "threshold": "30-40 mg",
+      "light": "40-75 mg",
+      "common": "75-125 mg",
+      "strong": "125-175 mg"
+    },
+    "effects": {
+      "onset": "30-60 min",
+      "peak": "1.5-2.5h",
+      "duration": "3-5h",
+      "character": "Empatia, euforia, energia, miłość"
+    },
+    "legality": "nielegalna w Polsce (badania kliniczne PTSD)",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "MDEA",
+    "nameEN": "3,4-Methylenedioxy-N-ethylamphetamine",
+    "synonyms": [
+      "MDE",
+      "Eve"
+    ],
+    "formula": "C12H17NO2",
+    "molarMass": 207.27,
+    "CAS": "82801-81-8",
+    "SMILES": "CCNC(C)CC1=CC2=C(C=C1)OCO2",
+    "category": "metylendioksyamfetamina",
+    "class": "empatogen",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE/5-HT",
+      "notes": "N-etylowy analog MDMA, łagodniejszy"
+    },
+    "dosage": {
+      "common": "100-150 mg"
+    },
+    "effects": {
+      "duration": "3-5h"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "MBDB",
+    "nameEN": "N-Methyl-1,3-benzodioxolylbutanamine",
+    "synonyms": [
+      "Methylbenzodioxolylbutanamine",
+      "Eden"
+    ],
+    "formula": "C12H17NO2",
+    "molarMass": 207.27,
+    "CAS": "103818-46-8",
+    "SMILES": "CCC(CC1=CC2=C(C=C1)OCO2)NC",
+    "category": "metylendioksyamfetamina",
+    "class": "empatogen",
+    "pharmacology": {
+      "mechanism": "Uwalniacz 5-HT",
+      "notes": "Mniej stymulujący od MDMA, więcej empatii"
+    },
+    "dosage": {
+      "common": "150-200 mg"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "5-MAPB",
+    "nameEN": "5-(2-Methylaminopropyl)benzofuran",
+    "synonyms": [
+      "5-MAPB"
+    ],
+    "formula": "C12H15NO",
+    "molarMass": 189.25,
+    "CAS": "1354631-77-8",
+    "SMILES": "CC(CC1=CC2=C(C=C1)OC=C2)NC",
+    "category": "benzofuran",
+    "class": "empatogen",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE/5-HT",
+      "EC50_DA": "123 nM",
+      "EC50_5HT": "121 nM",
+      "notes": "Zamiennik MDMA, bardzo podobny profil"
+    },
+    "dosage": {
+      "light": "30-50 mg",
+      "common": "50-80 mg",
+      "strong": "80-100 mg"
+    },
+    "effects": {
+      "duration": "4-6h"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "6-APB",
+    "nameEN": "6-(2-Aminopropyl)benzofuran",
+    "synonyms": [
+      "Benzofury",
+      "6-APB"
+    ],
+    "formula": "C11H13NO",
+    "molarMass": 175.23,
+    "CAS": "286834-81-9",
+    "SMILES": "CC(CC1=CC2=C(OC=C2)C=C1)N",
+    "category": "benzofuran",
+    "class": "empatogen",
+    "pharmacology": {
+      "mechanism": "Uwalniacz 5-HT + agonista 5-HT2",
+      "notes": "Dłuższe działanie od MDMA, psychodeliczny"
+    },
+    "dosage": {
+      "common": "75-125 mg"
+    },
+    "effects": {
+      "duration": "6-10h"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "5-APB",
+    "nameEN": "5-(2-Aminopropyl)benzofuran",
+    "synonyms": [
+      "5-APB"
+    ],
+    "formula": "C11H13NO",
+    "molarMass": 175.23,
+    "CAS": "286834-84-2",
+    "SMILES": "CC(CC1=CC2=C(C=C1)OC=C2)N",
+    "category": "benzofuran",
+    "class": "empatogen",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/5-HT"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "Metkatynon",
+    "nameEN": "Methcathinone",
+    "synonyms": [
+      "Efedron",
+      "Cat",
+      "Jeff"
+    ],
+    "formula": "C10H13NO",
+    "molarMass": 163.22,
+    "CAS": "5650-44-2",
+    "SMILES": "CC(C(=O)C1=CC=CC=C1)NC",
+    "category": "katynon",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE",
+      "notes": "Podstawowy metkatynon bez podstawników"
+    },
+    "properties": {
+      "appearance": "biały proszek"
+    },
+    "dosage": {
+      "common": "50-100 mg"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "Katynon",
+    "nameEN": "Cathinone",
+    "synonyms": [
+      "β-ketoamfetamina",
+      "Norefedron"
+    ],
+    "formula": "C9H11NO",
+    "molarMass": 149.19,
+    "CAS": "71031-15-7",
+    "SMILES": "CC(C(=O)C1=CC=CC=C1)N",
+    "category": "katynon naturalny",
+    "class": "β-keto-amfetamina",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE",
+      "notes": "Naturalny alkaloid z Catha edulis (khat)"
+    },
+    "properties": {
+      "appearance": "niestabilny (w roślinie)",
+      "source": "Khat (Catha edulis)"
+    },
+    "legality": "kontrolowana w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "Bufedron",
+    "nameEN": "Buphedrone",
+    "synonyms": [
+      "α-Metyloaminobutyrofenon",
+      "MABP"
+    ],
+    "formula": "C11H15NO",
+    "molarMass": 177.24,
+    "CAS": "408332-79-6",
+    "SMILES": "CCC(C(=O)C1=CC=CC=C1)NC",
+    "category": "syntetyczny katynon",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE"
+    },
+    "properties": {
+      "appearance": "biały proszek"
+    },
+    "dosage": {
+      "common": "50-150 mg"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "4-Metylobufedron",
+    "nameEN": "4-Methylbuphedrone",
+    "synonyms": [
+      "4-Me-MABP",
+      "4-MeMABP"
+    ],
+    "formula": "C12H17NO",
+    "molarMass": 191.27,
+    "CAS": "2097724-95-5",
+    "SMILES": "CCC(C(=O)C1=CC=C(C)C=C1)NC",
+    "category": "syntetyczny katynon",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE/5-HT"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "Butylon",
+    "nameEN": "Butylone",
+    "synonyms": [
+      "bk-MBDB",
+      "B1"
+    ],
+    "formula": "C12H15NO3",
+    "molarMass": 221.25,
+    "CAS": "802575-11-7",
+    "SMILES": "CCC(C(=O)C1=CC2=C(C=C1)OCO2)NC",
+    "category": "metylendioksykatynon",
+    "class": "β-keto-MBDB",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE/5-HT",
+      "notes": "β-keto analog MBDB"
+    },
+    "dosage": {
+      "common": "100-150 mg"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "Etylon",
+    "nameEN": "Ethylone",
+    "synonyms": [
+      "bk-MDEA",
+      "MDEC"
+    ],
+    "formula": "C12H15NO3",
+    "molarMass": 221.25,
+    "CAS": "1112937-64-0",
+    "SMILES": "CCNC(C)(C(=O)C1=CC2=C(C=C1)OCO2)C",
+    "category": "metylendioksykatynon",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE/5-HT"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "Metylon",
+    "nameEN": "Methylone",
+    "synonyms": [
+      "bk-MDMA",
+      "M1"
+    ],
+    "formula": "C11H13NO3",
+    "molarMass": 207.23,
+    "CAS": "186028-79-5",
+    "SMILES": "CC(C(=O)C1=CC2=C(C=C1)OCO2)NC",
+    "category": "metylendioksykatynon",
+    "class": "β-keto-MDMA",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE/5-HT",
+      "EC50_DA": "133 nM",
+      "EC50_5HT": "242 nM",
+      "notes": "β-keto analog MDMA"
+    },
+    "dosage": {
+      "light": "60-100 mg",
+      "common": "100-200 mg",
+      "strong": "200-300 mg"
+    },
+    "effects": {
+      "duration": "2-4h",
+      "character": "Empatia, stymulacja (krótsze od MDMA)"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "Pentylon",
+    "nameEN": "Pentylone",
+    "synonyms": [
+      "bk-MBDP",
+      "β-Keto-MBDP"
+    ],
+    "formula": "C13H17NO3",
+    "molarMass": 235.28,
+    "CAS": "698963-77-8",
+    "SMILES": "CCCC(C(=O)C1=CC2=C(C=C1)OCO2)NC",
+    "category": "metylendioksykatynon",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE/5-HT"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "N-Acetyl-3-MMC",
+    "nameEN": "N-Acetyl-3-methylmethcathinone",
+    "synonyms": [
+      "3-MMC-acetamid"
+    ],
+    "formula": "C13H17NO2",
+    "molarMass": 219.28,
+    "CAS": "nieznany",
+    "SMILES": "CC(C(=O)C1=CC(C)=CC=C1)NC(C)=O",
+    "category": "metabolit/prolek",
+    "pharmacology": {
+      "mechanism": "Prolek 3-MMC (wymaga deacetylacji)",
+      "notes": "Nieaktywny sam w sobie, konwertowany do 3-MMC"
+    },
+    "legality": "szara strefa",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "α-PPP",
+    "nameEN": "alpha-Pyrrolidinopropiophenone",
+    "synonyms": [
+      "α-PPP"
+    ],
+    "formula": "C13H17NO",
+    "molarMass": 203.28,
+    "CAS": "19134-50-0",
+    "SMILES": "CC(C(=O)C1=CC=CC=C1)N1CCCC1",
+    "category": "pirowaleron",
+    "pharmacology": {
+      "mechanism": "NDRI",
+      "notes": "Podstawowy pirowaleron (propyl)"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "α-PBP",
+    "nameEN": "alpha-Pyrrolidinobutiophenone",
+    "synonyms": [
+      "α-PBP"
+    ],
+    "formula": "C14H19NO",
+    "molarMass": 217.31,
+    "CAS": "13415-57-1",
+    "SMILES": "CCC(C(=O)C1=CC=CC=C1)N1CCCC1",
+    "category": "pirowaleron",
+    "pharmacology": {
+      "mechanism": "NDRI"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "MDPHP",
+    "nameEN": "3,4-Methylenedioxy-α-pyrrolidinohexiophenone",
+    "synonyms": [
+      "MDPHP",
+      "Monkey Dust"
+    ],
+    "formula": "C17H23NO3",
+    "molarMass": 289.37,
+    "CAS": "776994-64-0",
+    "SMILES": "CCCCC(C(=O)C1=CC2=C(C=C1)OCO2)N1CCCC1",
+    "category": "metylendioksypirowaleron",
+    "pharmacology": {
+      "mechanism": "NDRI",
+      "notes": "Długi łańcuch + metylendioksy"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "Eutylon",
+    "nameEN": "Eutylone",
+    "synonyms": [
+      "bk-EBDB",
+      "N-Ethylbutylone"
+    ],
+    "formula": "C13H17NO3",
+    "molarMass": 235.28,
+    "CAS": "802855-66-9",
+    "SMILES": "CCNC(CC)(C(=O)C1=CC2=C(C=C1)OCO2)",
+    "category": "metylendioksykatynon",
+    "pharmacology": {
+      "mechanism": "Uwalniacz DA/NE/5-HT"
+    },
+    "dosage": {
+      "common": "100-200 mg"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  },
+  {
+    "name": "Dibutylon",
+    "nameEN": "Dibutylone",
+    "synonyms": [
+      "bk-DMBDB"
+    ],
+    "formula": "C13H17NO3",
+    "molarMass": 235.28,
+    "CAS": "802286-83-5",
+    "SMILES": "CCC(C(=O)C1=CC2=C(C=C1)OCO2)N(C)C",
+    "category": "metylendioksykatynon",
+    "pharmacology": {
+      "mechanism": "NDRI + uwalniacz"
+    },
+    "legality": "nielegalna w Polsce",
+    "_source": "cathinonesDatabase"
+  }
+]

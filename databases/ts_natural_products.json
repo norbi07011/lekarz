@@ -1,0 +1,675 @@
+[
+  {
+    "id": "limonene",
+    "name": "(R)-Limonene",
+    "namePL": "Limonen",
+    "synonyms": [
+      "D-Limonene",
+      "Dipentene"
+    ],
+    "cas": "5989-27-5",
+    "formula": "C10H16",
+    "smiles": "CC1=CCC(CC1)C(=C)C",
+    "molecularWeight": 136.23,
+    "logP": 4.38,
+    "tpsa": 0,
+    "boilingPoint": "176°C",
+    "density": 0.84,
+    "category": [
+      "organic",
+      "terpene"
+    ],
+    "source": "natural",
+    "description": "Monoterpen, główny składnik olejku pomarańczowego",
+    "uses": [
+      "aromat",
+      "rozpuszczalnik ekologiczny",
+      "składnik kosmetyków"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "beta_caryophyllene",
+    "name": "β-Caryophyllene",
+    "namePL": "β-Kariofilen",
+    "synonyms": [
+      "BCP",
+      "Trans-caryophyllene"
+    ],
+    "cas": "87-44-5",
+    "formula": "C15H24",
+    "smiles": "CC1=CCC2C(C1)C2(C)CCC=C(C)C",
+    "molecularWeight": 204.35,
+    "logP": 4.73,
+    "tpsa": 0,
+    "boilingPoint": "262°C",
+    "category": [
+      "organic",
+      "terpene"
+    ],
+    "source": "natural",
+    "description": "Seskwiterpen z czarnego pieprzu i konopi, agonista CB2",
+    "uses": [
+      "aromat",
+      "przeciwzapalny",
+      "antyoksydant"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "linalool",
+    "name": "Linalool",
+    "namePL": "Linalol",
+    "synonyms": [
+      "Linalyl alcohol",
+      "3,7-Dimethylocta-1,6-dien-3-ol"
+    ],
+    "cas": "78-70-6",
+    "formula": "C10H18O",
+    "smiles": "CC(=CCCC(C)(C=C)O)C",
+    "molecularWeight": 154.25,
+    "logP": 2.97,
+    "tpsa": 20.23,
+    "boilingPoint": "198°C",
+    "category": [
+      "organic",
+      "terpene"
+    ],
+    "source": "natural",
+    "description": "Monoterpenol z lawendy, o działaniu uspokajającym",
+    "uses": [
+      "perfumeria",
+      "aromaterapia",
+      "środki owadobójcze"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "menthol",
+    "name": "Menthol",
+    "namePL": "Mentol",
+    "synonyms": [
+      "Peppermint camphor",
+      "L-Menthol"
+    ],
+    "cas": "2216-51-5",
+    "formula": "C10H20O",
+    "smiles": "C[C@H]1CC[C@@H](C(C)C)[C@H](O)C1",
+    "molecularWeight": 156.27,
+    "logP": 3.2,
+    "tpsa": 20.23,
+    "meltingPoint": "42-45°C",
+    "category": [
+      "organic",
+      "terpene"
+    ],
+    "source": "natural",
+    "description": "Monoterpenol z mięty, uczucie chłodu przez aktywację TRPM8",
+    "uses": [
+      "farmaceutyki",
+      "kosmetyki",
+      "przemysł spożywczy"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "thymol",
+    "name": "Thymol",
+    "namePL": "Tymol",
+    "synonyms": [
+      "2-Isopropyl-5-methylphenol"
+    ],
+    "cas": "89-83-8",
+    "formula": "C10H14O",
+    "smiles": "CC(C)C1=CC(C)=CC=C1O",
+    "molecularWeight": 150.22,
+    "logP": 3.3,
+    "tpsa": 20.23,
+    "meltingPoint": "49-51°C",
+    "category": [
+      "organic",
+      "terpene",
+      "phenolic"
+    ],
+    "source": "natural",
+    "description": "Fenolowy monoterpen z tymianku, silny antyseptyk",
+    "uses": [
+      "antyseptyk",
+      "środki do płukania jamy ustnej",
+      "konserwant"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "camphor",
+    "name": "Camphor",
+    "namePL": "Kamfora",
+    "synonyms": [
+      "2-Bornanone",
+      "1,7,7-Trimethylbicyclo[2.2.1]heptan-2-one"
+    ],
+    "cas": "76-22-2",
+    "formula": "C10H16O",
+    "smiles": "CC1(C2CCC1(C(=O)C2)C)C",
+    "molecularWeight": 152.23,
+    "logP": 2.38,
+    "tpsa": 17.07,
+    "meltingPoint": "175-177°C",
+    "category": [
+      "organic",
+      "terpene"
+    ],
+    "source": "natural",
+    "ghs": {
+      "hazardClass": [
+        "Flammable solid",
+        "Acute toxicity"
+      ],
+      "pictograms": [
+        "GHS02",
+        "GHS07"
+      ],
+      "signalWord": "Danger"
+    },
+    "description": "Bicykliczny monoterpen z drzewa kamforowego",
+    "uses": [
+      "maści rozgrzewające",
+      "środki przeciwświądowe",
+      "plastyfikator"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "kaempferol",
+    "name": "Kaempferol",
+    "namePL": "Kemferol",
+    "synonyms": [
+      "3,5,7-Trihydroxy-2-(4-hydroxyphenyl)-4H-chromen-4-one"
+    ],
+    "cas": "520-18-3",
+    "formula": "C15H10O6",
+    "smiles": "OC1=CC=C(C=C1)C2=C(O)C(=O)C3=C(O)C=C(O)C=C3O2",
+    "molecularWeight": 286.24,
+    "logP": 1.9,
+    "tpsa": 111.13,
+    "meltingPoint": "276-278°C",
+    "category": [
+      "organic",
+      "flavonoid"
+    ],
+    "source": "natural",
+    "description": "Flawonol z brokułów, jabłek, herbaty - silny antyoksydant",
+    "uses": [
+      "suplementacja",
+      "barwnik naturalny",
+      "badania przeciwnowotworowe"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "luteolin",
+    "name": "Luteolin",
+    "namePL": "Luteolina",
+    "synonyms": [
+      "3',4',5,7-Tetrahydroxyflavone"
+    ],
+    "cas": "491-70-3",
+    "formula": "C15H10O6",
+    "smiles": "OC1=CC(O)=C2C(=O)C=C(OC2=C1)C3=CC(O)=C(O)C=C3",
+    "molecularWeight": 286.24,
+    "logP": 2.53,
+    "tpsa": 111.13,
+    "meltingPoint": "328-330°C",
+    "category": [
+      "organic",
+      "flavonoid"
+    ],
+    "source": "natural",
+    "description": "Flawon z pietruszki, selera i mięty",
+    "uses": [
+      "przeciwzapalny",
+      "neuroprotekcyjny",
+      "badania antynowotworowe"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "apigenin",
+    "name": "Apigenin",
+    "namePL": "Apigenina",
+    "synonyms": [
+      "4',5,7-Trihydroxyflavone"
+    ],
+    "cas": "520-36-5",
+    "formula": "C15H10O5",
+    "smiles": "OC1=CC=C(C=C1)C2=CC(=O)C3=C(O)C=C(O)C=C3O2",
+    "molecularWeight": 270.24,
+    "logP": 2.92,
+    "tpsa": 90.9,
+    "meltingPoint": "345-350°C",
+    "category": [
+      "organic",
+      "flavonoid"
+    ],
+    "source": "natural",
+    "description": "Flawon z rumianku, pietruszki - działanie uspokajające",
+    "uses": [
+      "sedatywny (receptor GABA)",
+      "przeciwzapalny",
+      "badania onkologiczne"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "naringenin",
+    "name": "Naringenin",
+    "namePL": "Naringenina",
+    "synonyms": [
+      "4',5,7-Trihydroxyflavanone"
+    ],
+    "cas": "480-41-1",
+    "formula": "C15H12O5",
+    "smiles": "OC1=CC=C(C=C1)[C@@H]2CC(=O)C3=C(O)C=C(O)C=C3O2",
+    "molecularWeight": 272.25,
+    "logP": 2.52,
+    "tpsa": 86.99,
+    "meltingPoint": "251°C",
+    "category": [
+      "organic",
+      "flavonoid"
+    ],
+    "source": "natural",
+    "description": "Flawanonina z grejpfrutów, odpowiada za gorzki smak",
+    "uses": [
+      "antyoksydant",
+      "hepatoprotekcyjny",
+      "interakcje z lekami (CYP3A4)"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "hesperidin",
+    "name": "Hesperidin",
+    "namePL": "Hesperydyna",
+    "synonyms": [
+      "Citrinin",
+      "Hesperidin chalcone"
+    ],
+    "cas": "520-26-3",
+    "formula": "C28H34O15",
+    "smiles": "C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)OC2=CC(=C3C(=O)C[C@H](OC3=C2)C4=CC(=C(C=C4)OC)O)O)O)O)O[C@H]5[C@@H]([C@H]([C@@H]([C@H](O5)CO)O)O)O",
+    "molecularWeight": 610.56,
+    "logP": -0.31,
+    "tpsa": 234.29,
+    "meltingPoint": "250-255°C",
+    "category": [
+      "organic",
+      "flavonoid"
+    ],
+    "source": "natural",
+    "description": "Flawanonowy glikozyd z cytrusów, witamina P",
+    "uses": [
+      "niewydolność żylna",
+      "hemoroidy",
+      "wzmocnienie naczyń"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "berberine",
+    "name": "Berberine",
+    "namePL": "Berberyna",
+    "synonyms": [
+      "Berberine chloride",
+      "Natural Yellow 18"
+    ],
+    "cas": "2086-83-1",
+    "formula": "C20H18NO4+",
+    "smiles": "COC1=CC2=C(C=C1OC)C3=C([N+]4=C2C=CC5=CC6=C(OCO6)C=C45)C=CC(OC)=C3",
+    "molecularWeight": 336.36,
+    "logP": -1.5,
+    "tpsa": 40.8,
+    "meltingPoint": "145°C",
+    "category": [
+      "organic",
+      "alkaloid"
+    ],
+    "source": "natural",
+    "description": "Alkaloid izochinolinowy z berberysów, żółty barwnik",
+    "uses": [
+      "cukrzyca typu 2",
+      "hiperlipidemia",
+      "infekcje przewodu pokarmowego"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "piperine",
+    "name": "Piperine",
+    "namePL": "Piperyna",
+    "synonyms": [
+      "Bioperine",
+      "1-Piperoylpiperidine"
+    ],
+    "cas": "94-62-2",
+    "formula": "C17H19NO3",
+    "smiles": "O=C(/C=C/C=C/C1=CC2=C(OCO2)C=C1)N3CCCCC3",
+    "molecularWeight": 285.34,
+    "logP": 2.25,
+    "tpsa": 38.77,
+    "meltingPoint": "128-130°C",
+    "category": [
+      "organic",
+      "alkaloid"
+    ],
+    "source": "natural",
+    "description": "Alkaloid z pieprzu, odpowiada za ostry smak",
+    "uses": [
+      "zwiększa biodostępność (inhibitor CYP3A4, P-gp)",
+      "termogeneza"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "theobromine",
+    "name": "Theobromine",
+    "namePL": "Teobromina",
+    "synonyms": [
+      "3,7-Dimethylxanthine",
+      "Xantheose"
+    ],
+    "cas": "83-67-0",
+    "formula": "C7H8N4O2",
+    "smiles": "CN1C=NC2=C1C(=O)NC(=O)N2C",
+    "molecularWeight": 180.16,
+    "logP": -0.78,
+    "tpsa": 67.23,
+    "meltingPoint": "357°C",
+    "category": [
+      "organic",
+      "alkaloid"
+    ],
+    "source": "natural",
+    "description": "Alkaloid ksantynowy z kakao, słabszy niż kofeina",
+    "uses": [
+      "czekolada",
+      "słaby stymulant",
+      "diuretyk",
+      "rozszerzenie oskrzeli"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "colchicine",
+    "name": "Colchicine",
+    "namePL": "Kolchicyna",
+    "synonyms": [
+      "Colcrys"
+    ],
+    "cas": "64-86-8",
+    "formula": "C22H25NO6",
+    "smiles": "COC1=CC2=C(C(=C1)OC)[C@H](CC3=CC(=O)C(=CC=C23)OC)NC(=O)C",
+    "molecularWeight": 399.44,
+    "logP": 1.3,
+    "tpsa": 83.09,
+    "meltingPoint": "155-157°C",
+    "category": [
+      "organic",
+      "alkaloid",
+      "drug"
+    ],
+    "source": "natural",
+    "ghs": {
+      "hazardClass": [
+        "Acute toxicity",
+        "Reproductive toxicity"
+      ],
+      "pictograms": [
+        "GHS06",
+        "GHS08"
+      ],
+      "signalWord": "Danger",
+      "hStatements": [
+        "H300",
+        "H310",
+        "H360"
+      ]
+    },
+    "description": "Alkaloid z zimowitu jesiennego, lek na dnę moczanową",
+    "drugInfo": {
+      "drugBank": "DB01394",
+      "atcCode": "M04AC01",
+      "indication": "Dna moczanowa, choroba Behçeta, gorączka śródziemnomorska",
+      "mechanism": "Inhibitor polimeryzacji tubuliny"
+    },
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "vincristine",
+    "name": "Vincristine",
+    "namePL": "Winkrystyna",
+    "synonyms": [
+      "Oncovin",
+      "Leurocristine"
+    ],
+    "cas": "57-22-7",
+    "formula": "C46H56N4O10",
+    "smiles": "CCC1(CC2CC(C3=C(CCN(C2)C1)C4=CC=CC=C4N3)(C5=C(C=C6C(=C5)[C@]78CCN9[C@H]7[C@@](C=CC9)([C@H]([C@@]([C@@H]8N6C=O)(C(=O)OC)O)OC(=O)C)CC)OC)C(=O)OC)O",
+    "molecularWeight": 824.96,
+    "logP": 2.82,
+    "tpsa": 171.18,
+    "category": [
+      "organic",
+      "alkaloid",
+      "drug"
+    ],
+    "source": "natural",
+    "ghs": {
+      "hazardClass": [
+        "Carcinogenicity",
+        "Reproductive toxicity"
+      ],
+      "pictograms": [
+        "GHS06",
+        "GHS08"
+      ],
+      "signalWord": "Danger"
+    },
+    "description": "Alkaloid barwinka, lek przeciwnowotworowy",
+    "drugInfo": {
+      "drugBank": "DB00541",
+      "atcCode": "L01CA02",
+      "indication": "Białaczki, chłoniaki, guzy lite u dzieci",
+      "mechanism": "Inhibitor polimeryzacji tubuliny, zatrzymanie mitozy"
+    },
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "gallic_acid",
+    "name": "Gallic acid",
+    "namePL": "Kwas galusowy",
+    "synonyms": [
+      "3,4,5-Trihydroxybenzoic acid"
+    ],
+    "cas": "149-91-7",
+    "formula": "C7H6O5",
+    "smiles": "OC(=O)C1=CC(O)=C(O)C(O)=C1",
+    "molecularWeight": 170.12,
+    "logP": 0.7,
+    "tpsa": 97.99,
+    "meltingPoint": "250°C (rozkład)",
+    "category": [
+      "organic",
+      "phenolic"
+    ],
+    "source": "natural",
+    "description": "Kwas fenolowy, prekursor tanin",
+    "uses": [
+      "antyoksydant",
+      "przemysł garbarki",
+      "atramenty"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "ellagic_acid",
+    "name": "Ellagic acid",
+    "namePL": "Kwas elagowy",
+    "synonyms": [
+      "Benzoaric acid",
+      "Lagistase"
+    ],
+    "cas": "476-66-4",
+    "formula": "C14H6O8",
+    "smiles": "OC1=CC2=C3C(=C1O)OC(=O)C4=CC(O)=C(O)C(=C34)C(=O)O2",
+    "molecularWeight": 302.19,
+    "logP": 1.05,
+    "tpsa": 141.34,
+    "meltingPoint": ">360°C",
+    "category": [
+      "organic",
+      "phenolic"
+    ],
+    "source": "natural",
+    "description": "Polifenol z malin, truskawek, granatów",
+    "uses": [
+      "antyoksydant",
+      "badania przeciwnowotworowe",
+      "suplementacja"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "chlorogenic_acid",
+    "name": "Chlorogenic acid",
+    "namePL": "Kwas chlorogenowy",
+    "synonyms": [
+      "5-O-Caffeoylquinic acid",
+      "CGA"
+    ],
+    "cas": "327-97-9",
+    "formula": "C16H18O9",
+    "smiles": "O[C@@H]1[C@H](OC(=O)/C=C/C2=CC(O)=C(O)C=C2)C[C@@](O)(C(=O)O)C[C@H]1O",
+    "molecularWeight": 354.31,
+    "logP": -0.36,
+    "tpsa": 164.75,
+    "meltingPoint": "207-209°C",
+    "category": [
+      "organic",
+      "phenolic"
+    ],
+    "source": "natural",
+    "description": "Główny polifenol kawy, silny antyoksydant",
+    "uses": [
+      "suplementy odchudzające",
+      "antyoksydant",
+      "ochrona wątroby"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "rosmarinic_acid",
+    "name": "Rosmarinic acid",
+    "namePL": "Kwas rozmarynowy",
+    "synonyms": [
+      "Rosemary acid"
+    ],
+    "cas": "20283-92-5",
+    "formula": "C18H16O8",
+    "smiles": "O[C@@H](CC1=CC(O)=C(O)C=C1)C(=O)O/C=C/C2=CC(O)=C(O)C=C2",
+    "molecularWeight": 360.31,
+    "logP": 1.82,
+    "tpsa": 144.52,
+    "meltingPoint": "171-175°C",
+    "category": [
+      "organic",
+      "phenolic"
+    ],
+    "source": "natural",
+    "description": "Ester kwasu kawowego, główny polifenol rozmarynu",
+    "uses": [
+      "przeciwzapalny",
+      "antyalergiczny",
+      "konserwant naturalny"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "stevioside",
+    "name": "Stevioside",
+    "namePL": "Stewiozyd",
+    "synonyms": [
+      "Stevia sweetener"
+    ],
+    "cas": "57817-89-7",
+    "formula": "C38H60O18",
+    "smiles": "C[C@]12CCC[C@@](C)(C1CC[C@]3(C2CC=C4[C@@]3(CC[C@@H]([C@H]4C)O[C@H]5[C@@H]([C@H]([C@@H]([C@H](O5)CO)O)O)O[C@H]6[C@@H]([C@H]([C@@H]([C@H](O6)CO)O)O)O)C)C(=O)O[C@H]7[C@@H]([C@H]([C@@H]([C@H](O7)CO)O)O)O)C",
+    "molecularWeight": 804.87,
+    "logP": -1.9,
+    "tpsa": 283.06,
+    "meltingPoint": "196-198°C",
+    "category": [
+      "organic",
+      "terpene"
+    ],
+    "source": "natural",
+    "description": "Diterpenowy glikozyd ze stewii, 300x słodszy od cukru",
+    "uses": [
+      "słodzik naturalny E960",
+      "bez kalorii",
+      "bezpieczny dla diabetyków"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "glycyrrhizin",
+    "name": "Glycyrrhizin",
+    "namePL": "Glicyryzyna",
+    "synonyms": [
+      "Glycyrrhizic acid",
+      "Licorice extract"
+    ],
+    "cas": "1405-86-3",
+    "formula": "C42H62O16",
+    "smiles": "Zbyt złożone - triterpenowy glikozyd",
+    "molecularWeight": 822.93,
+    "logP": 2.8,
+    "category": [
+      "organic",
+      "terpene"
+    ],
+    "source": "natural",
+    "description": "Triterpenowy saponin z lukrecji, 50x słodszy od cukru",
+    "uses": [
+      "słodzik E958",
+      "wrzody żołądka",
+      "kaszel - wykrztuśny"
+    ],
+    "_source": "extendedDatabase"
+  },
+  {
+    "id": "ginsenoside_rg1",
+    "name": "Ginsenoside Rg1",
+    "namePL": "Ginsenozyd Rg1",
+    "synonyms": [
+      "Panaxoside Rg1"
+    ],
+    "cas": "22427-39-0",
+    "formula": "C42H72O14",
+    "smiles": "Triterpenowy saponin - zbyt złożony",
+    "molecularWeight": 801.01,
+    "logP": 1.2,
+    "category": [
+      "organic",
+      "terpene"
+    ],
+    "source": "natural",
+    "description": "Główny aktywny składnik żeń-szenia",
+    "uses": [
+      "adaptogen",
+      "poprawa funkcji poznawczych",
+      "antyoksydant"
+    ],
+    "_source": "extendedDatabase"
+  }
+]

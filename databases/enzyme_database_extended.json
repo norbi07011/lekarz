@@ -1,0 +1,481 @@
+{
+  "enzymes": [
+    {
+      "id": "enzyme_1",
+      "name": "CYP1A2",
+      "gene": "CYP1A2",
+      "type": "Cytochrome P450",
+      "location": "Liver",
+      "substrates": [
+        "Caffeine",
+        "Theophylline",
+        "Clozapine",
+        "Olanzapine",
+        "Melatonin",
+        "Tacrine"
+      ],
+      "inhibitors": [
+        "Fluvoxamine",
+        "Ciprofloxacin",
+        "Enoxacin",
+        "Cimetidine"
+      ],
+      "inducers": [
+        "Smoking",
+        "Omeprazole",
+        "Cruciferous vegetables",
+        "Charbroiled meat"
+      ],
+      "psychoactive_substrates": [
+        "Clozapine",
+        "Olanzapine",
+        "Melatonin"
+      ],
+      "source": "extended_enzyme_database"
+    },
+    {
+      "id": "enzyme_2",
+      "name": "CYP2B6",
+      "gene": "CYP2B6",
+      "type": "Cytochrome P450",
+      "location": "Liver",
+      "substrates": [
+        "Bupropion",
+        "Efavirenz",
+        "Ketamine",
+        "Methadone",
+        "Propofol"
+      ],
+      "inhibitors": [
+        "Ticlopidine",
+        "Clopidogrel",
+        "Sertraline"
+      ],
+      "inducers": [
+        "Rifampin",
+        "Phenobarbital",
+        "Carbamazepine"
+      ],
+      "psychoactive_substrates": [
+        "Bupropion",
+        "Ketamine",
+        "Methadone"
+      ],
+      "source": "extended_enzyme_database"
+    },
+    {
+      "id": "enzyme_3",
+      "name": "CYP2C9",
+      "gene": "CYP2C9",
+      "type": "Cytochrome P450",
+      "location": "Liver",
+      "substrates": [
+        "Warfarin",
+        "Phenytoin",
+        "NSAIDs",
+        "Losartan",
+        "THC"
+      ],
+      "inhibitors": [
+        "Fluconazole",
+        "Amiodarone",
+        "Fluoxetine"
+      ],
+      "inducers": [
+        "Rifampin",
+        "Phenobarbital"
+      ],
+      "psychoactive_substrates": [
+        "Phenytoin",
+        "THC"
+      ],
+      "source": "extended_enzyme_database"
+    },
+    {
+      "id": "enzyme_4",
+      "name": "CYP2C19",
+      "gene": "CYP2C19",
+      "type": "Cytochrome P450",
+      "location": "Liver",
+      "substrates": [
+        "Clopidogrel",
+        "PPIs",
+        "Diazepam",
+        "Citalopram",
+        "Escitalopram"
+      ],
+      "inhibitors": [
+        "Omeprazole",
+        "Fluconazole",
+        "Fluoxetine",
+        "Fluvoxamine"
+      ],
+      "inducers": [
+        "Rifampin",
+        "Phenytoin"
+      ],
+      "psychoactive_substrates": [
+        "Diazepam",
+        "Citalopram",
+        "Escitalopram",
+        "Sertraline"
+      ],
+      "source": "extended_enzyme_database"
+    },
+    {
+      "id": "enzyme_5",
+      "name": "CYP2D6",
+      "gene": "CYP2D6",
+      "type": "Cytochrome P450",
+      "location": "Liver",
+      "substrates": [
+        "Codeine\u2192Morphine",
+        "Tramadol",
+        "Oxycodone",
+        "Hydrocodone",
+        "Tamoxifen",
+        "Beta-blockers",
+        "Fluoxetine",
+        "Paroxetine",
+        "Venlafaxine",
+        "Risperidone",
+        "Aripiprazole",
+        "Haloperidol",
+        "Dextromethorphan",
+        "Amphetamine"
+      ],
+      "inhibitors": [
+        "Fluoxetine",
+        "Paroxetine",
+        "Quinidine",
+        "Bupropion",
+        "Duloxetine"
+      ],
+      "inducers": [
+        "Dexamethasone (weak)"
+      ],
+      "psychoactive_substrates": [
+        "Codeine",
+        "Tramadol",
+        "Oxycodone",
+        "Fluoxetine",
+        "Paroxetine",
+        "Risperidone",
+        "Aripiprazole",
+        "Amphetamine",
+        "MDMA"
+      ],
+      "note": "Highly polymorphic - poor/intermediate/extensive/ultra-rapid metabolizers",
+      "source": "extended_enzyme_database"
+    },
+    {
+      "id": "enzyme_6",
+      "name": "CYP3A4",
+      "gene": "CYP3A4",
+      "type": "Cytochrome P450",
+      "location": "Liver, GI",
+      "substrates": [
+        "Alprazolam",
+        "Diazepam",
+        "Midazolam",
+        "Triazolam",
+        "Fentanyl",
+        "Methadone",
+        "Quetiapine",
+        "Aripiprazole",
+        "Carbamazepine",
+        "Cyclosporine",
+        "Statins",
+        "HIV drugs"
+      ],
+      "inhibitors": [
+        "Ketoconazole",
+        "Grapefruit juice",
+        "Clarithromycin",
+        "Ritonavir",
+        "Cobicistat"
+      ],
+      "inducers": [
+        "Rifampin",
+        "Phenytoin",
+        "Carbamazepine",
+        "St. John's Wort",
+        "Phenobarbital"
+      ],
+      "psychoactive_substrates": [
+        "Alprazolam",
+        "Diazepam",
+        "Midazolam",
+        "Fentanyl",
+        "Methadone",
+        "Quetiapine",
+        "Buprenorphine"
+      ],
+      "source": "extended_enzyme_database"
+    },
+    {
+      "id": "enzyme_7",
+      "name": "CYP2E1",
+      "gene": "CYP2E1",
+      "type": "Cytochrome P450",
+      "location": "Liver",
+      "substrates": [
+        "Ethanol",
+        "Acetaminophen\u2192NAPQI",
+        "Isoniazid",
+        "Enflurane",
+        "Isoflurane"
+      ],
+      "inhibitors": [
+        "Disulfiram",
+        "Watercress",
+        "Garlic"
+      ],
+      "inducers": [
+        "Ethanol (chronic)",
+        "Isoniazid",
+        "Obesity"
+      ],
+      "psychoactive_substrates": [
+        "Ethanol"
+      ],
+      "note": "Produces toxic metabolite NAPQI from acetaminophen",
+      "source": "extended_enzyme_database"
+    },
+    {
+      "id": "enzyme_8",
+      "name": "MAO-A",
+      "gene": "MAOA",
+      "type": "Monoamine oxidase",
+      "location": "GI, Liver, Brain, Placenta",
+      "substrates": [
+        "Serotonin",
+        "Norepinephrine",
+        "Dopamine",
+        "Tyramine",
+        "Melatonin"
+      ],
+      "inhibitors": [
+        "Moclobemide (reversible)",
+        "Phenelzine (irreversible)",
+        "Tranylcypromine",
+        "Isocarboxazid"
+      ],
+      "inducers": [],
+      "psychoactive_substrates": [
+        "Serotonin",
+        "Norepinephrine",
+        "Dopamine"
+      ],
+      "note": "MAOI + tyramine = hypertensive crisis",
+      "source": "extended_enzyme_database"
+    },
+    {
+      "id": "enzyme_9",
+      "name": "MAO-B",
+      "gene": "MAOB",
+      "type": "Monoamine oxidase",
+      "location": "Brain, Platelets",
+      "substrates": [
+        "Dopamine",
+        "Phenylethylamine",
+        "Benzylamine"
+      ],
+      "inhibitors": [
+        "Selegiline (Deprenyl)",
+        "Rasagiline",
+        "Safinamide"
+      ],
+      "inducers": [],
+      "psychoactive_substrates": [
+        "Dopamine",
+        "Phenylethylamine"
+      ],
+      "note": "Used in Parkinson's disease",
+      "source": "extended_enzyme_database"
+    },
+    {
+      "id": "enzyme_10",
+      "name": "COMT",
+      "gene": "COMT",
+      "type": "Catechol-O-methyltransferase",
+      "location": "Brain, Liver",
+      "substrates": [
+        "Dopamine",
+        "Norepinephrine",
+        "Epinephrine",
+        "L-DOPA metabolites"
+      ],
+      "inhibitors": [
+        "Entacapone",
+        "Tolcapone",
+        "Opicapone"
+      ],
+      "inducers": [],
+      "psychoactive_substrates": [
+        "Dopamine",
+        "Norepinephrine"
+      ],
+      "note": "Val158Met polymorphism affects prefrontal dopamine",
+      "source": "extended_enzyme_database"
+    },
+    {
+      "id": "enzyme_11",
+      "name": "UGT1A1",
+      "gene": "UGT1A1",
+      "type": "UDP-glucuronosyltransferase",
+      "location": "Liver",
+      "substrates": [
+        "Bilirubin",
+        "Irinotecan (SN-38)",
+        "Morphine-3-glucuronide"
+      ],
+      "inhibitors": [
+        "Atazanavir",
+        "Indinavir"
+      ],
+      "inducers": [
+        "Phenobarbital",
+        "Rifampin"
+      ],
+      "psychoactive_substrates": [
+        "Morphine"
+      ],
+      "source": "extended_enzyme_database"
+    },
+    {
+      "id": "enzyme_12",
+      "name": "UGT2B7",
+      "gene": "UGT2B7",
+      "type": "UDP-glucuronosyltransferase",
+      "location": "Liver",
+      "substrates": [
+        "Morphine\u2192M3G/M6G",
+        "Codeine",
+        "Hydromorphone",
+        "Lorazepam",
+        "Oxazepam"
+      ],
+      "inhibitors": [
+        "Valproate",
+        "Probenecid"
+      ],
+      "inducers": [
+        "Rifampin"
+      ],
+      "psychoactive_substrates": [
+        "Morphine",
+        "Codeine",
+        "Lorazepam",
+        "Oxazepam"
+      ],
+      "note": "M6G is active, M3G causes neuroexcitation",
+      "source": "extended_enzyme_database"
+    },
+    {
+      "id": "enzyme_13",
+      "name": "Butyrylcholinesterase (BChE)",
+      "gene": "BCHE",
+      "type": "Esterase",
+      "location": "Plasma, Liver",
+      "substrates": [
+        "Cocaine\u2192benzoylecgonine",
+        "Heroin\u21926-MAM\u2192morphine",
+        "Succinylcholine",
+        "Mivacurium"
+      ],
+      "inhibitors": [
+        "Organophosphates",
+        "Carbamates"
+      ],
+      "inducers": [],
+      "psychoactive_substrates": [
+        "Cocaine",
+        "Heroin"
+      ],
+      "note": "Atypical variants cause prolonged paralysis with succinylcholine",
+      "source": "extended_enzyme_database"
+    },
+    {
+      "id": "enzyme_14",
+      "name": "Carboxylesterase 1 (CES1)",
+      "gene": "CES1",
+      "type": "Esterase",
+      "location": "Liver",
+      "substrates": [
+        "Methylphenidate",
+        "Cocaine",
+        "Meperidine",
+        "Heroin"
+      ],
+      "inhibitors": [
+        "Alcohol (competitive)"
+      ],
+      "inducers": [],
+      "psychoactive_substrates": [
+        "Methylphenidate",
+        "Cocaine",
+        "Meperidine"
+      ],
+      "source": "extended_enzyme_database"
+    },
+    {
+      "id": "enzyme_15",
+      "name": "ALDH2",
+      "gene": "ALDH2",
+      "type": "Aldehyde dehydrogenase",
+      "location": "Liver mitochondria",
+      "substrates": [
+        "Acetaldehyde\u2192acetate (ethanol metabolism)"
+      ],
+      "inhibitors": [
+        "Disulfiram",
+        "Metronidazole",
+        "Certain cephalosporins"
+      ],
+      "inducers": [],
+      "psychoactive_substrates": [
+        "Ethanol metabolite"
+      ],
+      "note": "ALDH2*2 variant (Asian flush) reduces alcohol tolerance",
+      "source": "extended_enzyme_database"
+    },
+    {
+      "id": "enzyme_16",
+      "name": "P-glycoprotein (P-gp/MDR1)",
+      "gene": "ABCB1",
+      "type": "Efflux transporter",
+      "location": "GI, BBB, Kidney, Liver",
+      "substrates": [
+        "Loperamide",
+        "Morphine",
+        "Methadone",
+        "Fentanyl",
+        "Risperidone",
+        "Quetiapine"
+      ],
+      "inhibitors": [
+        "Verapamil",
+        "Quinidine",
+        "Cyclosporine",
+        "Ritonavir"
+      ],
+      "inducers": [
+        "Rifampin",
+        "St. John's Wort",
+        "Carbamazepine"
+      ],
+      "psychoactive_substrates": [
+        "Loperamide (can't cross BBB)",
+        "Morphine",
+        "Methadone",
+        "Fentanyl",
+        "Risperidone"
+      ],
+      "note": "Critical for BBB - keeps loperamide out of brain",
+      "source": "extended_enzyme_database"
+    }
+  ],
+  "count": 16,
+  "source": "Extended Enzyme Database - Drug Metabolism"
+}

@@ -1,0 +1,485 @@
+[
+  {
+    "id": "allicyna",
+    "name": "Allicyna",
+    "nameEN": "Allicin",
+    "formula": "C₆H₁₀OS₂",
+    "smiles": "CC=CCSS(=O)CC=C",
+    "molarMass": 162.27,
+    "effects": [
+      "antybakteryjne",
+      "przeciwwirusowe",
+      "przeciwgrzybicze",
+      "kardioprotekcyjne"
+    ],
+    "description": "Główny związek bioaktywny czosnku, powstaje z alliiny pod wpływem enzymu alliinazy. Silne właściwości antybiotyczne.",
+    "mechanism": "Hamuje enzymy zawierające grupy tiolowe w bakteriach, blokuje syntezę lipidów i białek",
+    "sources": [
+      "Czosnek (Allium sativum)"
+    ],
+    "concentration": "2.5-4.5 mg/g świeżego czosnku",
+    "toxicity": "Niska, może powodować podrażnienie przewodu pokarmowego w dużych dawkach",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "ajoene",
+    "name": "Ajoene",
+    "nameEN": "Ajoene",
+    "formula": "C₉H₁₄OS₃",
+    "smiles": "CC=CSSCC=CCS(=O)C=C",
+    "molarMass": 234.4,
+    "effects": [
+      "antybakteryjne",
+      "przeciwgrzybicze",
+      "kardioprotekcyjne"
+    ],
+    "description": "Produkt kondensacji allicyny, silne działanie przeciwpłytkowe i przeciwzakrzepowe",
+    "mechanism": "Hamuje agregację płytek krwi przez blokowanie receptorów fibrynogenu",
+    "sources": [
+      "Czosnek (Allium sativum)"
+    ],
+    "toxicity": "Niska",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "alliina",
+    "name": "Alliina",
+    "nameEN": "Alliin",
+    "formula": "C₆H₁₁NO₃S",
+    "smiles": "C=CCS(=O)CC(N)C(=O)O",
+    "molarMass": 177.22,
+    "effects": [
+      "antyoksydacyjne"
+    ],
+    "description": "Prekursor allicyny, aminokwas siarkowy bez zapachu. Po uszkodzeniu tkanki rośliny przekształca się w allicynę.",
+    "mechanism": "Substrat dla alliinazy",
+    "sources": [
+      "Czosnek (Allium sativum)",
+      "Cebula (Allium cepa)"
+    ],
+    "concentration": "6-14 mg/g suchej masy",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "kurkumina",
+    "name": "Kurkumina",
+    "nameEN": "Curcumin",
+    "formula": "C₂₁H₂₀O₆",
+    "smiles": "COC1=CC(=CC(=C1O)OC)C=CC(=O)CC(=O)C=CC2=CC(=C(C=C2)O)OC",
+    "molarMass": 368.38,
+    "effects": [
+      "przeciwzapalne",
+      "antyoksydacyjne",
+      "przeciwnowotworowe",
+      "hepatoprotekcyjne"
+    ],
+    "description": "Główny kurkuminoid nadający kurkumie żółty kolor. Silne właściwości przeciwzapalne porównywalne z NLPZ.",
+    "mechanism": "Hamuje NF-κB, COX-2, LOX, oraz cytokiny prozapalne (TNF-α, IL-1, IL-6)",
+    "sources": [
+      "Kurkuma (Curcuma longa)"
+    ],
+    "concentration": "2-5% suchej masy kłącza",
+    "toxicity": "Bardzo niska, GRAS (Generally Recognized As Safe)",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "gingerol",
+    "name": "6-Gingerol",
+    "nameEN": "6-Gingerol",
+    "formula": "C₁₇H₂₆O₄",
+    "smiles": "CCCCCC(CC(=O)CCC1=CC(=C(C=C1)O)OC)O",
+    "molarMass": 294.39,
+    "effects": [
+      "przeciwzapalne",
+      "przeciwbólowe",
+      "gastroprotekcyjne",
+      "antyoksydacyjne"
+    ],
+    "description": "Główny fenol imbiru odpowiedzialny za ostry smak. Silne działanie przeciwwymiotne.",
+    "mechanism": "Antagonista receptorów 5-HT3, hamuje COX-2 i LOX",
+    "sources": [
+      "Imbir (Zingiber officinale)"
+    ],
+    "concentration": "0.5-3% suchej masy",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "shogaol",
+    "name": "6-Shogaol",
+    "nameEN": "6-Shogaol",
+    "formula": "C₁₇H₂₄O₃",
+    "smiles": "CCCCCC=CC(=O)CCC1=CC(=C(C=C1)O)OC",
+    "molarMass": 276.37,
+    "effects": [
+      "przeciwzapalne",
+      "przeciwnowotworowe",
+      "antyoksydacyjne"
+    ],
+    "description": "Powstaje z gingerolu podczas suszenia. Silniejsze działanie przeciwnowotworowe niż gingerol.",
+    "mechanism": "Indukuje apoptozę komórek nowotworowych, hamuje NF-κB",
+    "sources": [
+      "Suszony imbir"
+    ],
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "echinakozyd",
+    "name": "Echinakozyd",
+    "nameEN": "Echinacoside",
+    "formula": "C₃₅H₄₆O₂₀",
+    "smiles": "OCC1OC(OC2C(O)C(O)C(CO)OC2OC3=CC=C(C=CC(=O)OC4C(O)C(O)C(O)C(CO)O4)C=C3O)C(O)C(O)C1O",
+    "molarMass": 786.73,
+    "effects": [
+      "immunostymulujące",
+      "przeciwwirusowe",
+      "antyoksydacyjne"
+    ],
+    "description": "Glikozyd fenyloetanolowy z echinacei. Stymuluje układ odpornościowy.",
+    "mechanism": "Aktywuje makrofagi i komórki NK, zwiększa produkcję interferonu",
+    "sources": [
+      "Jeżówka purpurowa (Echinacea purpurea)",
+      "Jeżówka blada (Echinacea pallida)"
+    ],
+    "concentration": "0.3-1.7%",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "kwas_rozmarynowy",
+    "name": "Kwas rozmarynowy",
+    "nameEN": "Rosmarinic acid",
+    "formula": "C₁₈H₁₆O₈",
+    "smiles": "OC(=O)C(CC1=CC(=C(C=C1)O)O)OC(=O)C=CC2=CC(=C(C=C2)O)O",
+    "molarMass": 360.31,
+    "effects": [
+      "antyoksydacyjne",
+      "przeciwzapalne",
+      "przeciwwirusowe",
+      "uspokajające"
+    ],
+    "description": "Ester kwasu kawowego i kwasu 3,4-dihydroksyfenylomlekowego. Silny antyoksydant.",
+    "mechanism": "Neutralizuje wolne rodniki, hamuje COX-2, moduluje receptory GABA",
+    "sources": [
+      "Melisa (Melissa officinalis)",
+      "Rozmaryn (Rosmarinus officinalis)",
+      "Szałwia (Salvia officinalis)"
+    ],
+    "concentration": "2-6% w liściach melisy",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "kwas_walerenowy",
+    "name": "Kwas walerenowy",
+    "nameEN": "Valerenic acid",
+    "formula": "C₁₅H₂₂O₂",
+    "smiles": "CC1CCC2C(C1)C(=CC(=C2C)C(=O)O)C",
+    "molarMass": 234.33,
+    "effects": [
+      "uspokajające",
+      "nasenne",
+      "rozkurczowe"
+    ],
+    "description": "Główny seskwiterpen waleriany odpowiedzialny za działanie uspokajające.",
+    "mechanism": "Moduluje receptory GABA-A, zwiększa stężenie GABA w synapsach",
+    "sources": [
+      "Waleriana (Valeriana officinalis)"
+    ],
+    "concentration": "0.3-0.8%",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "apigenina",
+    "name": "Apigenina",
+    "nameEN": "Apigenin",
+    "formula": "C₁₅H₁₀O₅",
+    "smiles": "OC1=CC(=C2C(=O)C=C(OC2=C1)C3=CC=C(C=C3)O)O",
+    "molarMass": 270.24,
+    "effects": [
+      "uspokajające",
+      "przeciwzapalne",
+      "antyoksydacyjne",
+      "przeciwnowotworowe"
+    ],
+    "description": "Flawon występujący w rumianku. Silne działanie anksjolityczne.",
+    "mechanism": "Agonista receptorów benzodiazepinowych, hamuje COX-2",
+    "sources": [
+      "Rumianek (Matricaria chamomilla)",
+      "Pietruszka",
+      "Seler"
+    ],
+    "concentration": "0.8-1.2% w kwiatostanach rumianku",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "chamazulen",
+    "name": "Chamazulen",
+    "nameEN": "Chamazulene",
+    "formula": "C₁₄H₁₆",
+    "smiles": "CC1=CC2=C(C=CC=C2C(=C1)C)C",
+    "molarMass": 184.28,
+    "effects": [
+      "przeciwzapalne",
+      "antyoksydacyjne",
+      "gastroprotekcyjne"
+    ],
+    "description": "Niebieski seskwiterpen powstający podczas destylacji rumianku. Nadaje olejkowi niebieski kolor.",
+    "mechanism": "Hamuje 5-lipooksygenazę i syntezę leukotrienów",
+    "sources": [
+      "Rumianek (Matricaria chamomilla)",
+      "Piołun (Artemisia)"
+    ],
+    "concentration": "1-15% w olejku eterycznym",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "mentol",
+    "name": "Mentol",
+    "nameEN": "Menthol",
+    "formula": "C₁₀H₂₀O",
+    "smiles": "CC(C)C1CCC(C)CC1O",
+    "molarMass": 156.27,
+    "effects": [
+      "przeciwbólowe",
+      "rozkurczowe",
+      "wykrztuśne"
+    ],
+    "description": "Cykliczny alkohol monoterpenowy o charakterystycznym chłodzącym działaniu.",
+    "mechanism": "Aktywuje receptory TRPM8 (chłodu), blokuje kanały sodowe",
+    "sources": [
+      "Mięta pieprzowa (Mentha piperita)",
+      "Mięta polna"
+    ],
+    "concentration": "30-55% w olejku miętowym",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "hyperycyna",
+    "name": "Hyperycyna",
+    "nameEN": "Hypericin",
+    "formula": "C₃₀H₁₆O₈",
+    "smiles": "CC1=CC(=O)C2=C(C1=O)C3=C(C=C4C(=O)C(=CC(=O)C4=C3O)C)C5=C2C(=CC(=C5O)O)O",
+    "molarMass": 504.44,
+    "effects": [
+      "antydepresyjne",
+      "przeciwwirusowe",
+      "przeciwnowotworowe"
+    ],
+    "description": "Czerwony pigment dziurawca, silne działanie antydepresyjne.",
+    "mechanism": "Hamuje wychwyt zwrotny serotoniny, dopaminy i noradrenaliny. UWAGA: fotouczulający!",
+    "sources": [
+      "Dziurawiec (Hypericum perforatum)"
+    ],
+    "concentration": "0.05-0.3%",
+    "toxicity": "Fotosensybilizacja! Unikać ekspozycji na słońce podczas stosowania.",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "hyperforyna",
+    "name": "Hyperforyna",
+    "nameEN": "Hyperforin",
+    "formula": "C₃₅H₅₂O₄",
+    "smiles": "CC(C)CC(=O)C1=C(O)C(CC=C(C)C)=C(O)C(C(CC=C(C)C)(CC=C(C)C)C(C)=O)=C1CC=C(C)C",
+    "molarMass": 536.78,
+    "effects": [
+      "antydepresyjne",
+      "antybakteryjne"
+    ],
+    "description": "Główny związek antydepresyjny dziurawca, pochodna floroglucynolu.",
+    "mechanism": "Hamuje wychwyt zwrotny neuroprzekaźników, aktywuje kanały TRPC6",
+    "sources": [
+      "Dziurawiec (Hypericum perforatum)"
+    ],
+    "concentration": "2-5%",
+    "toxicity": "Interakcje z wieloma lekami (CYP3A4)!",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "ginsenozyd_Rg1",
+    "name": "Ginsenozyd Rg1",
+    "nameEN": "Ginsenoside Rg1",
+    "formula": "C₄₂H₇₂O₁₄",
+    "smiles": "CC(C)=CCCC(C)(OC1OC(CO)C(O)C(O)C1O)C2CCC3(C)C(CCC4C5(C)CCC(OC6OC(CO)C(O)C(O)C6O)C(C)(C)C5CCC34C)C2",
+    "molarMass": 801.01,
+    "effects": [
+      "immunostymulujące",
+      "antyoksydacyjne",
+      "kardioprotekcyjne"
+    ],
+    "description": "Saponina triterpenowa z żeńszenia, działanie adaptogenne.",
+    "mechanism": "Moduluje oś HPA, zwiększa syntezę NO, działa neuroprotekcyjnie",
+    "sources": [
+      "Żeńszeń (Panax ginseng)",
+      "Żeńszeń amerykański (Panax quinquefolius)"
+    ],
+    "concentration": "0.5-2%",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "sylimaryna",
+    "name": "Sylimaryna (Silibinina)",
+    "nameEN": "Silymarin (Silibinin)",
+    "formula": "C₂₅H₂₂O₁₀",
+    "smiles": "COC1=CC(=CC(=C1O)OC)C2OC3=CC(=CC(=C3C(=O)C2O)O)C4=CC(=C(C=C4)O)OC",
+    "molarMass": 482.44,
+    "effects": [
+      "hepatoprotekcyjne",
+      "antyoksydacyjne",
+      "przeciwnowotworowe"
+    ],
+    "description": "Kompleks flawonolignanów z ostropestu. Złoty standard w ochronie wątroby.",
+    "mechanism": "Stabilizuje błony hepatocytów, stymuluje regenerację wątroby, neutralizuje wolne rodniki",
+    "sources": [
+      "Ostropest plamisty (Silybum marianum)"
+    ],
+    "concentration": "1.5-3% w nasionach",
+    "toxicity": "Bardzo niska, dobrze tolerowana",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "aloina",
+    "name": "Aloina (Barbaloina)",
+    "nameEN": "Aloin",
+    "formula": "C₂₁H₂₂O₉",
+    "smiles": "OCC1OC(C2=CC3=C(C(=O)CC(O)C3=C(O)C=C2)C)C(O)C(O)C1O",
+    "molarMass": 418.39,
+    "effects": [
+      "moczopędne",
+      "żółciopędne"
+    ],
+    "description": "Glikozyd antrachinowy o silnym działaniu przeczyszczającym.",
+    "mechanism": "Zwiększa sekrecję wody i elektrolitów do jelita, pobudza perystaltykę",
+    "sources": [
+      "Aloes (Aloe vera)",
+      "Aloe ferox"
+    ],
+    "concentration": "15-40% w soku z liści",
+    "toxicity": "Może powodować skurcze jelit, nie stosować długotrwale!",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "acemannan",
+    "name": "Acemannan",
+    "nameEN": "Acemannan",
+    "formula": "Polisacharyd mannozy acetylowanej",
+    "smiles": "CC(=O)OC1C(OC(CO)C(O)C1O)OC2C(O)C(OC(CO)C2O)O",
+    "molarMass": 50000,
+    "effects": [
+      "immunostymulujące",
+      "przeciwwirusowe",
+      "gastroprotekcyjne"
+    ],
+    "description": "Polisacharyd z żelu aloesowego, silne działanie immunomodulujące.",
+    "mechanism": "Aktywuje makrofagi, zwiększa produkcję cytokin",
+    "sources": [
+      "Aloes (Aloe vera)"
+    ],
+    "concentration": "0.2-0.5% żelu",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "beta_sitosterol",
+    "name": "β-Sitosterol",
+    "nameEN": "Beta-sitosterol",
+    "formula": "C₂₉H₅₀O",
+    "smiles": "CCC(CCC(C)C1CCC2C1(CCC3C2CC=C4C3(CCC(C4)O)C)C)C(C)C",
+    "molarMass": 414.71,
+    "effects": [
+      "przeciwzapalne",
+      "hipoglikemiczne"
+    ],
+    "description": "Fitosterol o działaniu łagodzącym objawy przerostu prostaty (BPH).",
+    "mechanism": "Hamuje 5α-reduktazę, blokuje wiązanie DHT",
+    "sources": [
+      "Pokrzywa (Urtica dioica)",
+      "Palma sabałowa",
+      "Oleje roślinne"
+    ],
+    "concentration": "0.03-0.06%",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "taraksasterol",
+    "name": "Taraksasterol",
+    "nameEN": "Taraxasterol",
+    "formula": "C₃₀H₅₀O",
+    "smiles": "CC(=C)C1CCC2(C)C(CCC3(C)C2CC=C4C5CC(C)(C)CCC5(C)CCC34C)C1",
+    "molarMass": 426.72,
+    "effects": [
+      "przeciwzapalne",
+      "hepatoprotekcyjne",
+      "żółciopędne"
+    ],
+    "description": "Triterpen z mniszka lekarskiego o działaniu żółciopędnym.",
+    "mechanism": "Stymuluje produkcję żółci, działa hepatoprotekcyjnie",
+    "sources": [
+      "Mniszek lekarski (Taraxacum officinale)"
+    ],
+    "concentration": "0.1-0.5%",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "linalol",
+    "name": "Linalol",
+    "nameEN": "Linalool",
+    "formula": "C₁₀H₁₈O",
+    "smiles": "CC(=CCC/C(=C/CO)/C)C",
+    "molarMass": 154.25,
+    "effects": [
+      "uspokajające",
+      "przeciwbólowe",
+      "antybakteryjne"
+    ],
+    "description": "Monoterpenoid o przyjemnym kwiatowym zapachu. Główny składnik olejku lawendowego.",
+    "mechanism": "Moduluje receptory GABA-A, hamuje kanały wapniowe",
+    "sources": [
+      "Lawenda (Lavandula angustifolia)",
+      "Bazylia",
+      "Kolendra"
+    ],
+    "concentration": "25-45% w olejku lawendowym",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "witeksyna",
+    "name": "Witeksyna",
+    "nameEN": "Vitexin",
+    "formula": "C₂₁H₂₀O₁₀",
+    "smiles": "OCC1OC(C2=C(O)C=C(O)C3=C2OC(=CC3=O)C4=CC=C(C=C4)O)C(O)C(O)C1O",
+    "molarMass": 432.38,
+    "effects": [
+      "kardioprotekcyjne",
+      "hipotensyjne",
+      "antyoksydacyjne"
+    ],
+    "description": "Flawonoidy C-glikozyd z głogu, działanie kardioprotekcyjne.",
+    "mechanism": "Rozszerza naczynia wieńcowe, zwiększa siłę skurczu serca",
+    "sources": [
+      "Głóg (Crataegus)",
+      "Męczennica (Passiflora)"
+    ],
+    "concentration": "0.1-0.5%",
+    "_source": "naturalMedicineDB"
+  },
+  {
+    "id": "kwas_askorbinowy",
+    "name": "Kwas askorbinowy",
+    "nameEN": "Ascorbic acid",
+    "formula": "C₆H₈O₆",
+    "smiles": "OCC(O)C1OC(=O)C(=C1O)O",
+    "molarMass": 176.12,
+    "effects": [
+      "antyoksydacyjne",
+      "immunostymulujące"
+    ],
+    "description": "Witamina C - silny antyoksydant i kofaktor wielu enzymów.",
+    "mechanism": "Donor elektronów, regeneruje witaminę E, wspiera syntezę kolagenu",
+    "sources": [
+      "Dzika róża",
+      "Acerola",
+      "Papryka",
+      "Cytrusy",
+      "Natka pietruszki"
+    ],
+    "concentration": "0.5-2% w dzikiej róży",
+    "_source": "naturalMedicineDB"
+  }
+]

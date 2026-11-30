@@ -1,0 +1,126 @@
+{
+  "compounds": [
+    {
+      "id": "pubchem_2244",
+      "cid": 2244,
+      "name": "Aspirin",
+      "formula": "C9H8O4",
+      "molecularWeight": "180.16",
+      "smiles": "",
+      "category": "aspirin",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3672",
+      "cid": 3672,
+      "name": "Ibuprofen, (+-)-",
+      "formula": "C13H18O2",
+      "molecularWeight": "206.28",
+      "smiles": "",
+      "category": "ibuprofen",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_1983",
+      "cid": 1983,
+      "name": "Acetaminophen",
+      "formula": "C8H9NO2",
+      "molecularWeight": "151.16",
+      "smiles": "",
+      "category": "paracetamol",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2519",
+      "cid": 2519,
+      "name": "Caffeine",
+      "formula": "C8H10N4O2",
+      "molecularWeight": "194.19",
+      "smiles": "",
+      "category": "caffeine",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_89594",
+      "cid": 89594,
+      "name": "Nicotine",
+      "formula": "C10H14N2",
+      "molecularWeight": "162.23",
+      "smiles": "",
+      "category": "nicotine",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_702",
+      "cid": 702,
+      "name": "Ethanol",
+      "formula": "C2H6O",
+      "molecularWeight": "46.07",
+      "smiles": "",
+      "category": "ethanol",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2349",
+      "cid": 2349,
+      "name": "Penicillins",
+      "formula": "C16H18N2O4S",
+      "molecularWeight": "334.4",
+      "smiles": "",
+      "category": "penicillin",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_70678557",
+      "cid": 70678557,
+      "name": "Insulin",
+      "formula": "C256H381N65O77S6",
+      "molecularWeight": "5794",
+      "smiles": "",
+      "category": "insulin",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5816",
+      "cid": 5816,
+      "name": "Epinephrine",
+      "formula": "C9H13NO3",
+      "molecularWeight": "183.20",
+      "smiles": "",
+      "category": "adrenaline",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_681",
+      "cid": 681,
+      "name": "Dopamine",
+      "formula": "C8H11NO2",
+      "molecularWeight": "153.18",
+      "smiles": "",
+      "category": "dopamine",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5202",
+      "cid": 5202,
+      "name": "Serotonin",
+      "formula": "C10H12N2O",
+      "molecularWeight": "176.21",
+      "smiles": "",
+      "category": "serotonin",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_896",
+      "cid": 896,
+      "name": "Melatonin",
+      "formula": "C13H16N2O2",
+      "molecularWeight": "232.28",
+      "smiles": "",
+      "category": "melatonin",
+      "source": "PubChem"
+    }
+  ],
+  "count": 12,
+  "source": "PubChem"
+}

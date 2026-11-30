@@ -1,0 +1,26 @@
+{
+  "databases": {
+    "drugs": 6730,
+    "diseases": 21,
+    "mesh": 0,
+    "pathogens": 3,
+    "targets": 0,
+    "natural": 5,
+    "antibiotics": 28,
+    "herbs": 30,
+    "symptoms": 31,
+    "trials": 1000
+  },
+  "total_records": 7848,
+  "downloaded_at": "2026-01-20 06:07:30",
+  "sources": [
+    "FDA",
+    "RxNorm",
+    "ICD-10",
+    "MeSH",
+    "NCBI",
+    "ChEMBL",
+    "PubChem",
+    "ClinicalTrials.gov"
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "bindings": [
+    {
+      "id": "binding_1",
+      "target": "\u03bc-Opioid receptor (MOR)",
+      "ligand": "Morphine",
+      "ki_nM": 1.8,
+      "ic50_nM": 2.5,
+      "mechanism": "Full agonist",
+      "category": "opioid",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_2",
+      "target": "\u03bc-Opioid receptor (MOR)",
+      "ligand": "Fentanyl",
+      "ki_nM": 0.39,
+      "ic50_nM": 0.7,
+      "mechanism": "Full agonist",
+      "category": "opioid",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_3",
+      "target": "\u03bc-Opioid receptor (MOR)",
+      "ligand": "Heroin (diacetylmorphine)",
+      "ki_nM": 1.5,
+      "ic50_nM": 2.1,
+      "mechanism": "Prodrug \u2192 morphine",
+      "category": "opioid",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_4",
+      "target": "\u03bc-Opioid receptor (MOR)",
+      "ligand": "Oxycodone",
+      "ki_nM": 18,
+      "ic50_nM": 25,
+      "mechanism": "Full agonist",
+      "category": "opioid",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_5",
+      "target": "\u03bc-Opioid receptor (MOR)",
+      "ligand": "Hydrocodone",
+      "ki_nM": 25,
+      "ic50_nM": 35,
+      "mechanism": "Full agonist",
+      "category": "opioid",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_6",
+      "target": "\u03bc-Opioid receptor (MOR)",
+      "ligand": "Methadone",
+      "ki_nM": 3.4,
+      "ic50_nM": 5,
+      "mechanism": "Full agonist",
+      "category": "opioid",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_7",
+      "target": "\u03bc-Opioid receptor (MOR)",
+      "ligand": "Buprenorphine",
+      "ki_nM": 0.21,
+      "ic50_nM": 0.4,
+      "mechanism": "Partial agonist",
+      "category": "opioid",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_8",
+      "target": "\u03bc-Opioid receptor (MOR)",
+      "ligand": "Naloxone",
+      "ki_nM": 0.26,
+      "ic50_nM": 0.5,
+      "mechanism": "Antagonist",
+      "category": "opioid",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_9",
+      "target": "\u03bc-Opioid receptor (MOR)",
+      "ligand": "Naltrexone",
+      "ki_nM": 0.36,
+      "ic50_nM": 0.6,
+      "mechanism": "Antagonist",
+      "category": "opioid",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_10",
+      "target": "\u03ba-Opioid receptor (KOR)",
+      "ligand": "Salvinorin A",
+      "ki_nM": 1.9,
+      "ic50_nM": 3,
+      "mechanism": "Full agonist",
+      "category": "opioid",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_11",
+      "target": "\u03b4-Opioid receptor (DOR)",
+      "ligand": "Enkephalin",
+      "ki_nM": 1.2,
+      "ic50_nM": 2,
+      "mechanism": "Endogenous agonist",
+      "category": "opioid",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_12",
+      "target": "GABA-A receptor",
+      "ligand": "Diazepam (Valium)",
+      "ki_nM": 3,
+      "ic50_nM": 5,
+      "mechanism": "Positive allosteric modulator",
+      "category": "benzodiazepine",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_13",
+      "target": "GABA-A receptor",
+      "ligand": "Alprazolam (Xanax)",
+      "ki_nM": 1.2,
+      "ic50_nM": 2,
+      "mechanism": "Positive allosteric modulator",
+      "category": "benzodiazepine",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_14",
+      "target": "GABA-A receptor",
+      "ligand": "Lorazepam (Ativan)",
+      "ki_nM": 1.5,
+      "ic50_nM": 2.5,
+      "mechanism": "Positive allosteric modulator",
+      "category": "benzodiazepine",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_15",
+      "target": "GABA-A receptor",
+      "ligand": "Clonazepam (Klonopin)",
+      "ki_nM": 0.5,
+      "ic50_nM": 1,
+      "mechanism": "Positive allosteric modulator",
+      "category": "benzodiazepine",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_16",
+      "target": "GABA-A receptor",
+      "ligand": "Midazolam (Versed)",
+      "ki_nM": 2.5,
+      "ic50_nM": 4,
+      "mechanism": "Positive allosteric modulator",
+      "category": "benzodiazepine",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_17",
+      "target": "GABA-A receptor",
+      "ligand": "Flumazenil",
+      "ki_nM": 0.8,
+      "ic50_nM": 1.5,
+      "mechanism": "Antagonist (antidote)",
+      "category": "benzodiazepine",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_18",
+      "target": "GABA-A receptor",
+      "ligand": "Zolpidem (Ambien)",
+      "ki_nM": 15,
+      "ic50_nM": 25,
+      "mechanism": "\u03b11-selective agonist",
+      "category": "z-drug",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_19",
+      "target": "GABA-A receptor",
+      "ligand": "Zopiclone",
+      "ki_nM": 30,
+      "ic50_nM": 50,
+      "mechanism": "Positive modulator",
+      "category": "z-drug",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_20",
+      "target": "GABA-A receptor",
+      "ligand": "Phenobarbital",
+      "ki_nM": 100,
+      "ic50_nM": 200,
+      "mechanism": "Barbiturate agonist",
+      "category": "barbiturate",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_21",
+      "target": "GABA-A receptor",
+      "ligand": "Pentobarbital",
+      "ki_nM": 50,
+      "ic50_nM": 100,
+      "mechanism": "Barbiturate agonist",
+      "category": "barbiturate",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_22",
+      "target": "Dopamine D1 receptor",
+      "ligand": "Dopamine",
+      "ki_nM": 2340,
+      "ic50_nM": 3500,
+      "mechanism": "Endogenous agonist",
+      "category": "dopamine",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_23",
+      "target": "Dopamine D2 receptor",
+      "ligand": "Dopamine",
+      "ki_nM": 1705,
+      "ic50_nM": 2500,
+      "mechanism": "Endogenous agonist",
+      "category": "dopamine",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_24",
+      "target": "Dopamine D2 receptor",
+      "ligand": "Haloperidol",
+      "ki_nM": 1.2,
+      "ic50_nM": 2,
+      "mechanism": "Antagonist (antipsychotic)",
+      "category": "dopamine",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_25",
+      "target": "Dopamine D2 receptor",
+      "ligand": "Risperidone",
+      "ki_nM": 3.3,
+      "ic50_nM": 5,
+      "mechanism": "Antagonist (antipsychotic)",
+      "category": "dopamine",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_26",
+      "target": "Dopamine D2 receptor",
+      "ligand": "Aripiprazole",
+      "ki_nM": 0.34,
+      "ic50_nM": 0.6,
+      "mechanism": "Partial agonist",
+      "category": "dopamine",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_27",
+      "target": "Dopamine D2 receptor",
+      "ligand": "Amphetamine",
+      "ki_nM": 34,
+      "ic50_nM": 50,
+      "mechanism": "Indirect agonist (releaser)",
+      "category": "stimulant",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_28",
+      "target": "Dopamine D2 receptor",
+      "ligand": "Methamphetamine",
+      "ki_nM": 25,
+      "ic50_nM": 40,
+      "mechanism": "Indirect agonist (releaser)",
+      "category": "stimulant",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_29",
+      "target": "Dopamine D2 receptor",
+      "ligand": "Cocaine",
+      "ki_nM": 170,
+      "ic50_nM": 250,
+      "mechanism": "Reuptake inhibitor",
+      "category": "stimulant",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_30",
+      "target": "Dopamine transporter (DAT)",
+      "ligand": "Cocaine",
+      "ki_nM": 230,
+      "ic50_nM": 350,
+      "mechanism": "Reuptake inhibitor",
+      "category": "stimulant",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_31",
+      "target": "Dopamine transporter (DAT)",
+      "ligand": "Methylphenidate (Ritalin)",
+      "ki_nM": 34,
+      "ic50_nM": 50,
+      "mechanism": "Reuptake inhibitor",
+      "category": "stimulant",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_32",
+      "target": "Serotonin 5-HT1A receptor",
+      "ligand": "Serotonin",
+      "ki_nM": 3.2,
+      "ic50_nM": 5,
+      "mechanism": "Endogenous agonist",
+      "category": "serotonin",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_33",
+      "target": "Serotonin 5-HT2A receptor",
+      "ligand": "LSD",
+      "ki_nM": 2.9,
+      "ic50_nM": 5,
+      "mechanism": "Partial agonist (hallucinogen)",
+      "category": "hallucinogen",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_34",
+      "target": "Serotonin 5-HT2A receptor",
+      "ligand": "Psilocin",
+      "ki_nM": 6,
+      "ic50_nM": 10,
+      "mechanism": "Partial agonist (hallucinogen)",
+      "category": "hallucinogen",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_35",
+      "target": "Serotonin 5-HT2A receptor",
+      "ligand": "DMT",
+      "ki_nM": 75,
+      "ic50_nM": 120,
+      "mechanism": "Agonist (hallucinogen)",
+      "category": "hallucinogen",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_36",
+      "target": "Serotonin 5-HT2A receptor",
+      "ligand": "Mescaline",
+      "ki_nM": 5700,
+      "ic50_nM": 8500,
+      "mechanism": "Partial agonist",
+      "category": "hallucinogen",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_37",
+      "target": "Serotonin 5-HT2A receptor",
+      "ligand": "Clozapine",
+      "ki_nM": 4,
+      "ic50_nM": 7,
+      "mechanism": "Antagonist (antipsychotic)",
+      "category": "antipsychotic",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_38",
+      "target": "Serotonin transporter (SERT)",
+      "ligand": "Fluoxetine (Prozac)",
+      "ki_nM": 0.81,
+      "ic50_nM": 1.5,
+      "mechanism": "SSRI",
+      "category": "antidepressant",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_39",
+      "target": "Serotonin transporter (SERT)",
+      "ligand": "Sertraline (Zoloft)",
+      "ki_nM": 0.29,
+      "ic50_nM": 0.5,
+      "mechanism": "SSRI",
+      "category": "antidepressant",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_40",
+      "target": "Serotonin transporter (SERT)",
+      "ligand": "Paroxetine (Paxil)",
+      "ki_nM": 0.13,
+      "ic50_nM": 0.25,
+      "mechanism": "SSRI",
+      "category": "antidepressant",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_41",
+      "target": "Serotonin transporter (SERT)",
+      "ligand": "MDMA (Ecstasy)",
+      "ki_nM": 238,
+      "ic50_nM": 350,
+      "mechanism": "Releaser + inhibitor",
+      "category": "entactogen",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_42",
+      "target": "Cannabinoid CB1 receptor",
+      "ligand": "THC (\u03949-tetrahydrocannabinol)",
+      "ki_nM": 41,
+      "ic50_nM": 60,
+      "mechanism": "Partial agonist",
+      "category": "cannabinoid",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_43",
+      "target": "Cannabinoid CB1 receptor",
+      "ligand": "CBD (Cannabidiol)",
+      "ki_nM": 4350,
+      "ic50_nM": 6500,
+      "mechanism": "Negative allosteric modulator",
+      "category": "cannabinoid",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_44",
+      "target": "Cannabinoid CB1 receptor",
+      "ligand": "Anandamide (AEA)",
+      "ki_nM": 89,
+      "ic50_nM": 130,
+      "mechanism": "Endogenous partial agonist",
+      "category": "cannabinoid",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_45",
+      "target": "Cannabinoid CB1 receptor",
+      "ligand": "2-AG",
+      "ki_nM": 472,
+      "ic50_nM": 700,
+      "mechanism": "Endogenous full agonist",
+      "category": "cannabinoid",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_46",
+      "target": "Cannabinoid CB1 receptor",
+      "ligand": "Rimonabant",
+      "ki_nM": 1.8,
+      "ic50_nM": 3,
+      "mechanism": "Inverse agonist",
+      "category": "cannabinoid",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_47",
+      "target": "Cannabinoid CB2 receptor",
+      "ligand": "THC",
+      "ki_nM": 36,
+      "ic50_nM": 55,
+      "mechanism": "Partial agonist",
+      "category": "cannabinoid",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_48",
+      "target": "NMDA receptor (glutamate)",
+      "ligand": "Ketamine",
+      "ki_nM": 500,
+      "ic50_nM": 750,
+      "mechanism": "Non-competitive antagonist",
+      "category": "dissociative",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_49",
+      "target": "NMDA receptor (glutamate)",
+      "ligand": "PCP (phencyclidine)",
+      "ki_nM": 59,
+      "ic50_nM": 90,
+      "mechanism": "Non-competitive antagonist",
+      "category": "dissociative",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_50",
+      "target": "NMDA receptor (glutamate)",
+      "ligand": "DXM (dextromethorphan)",
+      "ki_nM": 8945,
+      "ic50_nM": 13000,
+      "mechanism": "Non-competitive antagonist",
+      "category": "dissociative",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_51",
+      "target": "NMDA receptor (glutamate)",
+      "ligand": "Memantine",
+      "ki_nM": 500,
+      "ic50_nM": 750,
+      "mechanism": "Antagonist (Alzheimer's drug)",
+      "category": "therapeutic",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_52",
+      "target": "Nicotinic acetylcholine receptor (\u03b14\u03b22)",
+      "ligand": "Nicotine",
+      "ki_nM": 1.6,
+      "ic50_nM": 2.5,
+      "mechanism": "Agonist",
+      "category": "nicotinic",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_53",
+      "target": "Nicotinic acetylcholine receptor (\u03b14\u03b22)",
+      "ligand": "Varenicline (Chantix)",
+      "ki_nM": 0.11,
+      "ic50_nM": 0.2,
+      "mechanism": "Partial agonist",
+      "category": "nicotinic",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_54",
+      "target": "Adenosine A1 receptor",
+      "ligand": "Caffeine",
+      "ki_nM": 12000,
+      "ic50_nM": 18000,
+      "mechanism": "Antagonist",
+      "category": "stimulant",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_55",
+      "target": "Adenosine A2A receptor",
+      "ligand": "Caffeine",
+      "ki_nM": 2400,
+      "ic50_nM": 3600,
+      "mechanism": "Antagonist",
+      "category": "stimulant",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_56",
+      "target": "Norepinephrine transporter (NET)",
+      "ligand": "Atomoxetine (Strattera)",
+      "ki_nM": 5,
+      "ic50_nM": 8,
+      "mechanism": "Reuptake inhibitor (ADHD)",
+      "category": "therapeutic",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_57",
+      "target": "Norepinephrine transporter (NET)",
+      "ligand": "Bupropion (Wellbutrin)",
+      "ki_nM": 1389,
+      "ic50_nM": 2000,
+      "mechanism": "Weak inhibitor",
+      "category": "antidepressant",
+      "source": "extended_binding_db"
+    },
+    {
+      "id": "binding_58",
+      "target": "Norepinephrine transporter (NET)",
+      "ligand": "Venlafaxine (Effexor)",
+      "ki_nM": 2480,
+      "ic50_nM": 3700,
+      "mechanism": "SNRI",
+      "category": "antidepressant",
+      "source": "extended_binding_db"
+    }
+  ],
+  "count": 58,
+  "source": "Extended Binding Database - CNS Receptors"
+}

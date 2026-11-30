@@ -1,0 +1,190 @@
+{
+  "herbs": [
+    {
+      "commonName": "Garlic",
+      "latinName": "Allium sativum",
+      "properties": "antibacterial, antiviral, antifungal",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Turmeric",
+      "latinName": "Curcuma longa",
+      "properties": "anti-inflammatory, antioxidant",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Ginger",
+      "latinName": "Zingiber officinale",
+      "properties": "anti-nausea, anti-inflammatory",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Echinacea",
+      "latinName": "Echinacea purpurea",
+      "properties": "immunostimulant",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Elderberry",
+      "latinName": "Sambucus nigra",
+      "properties": "antiviral",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Oregano",
+      "latinName": "Origanum vulgare",
+      "properties": "antibacterial, antifungal",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Thyme",
+      "latinName": "Thymus vulgaris",
+      "properties": "antibacterial, expectorant",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Ginseng",
+      "latinName": "Panax ginseng",
+      "properties": "adaptogen, immunomodulator",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Aloe Vera",
+      "latinName": "Aloe barbadensis",
+      "properties": "wound healing, anti-inflammatory",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Tea Tree",
+      "latinName": "Melaleuca alternifolia",
+      "properties": "antiseptic, antifungal",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Neem",
+      "latinName": "Azadirachta indica",
+      "properties": "antibacterial, antiviral",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Ashwagandha",
+      "latinName": "Withania somnifera",
+      "properties": "adaptogen, anti-stress",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Milk Thistle",
+      "latinName": "Silybum marianum",
+      "properties": "hepatoprotective",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Valerian",
+      "latinName": "Valeriana officinalis",
+      "properties": "sedative, anxiolytic",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "St Johns Wort",
+      "latinName": "Hypericum perforatum",
+      "properties": "antidepressant",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Chamomile",
+      "latinName": "Matricaria chamomilla",
+      "properties": "anti-inflammatory, sedative",
+      "source": "Traditional Medicine DB",
+      "cid": 5280443,
+      "formula": "C15H10O5"
+    },
+    {
+      "commonName": "Peppermint",
+      "latinName": "Mentha piperita",
+      "properties": "digestive, analgesic",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Lavender",
+      "latinName": "Lavandula angustifolia",
+      "properties": "anxiolytic, antiseptic",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Rosemary",
+      "latinName": "Rosmarinus officinalis",
+      "properties": "antioxidant, cognitive",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Sage",
+      "latinName": "Salvia officinalis",
+      "properties": "antibacterial, cognitive",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Licorice",
+      "latinName": "Glycyrrhiza glabra",
+      "properties": "anti-inflammatory, antiviral",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Ginkgo",
+      "latinName": "Ginkgo biloba",
+      "properties": "cognitive, circulation",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Cat Claw",
+      "latinName": "Uncaria tomentosa",
+      "properties": "immunomodulator",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Propolis",
+      "latinName": "Propolis",
+      "properties": "antibacterial, antiviral",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Manuka Honey",
+      "latinName": "Leptospermum scoparium",
+      "properties": "antibacterial, wound healing",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Berberine",
+      "latinName": "Berberis vulgaris",
+      "properties": "antibacterial, metabolic",
+      "source": "Traditional Medicine DB",
+      "cid": 2353,
+      "formula": "C20H18NO4+"
+    },
+    {
+      "commonName": "Goldenseal",
+      "latinName": "Hydrastis canadensis",
+      "properties": "antibacterial",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Olive Leaf",
+      "latinName": "Olea europaea",
+      "properties": "antiviral, antioxidant",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Cranberry",
+      "latinName": "Vaccinium macrocarpon",
+      "properties": "urinary tract",
+      "source": "Traditional Medicine DB"
+    },
+    {
+      "commonName": "Saw Palmetto",
+      "latinName": "Serenoa repens",
+      "properties": "prostate health",
+      "source": "Traditional Medicine DB"
+    }
+  ],
+  "count": 30,
+  "source": "Traditional Medicine"
+}

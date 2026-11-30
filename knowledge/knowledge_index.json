@@ -1,0 +1,111 @@
+{
+  "version": "1.0",
+  "purpose": "Indeks plików wiedzy dla systemu agenta AI ChemLab",
+  "last_updated": "2026-01-21",
+  
+  "knowledge_files": {
+    "crystallization_knowledge.json": {
+      "description": "Kompletna baza wiedzy o krystalizacji",
+      "contains": [
+        "Podstawy teoretyczne krystalizacji",
+        "Zasady doboru rozpuszczalnika",
+        "Czynniki wpływające na wielkość kryształów",
+        "Procedura krok po kroku",
+        "Obliczanie uzysku",
+        "Wskaźniki jakości",
+        "Troubleshooting",
+        "Zasady bezpieczeństwa"
+      ],
+      "use_when": "Agent musi odpowiedzieć na pytanie o krystalizację"
+    },
+    
+    "solubility_rules.json": {
+      "description": "Zasady rozpuszczalności i doboru rozpuszczalnika",
+      "contains": [
+        "Zasada Similia similibus solvuntur",
+        "Skala polarności rozpuszczalników",
+        "Rozpuszczalność według klasy związków",
+        "Wpływ temperatury na rozpuszczalność",
+        "Mieszaniny rozpuszczalników",
+        "Algorytm doboru rozpuszczalnika",
+        "Testy praktyczne"
+      ],
+      "use_when": "Agent musi doradzić w doborze rozpuszczalnika"
+    },
+    
+    "process_rules.json": {
+      "description": "Reguły decyzyjne dla procesów krystalizacji",
+      "contains": [
+        "Reguły IF-THEN dla każdego etapu procesu",
+        "Zasady temperaturowe",
+        "Zasady ilościowe",
+        "Reguły oceny jakości",
+        "Reguły dla AI (kiedy co mówić)"
+      ],
+      "use_when": "Agent podejmuje decyzję o parametrach procesu"
+    }
+  },
+  
+  "pdf_source_files": {
+    "location": "knowledge/pdf_full_texts/",
+    "files": {
+      "6cw-krystalizacja.pdf.txt": {
+        "description": "Kompletny tutorial laboratoryjny o krystalizacji",
+        "pages": 10,
+        "chars": 17924,
+        "key_content": ["procedura krok po kroku", "przykład z kwasem sulfanilowym", "sączenie próżniowe"]
+      },
+      "MONOGRAFIA_05_2021.pdf.txt": {
+        "description": "Podręcznik syntezy farmaceutycznej",
+        "pages": 100,
+        "chars": 258713,
+        "key_content": ["synteza leków", "metody oczyszczania", "krystalizacja farmaceutyków"]
+      },
+      "47KK2005book.pdf.txt": {
+        "description": "Książka o chemii organicznej",
+        "chars": 598323,
+        "key_content": ["reakcje organiczne", "synteza związków", "metody oczyszczania"]
+      },
+      "WA333_272931_F-B555-22_Butkiewicz_Helena+PDF.pdf.txt": {
+        "description": "Praca naukowa",
+        "chars": 296979,
+        "key_content": ["badania chemiczne", "analiza strukturalna"]
+      },
+      "file.pdf.txt": {
+        "description": "Dodatkowe materiały chemiczne",
+        "chars": 59096
+      },
+      "zn3_06.pdf.txt": {
+        "description": "Artykuł naukowy",
+        "chars": 18183
+      },
+      "Adrjanowicz.pdf.txt": {
+        "description": "Praca naukowa o związkach organicznych",
+        "chars": 23697
+      }
+    }
+  },
+  
+  "usage_instructions": {
+    "for_agent": {
+      "on_startup": "Załaduj crystallization_knowledge.json i process_rules.json do kontekstu",
+      "on_solvent_question": "Użyj solubility_rules.json",
+      "on_calculation": "Użyj wzorów z crystallization_knowledge.json",
+      "on_troubleshooting": "Użyj sekcji troubleshooting z crystallization_knowledge.json",
+      "on_detailed_question": "Przeszukaj pdf_full_texts/ dla szczegółów"
+    },
+    "retrieval_priority": [
+      "1. JSON structured knowledge (fast, precise)",
+      "2. PDF full texts (detailed, comprehensive)"
+    ]
+  },
+  
+  "future_extensions": {
+    "planned": [
+      "reaction_database.json - baza reakcji chemicznych",
+      "safety_database.json - szczegółowe informacje BHP",
+      "equipment_database.json - aparatura laboratoryjna",
+      "calculations_formulas.json - wzory do obliczeń"
+    ]
+  }
+}

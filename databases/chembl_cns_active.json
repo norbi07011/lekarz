@@ -1,0 +1,26 @@
+{
+  "compounds": [
+    {
+      "id": "pubchem_6211",
+      "cid": 6211,
+      "name": "Barbituric Acid",
+      "formula": "C4H4N2O3",
+      "molecularWeight": "128.09",
+      "smiles": "",
+      "category": "barbiturate",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_134664",
+      "cid": 134664,
+      "name": "Benzodiazepine",
+      "formula": "C9H8N2",
+      "molecularWeight": "144.17",
+      "smiles": "",
+      "category": "benzodiazepine",
+      "source": "PubChem"
+    }
+  ],
+  "count": 2,
+  "source": "PubChem/CNS"
+}

@@ -1,0 +1,976 @@
+{
+  "compounds": [
+    {
+      "id": "pubchem_60809",
+      "cid": 60809,
+      "name": "xanomeline",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C14H23N3OS",
+      "molecularWeight": "281.42",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_140830653",
+      "cid": 140830653,
+      "name": "emraclidine",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C20H21F3N4O",
+      "molecularWeight": "390.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_89532783",
+      "cid": 89532783,
+      "name": "SEP-363856",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C9H13NOS",
+      "molecularWeight": "183.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10071196",
+      "cid": 10071196,
+      "name": "pimavanserin",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C25H34FN3O2",
+      "molecularWeight": "427.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_21302490",
+      "cid": 21302490,
+      "name": "lumateperone",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C24H28FN3O",
+      "molecularWeight": "393.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11978813",
+      "cid": 11978813,
+      "name": "brexpiprazole",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C25H27N3O2S",
+      "molecularWeight": "433.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11154555",
+      "cid": 11154555,
+      "name": "cariprazine",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C21H32Cl2N4O",
+      "molecularWeight": "427.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_163091",
+      "cid": 163091,
+      "name": "asenapine",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C17H16ClNO",
+      "molecularWeight": "285.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_71360",
+      "cid": 71360,
+      "name": "iloperidone",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C24H27FN2O4",
+      "molecularWeight": "426.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_213046",
+      "cid": 213046,
+      "name": "lurasidone",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C28H36N4O2S",
+      "molecularWeight": "492.7",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_115237",
+      "cid": 115237,
+      "name": "paliperidone",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C23H27FN4O3",
+      "molecularWeight": "426.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_60149",
+      "cid": 60149,
+      "name": "sertindole",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C24H26ClFN4O",
+      "molecularWeight": "440.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5736",
+      "cid": 5736,
+      "name": "zotepine",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C18H18ClNOS",
+      "molecularWeight": "331.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_125564",
+      "cid": 125564,
+      "name": "blonanserin",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C23H30FN3",
+      "molecularWeight": "367.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_115368",
+      "cid": 115368,
+      "name": "perospirone",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C23H30N4O2S",
+      "molecularWeight": "426.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_208951",
+      "cid": 208951,
+      "name": "bifeprunox",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C24H23N3O2",
+      "molecularWeight": "385.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_46861612",
+      "cid": 46861612,
+      "name": "brilaroxazine",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C22H25Cl2N3O3",
+      "molecularWeight": "450.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9799284",
+      "cid": 9799284,
+      "name": "MIN-101",
+      "category": "Schizophrenia_NewGen",
+      "formula": "C22H23FN2O2",
+      "molecularWeight": "366.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_182137",
+      "cid": 182137,
+      "name": "esketamine",
+      "category": "TRD_Drug",
+      "formula": "C13H16ClNO",
+      "molecularWeight": "237.72",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3821",
+      "cid": 3821,
+      "name": "ketamine",
+      "category": "TRD_Drug",
+      "formula": "C13H16ClNO",
+      "molecularWeight": "237.72",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_644025",
+      "cid": 644025,
+      "name": "arketamine",
+      "category": "TRD_Drug",
+      "formula": "C13H16ClNO",
+      "molecularWeight": "237.72",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_133669",
+      "cid": 133669,
+      "name": "hydroxynorketamine",
+      "category": "TRD_Drug",
+      "formula": "C12H14ClNO2",
+      "molecularWeight": "239.70",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10624",
+      "cid": 10624,
+      "name": "psilocybin",
+      "category": "TRD_Drug",
+      "formula": "C12H17N2O4P",
+      "molecularWeight": "284.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3028194",
+      "cid": 3028194,
+      "name": "lithium",
+      "category": "TRD_Drug",
+      "formula": "Li",
+      "molecularWeight": "7.0",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5920",
+      "cid": 5920,
+      "name": "triiodothyronine",
+      "category": "TRD_Drug",
+      "formula": "C15H12I3NO4",
+      "molecularWeight": "650.97",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3878",
+      "cid": 3878,
+      "name": "lamotrigine",
+      "category": "TRD_Drug",
+      "formula": "C9H7Cl2N5",
+      "molecularWeight": "256.09",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_444",
+      "cid": 444,
+      "name": "bupropion",
+      "category": "TRD_Drug",
+      "formula": "C13H18ClNO",
+      "molecularWeight": "239.74",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_135398561",
+      "cid": 135398561,
+      "name": "L-methylfolate",
+      "category": "TRD_Drug",
+      "formula": "C20H25N7O6",
+      "molecularWeight": "459.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_86294073",
+      "cid": 86294073,
+      "name": "zuranolone",
+      "category": "TRD_Drug",
+      "formula": "C25H35N3O2",
+      "molecularWeight": "409.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_14539800",
+      "cid": 14539800,
+      "name": "rapastinel",
+      "category": "TRD_Drug",
+      "formula": "C18H31N5O6",
+      "molecularWeight": "413.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_86278359",
+      "cid": 86278359,
+      "name": "seltorexant",
+      "category": "TRD_Drug",
+      "formula": "C21H22FN7O",
+      "molecularWeight": "407.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_25061466",
+      "cid": 25061466,
+      "name": "MIN-117",
+      "category": "TRD_Drug",
+      "formula": "C25H26Cl3N3O4",
+      "molecularWeight": "538.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5881",
+      "cid": 5881,
+      "name": "prasterone",
+      "category": "TRD_Drug",
+      "formula": "C19H28O2",
+      "molecularWeight": "288.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11597698",
+      "cid": 11597698,
+      "name": "lisdexamfetamine",
+      "category": "ADHD_NewGen",
+      "formula": "C15H25N3O",
+      "molecularWeight": "263.38",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_154101",
+      "cid": 154101,
+      "name": "dexmethylphenidate",
+      "category": "ADHD_NewGen",
+      "formula": "C14H19NO2",
+      "molecularWeight": "233.31",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4158",
+      "cid": 4158,
+      "name": "methylphenidate",
+      "category": "ADHD_NewGen",
+      "formula": "C14H19NO2",
+      "molecularWeight": "233.31",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3007",
+      "cid": 3007,
+      "name": "amphetamine",
+      "category": "ADHD_NewGen",
+      "formula": "C9H13N",
+      "molecularWeight": "135.21",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_54841",
+      "cid": 54841,
+      "name": "atomoxetine",
+      "category": "ADHD_NewGen",
+      "formula": "C17H21NO",
+      "molecularWeight": "255.35",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5666",
+      "cid": 5666,
+      "name": "viloxazine",
+      "category": "ADHD_NewGen",
+      "formula": "C13H19NO3",
+      "molecularWeight": "237.29",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3519",
+      "cid": 3519,
+      "name": "guanfacine",
+      "category": "ADHD_NewGen",
+      "formula": "C9H9Cl2N3O",
+      "molecularWeight": "246.09",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2803",
+      "cid": 2803,
+      "name": "clonidine",
+      "category": "ADHD_NewGen",
+      "formula": "C9H9Cl2N3",
+      "molecularWeight": "230.09",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_134823895",
+      "cid": 134823895,
+      "name": "serdexmethylphenidate",
+      "category": "ADHD_NewGen",
+      "formula": "C25H29N3O8",
+      "molecularWeight": "499.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16095349",
+      "cid": 16095349,
+      "name": "centanafadine",
+      "category": "ADHD_NewGen",
+      "formula": "C15H15N",
+      "molecularWeight": "209.29",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9947999",
+      "cid": 9947999,
+      "name": "dasotraline",
+      "category": "ADHD_NewGen",
+      "formula": "C16H15Cl2N",
+      "molecularWeight": "292.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10130337",
+      "cid": 10130337,
+      "name": "solriamfetol",
+      "category": "ADHD_NewGen",
+      "formula": "C10H14N2O2",
+      "molecularWeight": "194.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9948102",
+      "cid": 9948102,
+      "name": "pitolisant",
+      "category": "ADHD_NewGen",
+      "formula": "C17H26ClNO",
+      "molecularWeight": "295.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4020",
+      "cid": 4020,
+      "name": "mazindol",
+      "category": "ADHD_NewGen",
+      "formula": "C16H13ClN2O",
+      "molecularWeight": "284.74",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5826",
+      "cid": 5826,
+      "name": "dextroamphetamine",
+      "category": "ADHD_NewGen",
+      "formula": "C9H13N",
+      "molecularWeight": "135.21",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10836",
+      "cid": 10836,
+      "name": "methamphetamine",
+      "category": "ADHD_NewGen",
+      "formula": "C10H15N",
+      "molecularWeight": "149.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_24965990",
+      "cid": 24965990,
+      "name": "suvorexant",
+      "category": "Sleep_Disorder",
+      "formula": "C23H23ClN6O2",
+      "molecularWeight": "450.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_56944144",
+      "cid": 56944144,
+      "name": "lemborexant",
+      "category": "Sleep_Disorder",
+      "formula": "C22H20F2N4O2",
+      "molecularWeight": "410.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_91801202",
+      "cid": 91801202,
+      "name": "daridorexant",
+      "category": "Sleep_Disorder",
+      "formula": "C23H23ClN6O2",
+      "molecularWeight": "450.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_23727689",
+      "cid": 23727689,
+      "name": "almorexant",
+      "category": "Sleep_Disorder",
+      "formula": "C29H31F3N2O3",
+      "molecularWeight": "512.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10220503",
+      "cid": 10220503,
+      "name": "tasimelteon",
+      "category": "Sleep_Disorder",
+      "formula": "C15H19NO2",
+      "molecularWeight": "245.32",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_208902",
+      "cid": 208902,
+      "name": "ramelteon",
+      "category": "Sleep_Disorder",
+      "formula": "C16H21NO2",
+      "molecularWeight": "259.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_82148",
+      "cid": 82148,
+      "name": "agomelatine",
+      "category": "Sleep_Disorder",
+      "formula": "C15H17NO2",
+      "molecularWeight": "243.30",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_896",
+      "cid": 896,
+      "name": "melatonin",
+      "category": "Sleep_Disorder",
+      "formula": "C13H16N2O2",
+      "molecularWeight": "232.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_24815904",
+      "cid": 24815904,
+      "name": "piromelatine",
+      "category": "Sleep_Disorder",
+      "formula": "C17H16N2O4",
+      "molecularWeight": "312.32",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2284",
+      "cid": 2284,
+      "name": "baclofen",
+      "category": "Sleep_Disorder",
+      "formula": "C10H12ClNO2",
+      "molecularWeight": "213.66",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_23663870",
+      "cid": 23663870,
+      "name": "xyrem",
+      "category": "Sleep_Disorder",
+      "formula": "C4H7NaO3",
+      "molecularWeight": "126.09",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4236",
+      "cid": 4236,
+      "name": "modafinil",
+      "category": "Sleep_Disorder",
+      "formula": "C15H15NO2S",
+      "molecularWeight": "273.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9690109",
+      "cid": 9690109,
+      "name": "armodafinil",
+      "category": "Sleep_Disorder",
+      "formula": "C15H15NO2S",
+      "molecularWeight": "273.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2118",
+      "cid": 2118,
+      "name": "alprazolam",
+      "category": "Anxiety_Drug",
+      "formula": "C17H13ClN4",
+      "molecularWeight": "308.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2802",
+      "cid": 2802,
+      "name": "clonazepam",
+      "category": "Anxiety_Drug",
+      "formula": "C15H10ClN3O3",
+      "molecularWeight": "315.71",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3958",
+      "cid": 3958,
+      "name": "lorazepam",
+      "category": "Anxiety_Drug",
+      "formula": "C15H10Cl2N2O2",
+      "molecularWeight": "321.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3016",
+      "cid": 3016,
+      "name": "diazepam",
+      "category": "Anxiety_Drug",
+      "formula": "C16H13ClN2O",
+      "molecularWeight": "284.74",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4616",
+      "cid": 4616,
+      "name": "oxazepam",
+      "category": "Anxiety_Drug",
+      "formula": "C15H11ClN2O2",
+      "molecularWeight": "286.71",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2441",
+      "cid": 2441,
+      "name": "bromazepam",
+      "category": "Anxiety_Drug",
+      "formula": "C14H10BrN3O",
+      "molecularWeight": "316.15",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2789",
+      "cid": 2789,
+      "name": "clobazam",
+      "category": "Anxiety_Drug",
+      "formula": "C16H13ClN2O2",
+      "molecularWeight": "300.74",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4890",
+      "cid": 4890,
+      "name": "prazepam",
+      "category": "Anxiety_Drug",
+      "formula": "C19H17ClN2O",
+      "molecularWeight": "324.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4041",
+      "cid": 4041,
+      "name": "medazepam",
+      "category": "Anxiety_Drug",
+      "formula": "C16H15ClN2",
+      "molecularWeight": "270.75",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2997",
+      "cid": 2997,
+      "name": "nordazepam",
+      "category": "Anxiety_Drug",
+      "formula": "C15H11ClN2O",
+      "molecularWeight": "270.71",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2477",
+      "cid": 2477,
+      "name": "buspirone",
+      "category": "Anxiety_Drug",
+      "formula": "C21H31N5O2",
+      "molecularWeight": "385.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_55191",
+      "cid": 55191,
+      "name": "gepirone",
+      "category": "Anxiety_Drug",
+      "formula": "C19H29N5O2",
+      "molecularWeight": "359.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_91273",
+      "cid": 91273,
+      "name": "tandospirone",
+      "category": "Anxiety_Drug",
+      "formula": "C21H29N5O2",
+      "molecularWeight": "383.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_56971",
+      "cid": 56971,
+      "name": "ipsapirone",
+      "category": "Anxiety_Drug",
+      "formula": "C19H23N5O3S",
+      "molecularWeight": "401.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_57347",
+      "cid": 57347,
+      "name": "flesinoxan",
+      "category": "Anxiety_Drug",
+      "formula": "C22H26FN3O4",
+      "molecularWeight": "415.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5486971",
+      "cid": 5486971,
+      "name": "pregabalin",
+      "category": "Anxiety_Drug",
+      "formula": "C8H17NO2",
+      "molecularWeight": "159.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3446",
+      "cid": 3446,
+      "name": "gabapentin",
+      "category": "Anxiety_Drug",
+      "formula": "C9H17NO2",
+      "molecularWeight": "171.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3658",
+      "cid": 3658,
+      "name": "hydroxyzine",
+      "category": "Anxiety_Drug",
+      "formula": "C21H27ClN2O2",
+      "molecularWeight": "374.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_135413553",
+      "cid": 135413553,
+      "name": "etifoxine",
+      "category": "Anxiety_Drug",
+      "formula": "C17H17ClN2O",
+      "molecularWeight": "300.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9417",
+      "cid": 9417,
+      "name": "opipramol",
+      "category": "Anxiety_Drug",
+      "formula": "C23H29N3O",
+      "molecularWeight": "363.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4893",
+      "cid": 4893,
+      "name": "prazosin",
+      "category": "PTSD_Drug",
+      "formula": "C19H21N5O4",
+      "molecularWeight": "383.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_68617",
+      "cid": 68617,
+      "name": "sertraline",
+      "category": "PTSD_Drug",
+      "formula": "C17H17Cl2N",
+      "molecularWeight": "306.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_43815",
+      "cid": 43815,
+      "name": "paroxetine",
+      "category": "PTSD_Drug",
+      "formula": "C19H20FNO3",
+      "molecularWeight": "329.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3386",
+      "cid": 3386,
+      "name": "fluoxetine",
+      "category": "PTSD_Drug",
+      "formula": "C17H18F3NO",
+      "molecularWeight": "309.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5656",
+      "cid": 5656,
+      "name": "venlafaxine",
+      "category": "PTSD_Drug",
+      "formula": "C17H27NO2",
+      "molecularWeight": "277.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_1615",
+      "cid": 1615,
+      "name": "MDMA",
+      "category": "PTSD_Drug",
+      "formula": "C11H15NO2",
+      "molecularWeight": "193.24",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4946",
+      "cid": 4946,
+      "name": "propranolol",
+      "category": "PTSD_Drug",
+      "formula": "C16H21NO2",
+      "molecularWeight": "259.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6234",
+      "cid": 6234,
+      "name": "D-cycloserine",
+      "category": "PTSD_Drug",
+      "formula": "C3H6N2O2",
+      "molecularWeight": "102.09",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_8969",
+      "cid": 8969,
+      "name": "yohimbine",
+      "category": "PTSD_Drug",
+      "formula": "C21H26N2O3",
+      "molecularWeight": "354.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284592",
+      "cid": 5284592,
+      "name": "nabilone",
+      "category": "PTSD_Drug",
+      "formula": "C24H36O3",
+      "molecularWeight": "372.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3157",
+      "cid": 3157,
+      "name": "doxazosin",
+      "category": "PTSD_Drug",
+      "formula": "C23H25N5O5",
+      "molecularWeight": "451.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5073",
+      "cid": 5073,
+      "name": "risperidone",
+      "category": "PTSD_Drug",
+      "formula": "C23H27FN4O2",
+      "molecularWeight": "410.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5002",
+      "cid": 5002,
+      "name": "quetiapine",
+      "category": "PTSD_Drug",
+      "formula": "C21H25N3O2S",
+      "molecularWeight": "383.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_60795",
+      "cid": 60795,
+      "name": "aripiprazole",
+      "category": "PTSD_Drug",
+      "formula": "C23H27Cl2N3O2",
+      "molecularWeight": "448.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_135398745",
+      "cid": 135398745,
+      "name": "olanzapine",
+      "category": "PTSD_Drug",
+      "formula": "C17H20N4S",
+      "molecularWeight": "312.4",
+      "smiles": "",
+      "source": "PubChem"
+    }
+  ],
+  "count": 97,
+  "source": "PubChem"
+}

@@ -1,0 +1,312 @@
+{
+  "symptoms": [
+    {
+      "name": "Gor\u0105czka",
+      "nameEN": "Fever",
+      "category": "general",
+      "associatedWith": [
+        "infection",
+        "inflammation"
+      ]
+    },
+    {
+      "name": "Zm\u0119czenie",
+      "nameEN": "Fatigue",
+      "category": "general",
+      "associatedWith": [
+        "anemia",
+        "infection",
+        "depression"
+      ]
+    },
+    {
+      "name": "Utrata wagi",
+      "nameEN": "Weight loss",
+      "category": "general",
+      "associatedWith": [
+        "cancer",
+        "diabetes",
+        "hyperthyroidism"
+      ]
+    },
+    {
+      "name": "Nocne poty",
+      "nameEN": "Night sweats",
+      "category": "general",
+      "associatedWith": [
+        "tuberculosis",
+        "lymphoma",
+        "menopause"
+      ]
+    },
+    {
+      "name": "B\u00f3l g\u0142owy",
+      "nameEN": "Headache",
+      "category": "pain",
+      "associatedWith": [
+        "migraine",
+        "tension",
+        "infection"
+      ]
+    },
+    {
+      "name": "B\u00f3l brzucha",
+      "nameEN": "Abdominal pain",
+      "category": "pain",
+      "associatedWith": [
+        "gastritis",
+        "appendicitis",
+        "IBS"
+      ]
+    },
+    {
+      "name": "B\u00f3l klatki piersiowej",
+      "nameEN": "Chest pain",
+      "category": "pain",
+      "associatedWith": [
+        "heart attack",
+        "GERD",
+        "anxiety"
+      ]
+    },
+    {
+      "name": "B\u00f3l plec\u00f3w",
+      "nameEN": "Back pain",
+      "category": "pain",
+      "associatedWith": [
+        "disc herniation",
+        "muscle strain"
+      ]
+    },
+    {
+      "name": "B\u00f3l staw\u00f3w",
+      "nameEN": "Joint pain",
+      "category": "pain",
+      "associatedWith": [
+        "arthritis",
+        "gout",
+        "lupus"
+      ]
+    },
+    {
+      "name": "Kaszel",
+      "nameEN": "Cough",
+      "category": "respiratory",
+      "associatedWith": [
+        "cold",
+        "bronchitis",
+        "asthma"
+      ]
+    },
+    {
+      "name": "Duszno\u015b\u0107",
+      "nameEN": "Dyspnea",
+      "category": "respiratory",
+      "associatedWith": [
+        "asthma",
+        "COPD",
+        "heart failure"
+      ]
+    },
+    {
+      "name": "B\u00f3l gard\u0142a",
+      "nameEN": "Sore throat",
+      "category": "respiratory",
+      "associatedWith": [
+        "pharyngitis",
+        "tonsillitis"
+      ]
+    },
+    {
+      "name": "Katar",
+      "nameEN": "Runny nose",
+      "category": "respiratory",
+      "associatedWith": [
+        "cold",
+        "allergy",
+        "sinusitis"
+      ]
+    },
+    {
+      "name": "Nudno\u015bci",
+      "nameEN": "Nausea",
+      "category": "digestive",
+      "associatedWith": [
+        "gastritis",
+        "pregnancy",
+        "migraine"
+      ]
+    },
+    {
+      "name": "Wymioty",
+      "nameEN": "Vomiting",
+      "category": "digestive",
+      "associatedWith": [
+        "gastroenteritis",
+        "food poisoning"
+      ]
+    },
+    {
+      "name": "Biegunka",
+      "nameEN": "Diarrhea",
+      "category": "digestive",
+      "associatedWith": [
+        "infection",
+        "IBS",
+        "food intolerance"
+      ]
+    },
+    {
+      "name": "Zaparcie",
+      "nameEN": "Constipation",
+      "category": "digestive",
+      "associatedWith": [
+        "IBS",
+        "hypothyroidism",
+        "dehydration"
+      ]
+    },
+    {
+      "name": "Zgaga",
+      "nameEN": "Heartburn",
+      "category": "digestive",
+      "associatedWith": [
+        "GERD",
+        "gastritis",
+        "hiatal hernia"
+      ]
+    },
+    {
+      "name": "Wysypka",
+      "nameEN": "Rash",
+      "category": "skin",
+      "associatedWith": [
+        "allergy",
+        "infection",
+        "autoimmune"
+      ]
+    },
+    {
+      "name": "\u015awi\u0105d",
+      "nameEN": "Itching",
+      "category": "skin",
+      "associatedWith": [
+        "allergy",
+        "eczema",
+        "liver disease"
+      ]
+    },
+    {
+      "name": "Za\u017c\u00f3\u0142cenie sk\u00f3ry",
+      "nameEN": "Jaundice",
+      "category": "skin",
+      "associatedWith": [
+        "hepatitis",
+        "gallstones",
+        "cirrhosis"
+      ]
+    },
+    {
+      "name": "Zawroty g\u0142owy",
+      "nameEN": "Dizziness",
+      "category": "neurological",
+      "associatedWith": [
+        "vertigo",
+        "hypotension",
+        "anemia"
+      ]
+    },
+    {
+      "name": "Dr\u0119twienie",
+      "nameEN": "Numbness",
+      "category": "neurological",
+      "associatedWith": [
+        "neuropathy",
+        "stroke",
+        "MS"
+      ]
+    },
+    {
+      "name": "Os\u0142abienie",
+      "nameEN": "Weakness",
+      "category": "neurological",
+      "associatedWith": [
+        "stroke",
+        "myasthenia",
+        "MS"
+      ]
+    },
+    {
+      "name": "Drgawki",
+      "nameEN": "Seizures",
+      "category": "neurological",
+      "associatedWith": [
+        "epilepsy",
+        "fever",
+        "brain tumor"
+      ]
+    },
+    {
+      "name": "L\u0119k",
+      "nameEN": "Anxiety",
+      "category": "psychiatric",
+      "associatedWith": [
+        "GAD",
+        "panic disorder",
+        "hyperthyroidism"
+      ]
+    },
+    {
+      "name": "Depresja",
+      "nameEN": "Depression",
+      "category": "psychiatric",
+      "associatedWith": [
+        "MDD",
+        "bipolar",
+        "hypothyroidism"
+      ]
+    },
+    {
+      "name": "Bezsenno\u015b\u0107",
+      "nameEN": "Insomnia",
+      "category": "psychiatric",
+      "associatedWith": [
+        "anxiety",
+        "depression",
+        "sleep apnea"
+      ]
+    },
+    {
+      "name": "Cz\u0119stomocz",
+      "nameEN": "Frequent urination",
+      "category": "urinary",
+      "associatedWith": [
+        "UTI",
+        "diabetes",
+        "prostate"
+      ]
+    },
+    {
+      "name": "B\u00f3l przy oddawaniu moczu",
+      "nameEN": "Dysuria",
+      "category": "urinary",
+      "associatedWith": [
+        "UTI",
+        "STI",
+        "kidney stones"
+      ]
+    },
+    {
+      "name": "Krew w moczu",
+      "nameEN": "Hematuria",
+      "category": "urinary",
+      "associatedWith": [
+        "UTI",
+        "kidney stones",
+        "cancer"
+      ]
+    }
+  ],
+  "count": 31,
+  "source": "Medical Knowledge Base"
+}

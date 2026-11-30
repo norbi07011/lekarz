@@ -1,0 +1,996 @@
+{
+  "compounds": [
+    {
+      "id": "pubchem_11174599",
+      "cid": 11174599,
+      "name": "tetrodotoxin",
+      "category": "Neurotoxin",
+      "formula": "C11H17N3O8",
+      "molecularWeight": "319.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_56947150",
+      "cid": 56947150,
+      "name": "saxitoxin",
+      "category": "Neurotoxin",
+      "formula": "C10H17N7O4",
+      "molecularWeight": "299.29",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6324647",
+      "cid": 6324647,
+      "name": "batrachotoxin",
+      "category": "Neurotoxin",
+      "formula": "C31H42N2O6",
+      "molecularWeight": "538.7",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_171397040",
+      "cid": 171397040,
+      "name": "conotoxin",
+      "category": "Neurotoxin",
+      "formula": "C92H138N34O28S6",
+      "molecularWeight": "2360.7",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_441071",
+      "cid": 441071,
+      "name": "strychnine",
+      "category": "Neurotoxin",
+      "formula": "C21H22N2O2",
+      "molecularWeight": "334.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_31304",
+      "cid": 31304,
+      "name": "picrotoxin",
+      "category": "Neurotoxin",
+      "formula": "C30H34O13",
+      "molecularWeight": "602.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10237",
+      "cid": 10237,
+      "name": "bicuculline",
+      "category": "Neurotoxin",
+      "formula": "C20H17NO6",
+      "molecularWeight": "367.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4266",
+      "cid": 4266,
+      "name": "muscimol",
+      "category": "Neurotoxin",
+      "formula": "C4H6N2O2",
+      "molecularWeight": "114.10",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_245005",
+      "cid": 245005,
+      "name": "aconitine",
+      "category": "Neurotoxin",
+      "formula": "C34H47NO11",
+      "molecularWeight": "645.7",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5311333",
+      "cid": 5311333,
+      "name": "ciguatoxin",
+      "category": "Neurotoxin",
+      "formula": "C60H86O19",
+      "molecularWeight": "1111.3",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_46881333",
+      "cid": 46881333,
+      "name": "brevetoxin",
+      "category": "Neurotoxin",
+      "formula": "C49H68O14",
+      "molecularWeight": "881.1",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11105289",
+      "cid": 11105289,
+      "name": "palytoxin",
+      "category": "Neurotoxin",
+      "formula": "C129H223N3O54",
+      "molecularWeight": "2680.1",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_56841897",
+      "cid": 56841897,
+      "name": "microcystin",
+      "category": "Neurotoxin",
+      "formula": "C49H74N10O12",
+      "molecularWeight": "995.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3034748",
+      "cid": 3034748,
+      "name": "anatoxin-a",
+      "category": "Neurotoxin",
+      "formula": "C10H15NO",
+      "molecularWeight": "165.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_105089",
+      "cid": 105089,
+      "name": "BMAA",
+      "category": "Neurotoxin",
+      "formula": "C4H10N2O2",
+      "molecularWeight": "118.13",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6468",
+      "cid": 6468,
+      "name": "phencyclidine",
+      "category": "Psychomimetic",
+      "formula": "C17H25N",
+      "molecularWeight": "243.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3821",
+      "cid": 3821,
+      "name": "ketamine",
+      "category": "Psychomimetic",
+      "formula": "C13H16ClNO",
+      "molecularWeight": "237.72",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_180081",
+      "cid": 180081,
+      "name": "dizocilpine",
+      "category": "Psychomimetic",
+      "formula": "C16H15N",
+      "molecularWeight": "221.30",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4054",
+      "cid": 4054,
+      "name": "memantine",
+      "category": "Psychomimetic",
+      "formula": "C12H21N",
+      "molecularWeight": "179.30",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5360696",
+      "cid": 5360696,
+      "name": "dextromethorphan",
+      "category": "Psychomimetic",
+      "formula": "C18H25NO",
+      "molecularWeight": "271.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6005",
+      "cid": 6005,
+      "name": "apomorphine",
+      "category": "Psychomimetic",
+      "formula": "C17H17NO2",
+      "molecularWeight": "267.32",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_31101",
+      "cid": 31101,
+      "name": "bromocriptine",
+      "category": "Psychomimetic",
+      "formula": "C32H40BrN5O5",
+      "molecularWeight": "654.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3007",
+      "cid": 3007,
+      "name": "amphetamine",
+      "category": "Psychomimetic",
+      "formula": "C9H13N",
+      "molecularWeight": "135.21",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10836",
+      "cid": 10836,
+      "name": "methamphetamine",
+      "category": "Psychomimetic",
+      "formula": "C10H15N",
+      "molecularWeight": "149.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5761",
+      "cid": 5761,
+      "name": "LSD",
+      "category": "Psychomimetic",
+      "formula": "C20H25N3O",
+      "molecularWeight": "323.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4076",
+      "cid": 4076,
+      "name": "mescaline",
+      "category": "Psychomimetic",
+      "formula": "C11H17NO3",
+      "molecularWeight": "211.26",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10624",
+      "cid": 10624,
+      "name": "psilocybin",
+      "category": "Psychomimetic",
+      "formula": "C12H17N2O4P",
+      "molecularWeight": "284.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16078",
+      "cid": 16078,
+      "name": "THC",
+      "category": "Psychomimetic",
+      "formula": "C21H30O2",
+      "molecularWeight": "314.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3000322",
+      "cid": 3000322,
+      "name": "scopolamine",
+      "category": "Psychomimetic",
+      "formula": "C17H21NO4",
+      "molecularWeight": "303.35",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_174174",
+      "cid": 174174,
+      "name": "atropine",
+      "category": "Psychomimetic",
+      "formula": "C17H23NO3",
+      "molecularWeight": "289.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_135390849",
+      "cid": 135390849,
+      "name": "ditran",
+      "category": "Psychomimetic",
+      "formula": "C40H60Cl2N2O6",
+      "molecularWeight": "735.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_23056",
+      "cid": 23056,
+      "name": "BZ",
+      "category": "Psychomimetic",
+      "formula": "C21H23NO3",
+      "molecularWeight": "337.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3152",
+      "cid": 3152,
+      "name": "donepezil",
+      "category": "Dementia_Drug",
+      "formula": "C24H29NO3",
+      "molecularWeight": "379.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_77991",
+      "cid": 77991,
+      "name": "rivastigmine",
+      "category": "Dementia_Drug",
+      "formula": "C14H22N2O2",
+      "molecularWeight": "250.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9651",
+      "cid": 9651,
+      "name": "galantamine",
+      "category": "Dementia_Drug",
+      "formula": "C17H21NO3",
+      "molecularWeight": "287.35",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_1935",
+      "cid": 1935,
+      "name": "tacrine",
+      "category": "Dementia_Drug",
+      "formula": "C13H14N2",
+      "molecularWeight": "198.26",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11978813",
+      "cid": 11978813,
+      "name": "brexpiprazole",
+      "category": "Dementia_Drug",
+      "formula": "C25H27N3O2S",
+      "molecularWeight": "433.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10071196",
+      "cid": 10071196,
+      "name": "pimavanserin",
+      "category": "Dementia_Drug",
+      "formula": "C25H34FN3O2",
+      "molecularWeight": "427.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_11672491",
+      "cid": 11672491,
+      "name": "nuplazid",
+      "category": "Dementia_Drug",
+      "formula": "C54H74F2N6O10",
+      "molecularWeight": "1005.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4843",
+      "cid": 4843,
+      "name": "piracetam",
+      "category": "Dementia_Drug",
+      "formula": "C6H10N2O2",
+      "molecularWeight": "142.16",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_13804",
+      "cid": 13804,
+      "name": "citicoline",
+      "category": "Dementia_Drug",
+      "formula": "C14H26N4O11P2",
+      "molecularWeight": "488.32",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5707",
+      "cid": 5707,
+      "name": "xylazine",
+      "category": "Veterinary_CNS",
+      "formula": "C12H16N2S",
+      "molecularWeight": "220.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_68602",
+      "cid": 68602,
+      "name": "medetomidine",
+      "category": "Veterinary_CNS",
+      "formula": "C13H16N2",
+      "molecularWeight": "200.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5311068",
+      "cid": 5311068,
+      "name": "dexmedetomidine",
+      "category": "Veterinary_CNS",
+      "formula": "C13H16N2",
+      "molecularWeight": "200.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_71969",
+      "cid": 71969,
+      "name": "romifidine",
+      "category": "Veterinary_CNS",
+      "formula": "C9H9BrFN3",
+      "molecularWeight": "258.09",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_56032",
+      "cid": 56032,
+      "name": "detomidine",
+      "category": "Veterinary_CNS",
+      "formula": "C12H14N2",
+      "molecularWeight": "186.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6077",
+      "cid": 6077,
+      "name": "acepromazine",
+      "category": "Veterinary_CNS",
+      "formula": "C19H22N2OS",
+      "molecularWeight": "326.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_15443",
+      "cid": 15443,
+      "name": "azaperone",
+      "category": "Veterinary_CNS",
+      "formula": "C19H22FN3O",
+      "molecularWeight": "327.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3168",
+      "cid": 3168,
+      "name": "droperidol",
+      "category": "Veterinary_CNS",
+      "formula": "C22H22FN3O2",
+      "molecularWeight": "379.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3151",
+      "cid": 3151,
+      "name": "domperidone",
+      "category": "Veterinary_CNS",
+      "formula": "C22H24ClN5O2",
+      "molecularWeight": "425.9",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4168",
+      "cid": 4168,
+      "name": "metoclopramide",
+      "category": "Veterinary_CNS",
+      "formula": "C14H22ClN3O2",
+      "molecularWeight": "299.79",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_26533",
+      "cid": 26533,
+      "name": "tiletamine",
+      "category": "Veterinary_CNS",
+      "formula": "C12H17NOS",
+      "molecularWeight": "223.34",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_35775",
+      "cid": 35775,
+      "name": "zolazepam",
+      "category": "Veterinary_CNS",
+      "formula": "C15H15FN4O",
+      "molecularWeight": "286.30",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_104845",
+      "cid": 104845,
+      "name": "alfaxalone",
+      "category": "Veterinary_CNS",
+      "formula": "C21H32O3",
+      "molecularWeight": "332.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4943",
+      "cid": 4943,
+      "name": "propofol",
+      "category": "Veterinary_CNS",
+      "formula": "C12H18O",
+      "molecularWeight": "178.27",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_644209",
+      "cid": 644209,
+      "name": "etorphine",
+      "category": "Veterinary_CNS",
+      "formula": "C25H33NO4",
+      "molecularWeight": "411.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_62156",
+      "cid": 62156,
+      "name": "carfentanil",
+      "category": "Veterinary_CNS",
+      "formula": "C24H30N2O3",
+      "molecularWeight": "394.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_13653617",
+      "cid": 13653617,
+      "name": "thiafentanil",
+      "category": "Veterinary_CNS",
+      "formula": "C22H28N2O4S",
+      "molecularWeight": "416.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284596",
+      "cid": 5284596,
+      "name": "naloxone",
+      "category": "Veterinary_CNS",
+      "formula": "C19H21NO4",
+      "molecularWeight": "327.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5360515",
+      "cid": 5360515,
+      "name": "naltrexone",
+      "category": "Veterinary_CNS",
+      "formula": "C20H23NO4",
+      "molecularWeight": "341.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_1229",
+      "cid": 1229,
+      "name": "DOI",
+      "category": "Serotonin_RC",
+      "formula": "C11H16INO2",
+      "molecularWeight": "321.15",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_62065",
+      "cid": 62065,
+      "name": "DOB",
+      "category": "Serotonin_RC",
+      "formula": "C11H16BrNO2",
+      "molecularWeight": "274.15",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_85875",
+      "cid": 85875,
+      "name": "DOM",
+      "category": "Serotonin_RC",
+      "formula": "C12H19NO2",
+      "molecularWeight": "209.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_6166",
+      "cid": 6166,
+      "name": "DOC",
+      "category": "Serotonin_RC",
+      "formula": "C21H30O3",
+      "molecularWeight": "330.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_27402",
+      "cid": 27402,
+      "name": "DOET",
+      "category": "Serotonin_RC",
+      "formula": "C13H21NO2",
+      "molecularWeight": "223.31",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_1355",
+      "cid": 1355,
+      "name": "m-CPP",
+      "category": "Serotonin_RC",
+      "formula": "C10H13ClN2",
+      "molecularWeight": "196.67",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4296",
+      "cid": 4296,
+      "name": "TFMPP",
+      "category": "Serotonin_RC",
+      "formula": "C11H13F3N2",
+      "molecularWeight": "230.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_75260",
+      "cid": 75260,
+      "name": "pFPP",
+      "category": "Serotonin_RC",
+      "formula": "C10H13FN2",
+      "molecularWeight": "180.22",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_269722",
+      "cid": 269722,
+      "name": "MeOPP",
+      "category": "Serotonin_RC",
+      "formula": "C11H16N2O",
+      "molecularWeight": "192.26",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10251906",
+      "cid": 10251906,
+      "name": "25I-NBOMe",
+      "category": "Serotonin_RC",
+      "formula": "C18H22INO3",
+      "molecularWeight": "427.3",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_46856354",
+      "cid": 46856354,
+      "name": "25C-NBOMe",
+      "category": "Serotonin_RC",
+      "formula": "C18H22ClNO3",
+      "molecularWeight": "335.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9977044",
+      "cid": 9977044,
+      "name": "25B-NBOMe",
+      "category": "Serotonin_RC",
+      "formula": "C18H22BrNO3",
+      "molecularWeight": "380.3",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_118536028",
+      "cid": 118536028,
+      "name": "25N-NBOMe",
+      "category": "Serotonin_RC",
+      "formula": "C18H22N2O5",
+      "molecularWeight": "346.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_118536027",
+      "cid": 118536027,
+      "name": "25D-NBOMe",
+      "category": "Serotonin_RC",
+      "formula": "C19H25NO3",
+      "molecularWeight": "315.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10001761",
+      "cid": 10001761,
+      "name": "25I-NBOH",
+      "category": "Serotonin_RC",
+      "formula": "C17H20INO3",
+      "molecularWeight": "413.25",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_125181419",
+      "cid": 125181419,
+      "name": "25C-NBOH",
+      "category": "Serotonin_RC",
+      "formula": "C17H20ClNO3",
+      "molecularWeight": "321.8",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_125181394",
+      "cid": 125181394,
+      "name": "25B-NBOH",
+      "category": "Serotonin_RC",
+      "formula": "C17H20BrNO3",
+      "molecularWeight": "366.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_194528",
+      "cid": 194528,
+      "name": "RU-28306",
+      "category": "Serotonin_RC",
+      "formula": "C13H16N2",
+      "molecularWeight": "200.28",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16086382",
+      "cid": 16086382,
+      "name": "TCB-2",
+      "category": "Serotonin_RC",
+      "formula": "C11H14BrNO2",
+      "molecularWeight": "272.14",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10544447",
+      "cid": 10544447,
+      "name": "Bromo-DragonFLY",
+      "category": "Serotonin_RC",
+      "formula": "C13H12BrNO2",
+      "molecularWeight": "294.14",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_135453290",
+      "cid": 135453290,
+      "name": "AL-34662",
+      "category": "Serotonin_RC",
+      "formula": "C10H13N3O",
+      "molecularWeight": "191.23",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_44350070",
+      "cid": 44350070,
+      "name": "2C-T-4",
+      "category": "Serotonin_RC",
+      "formula": "C13H21NO2S",
+      "molecularWeight": "255.38",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3455",
+      "cid": 3455,
+      "name": "GBR-12909",
+      "category": "Dopamine_RC",
+      "formula": "C28H32F2N2O",
+      "molecularWeight": "450.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3456",
+      "cid": 3456,
+      "name": "GBR-12935",
+      "category": "Dopamine_RC",
+      "formula": "C28H34N2O",
+      "molecularWeight": "414.6",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_105056",
+      "cid": 105056,
+      "name": "WIN-35428",
+      "category": "Dopamine_RC",
+      "formula": "C16H20FNO2",
+      "molecularWeight": "277.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9936975",
+      "cid": 9936975,
+      "name": "RTI-55",
+      "category": "Dopamine_RC",
+      "formula": "C20H26INO8",
+      "molecularWeight": "535.3",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9820470",
+      "cid": 9820470,
+      "name": "RTI-111",
+      "category": "Dopamine_RC",
+      "formula": "C16H20Cl3NO2",
+      "molecularWeight": "364.7",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_122190",
+      "cid": 122190,
+      "name": "RTI-121",
+      "category": "Dopamine_RC",
+      "formula": "C18H24INO2",
+      "molecularWeight": "413.3",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10085245",
+      "cid": 10085245,
+      "name": "RTI-126",
+      "category": "Dopamine_RC",
+      "formula": "C17H21N3O",
+      "molecularWeight": "283.37",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_637986",
+      "cid": 637986,
+      "name": "tropane",
+      "category": "Dopamine_RC",
+      "formula": "C8H15N",
+      "molecularWeight": "125.21",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_446220",
+      "cid": 446220,
+      "name": "cocaine",
+      "category": "Dopamine_RC",
+      "formula": "C17H21NO4",
+      "molecularWeight": "303.35",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_1201549",
+      "cid": 1201549,
+      "name": "benztropine",
+      "category": "Dopamine_RC",
+      "formula": "C21H25NO",
+      "molecularWeight": "307.4",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4020",
+      "cid": 4020,
+      "name": "mazindol",
+      "category": "Dopamine_RC",
+      "formula": "C16H13ClN2O",
+      "molecularWeight": "284.74",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4528",
+      "cid": 4528,
+      "name": "nomifensine",
+      "category": "Dopamine_RC",
+      "formula": "C16H18N2",
+      "molecularWeight": "238.33",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_34870",
+      "cid": 34870,
+      "name": "amineptine",
+      "category": "Dopamine_RC",
+      "formula": "C22H27NO2",
+      "molecularWeight": "337.5",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_444",
+      "cid": 444,
+      "name": "bupropion",
+      "category": "Dopamine_RC",
+      "formula": "C13H18ClNO",
+      "molecularWeight": "239.74",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_9614919",
+      "cid": 9614919,
+      "name": "brasofensine",
+      "category": "Dopamine_RC",
+      "formula": "C16H20Cl2N2O",
+      "molecularWeight": "327.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_127024",
+      "cid": 127024,
+      "name": "dichloropane",
+      "category": "Dopamine_RC",
+      "formula": "C15H17Cl2NO2",
+      "molecularWeight": "314.2",
+      "smiles": "",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_12066383",
+      "cid": 12066383,
+      "name": "RTI-31",
+      "category": "Dopamine_RC",
+      "formula": "C16H20ClNO2",
+      "molecularWeight": "293.79",
+      "smiles": "",
+      "source": "PubChem"
+    }
+  ],
+  "count": 99,
+  "source": "PubChem"
+}

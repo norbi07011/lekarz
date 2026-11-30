@@ -1,0 +1,186 @@
+{
+  "bindings": [
+    {
+      "id": "pubchem_5288826",
+      "cid": 5288826,
+      "name": "Morphine",
+      "formula": "C17H19NO3",
+      "molecularWeight": "285.34",
+      "smiles": "",
+      "category": "morphine",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3345",
+      "cid": 3345,
+      "name": "Fentanyl",
+      "formula": "C22H28N2O",
+      "molecularWeight": "336.5",
+      "smiles": "",
+      "category": "fentanyl",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5462328",
+      "cid": 5462328,
+      "name": "Heroin",
+      "formula": "C21H23NO5",
+      "molecularWeight": "369.4",
+      "smiles": "",
+      "category": "heroin",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3016",
+      "cid": 3016,
+      "name": "Diazepam",
+      "formula": "C16H13ClN2O",
+      "molecularWeight": "284.74",
+      "smiles": "",
+      "category": "diazepam",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_2118",
+      "cid": 2118,
+      "name": "Alprazolam",
+      "formula": "C17H13ClN4",
+      "molecularWeight": "308.8",
+      "smiles": "",
+      "category": "alprazolam",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3007",
+      "cid": 3007,
+      "name": "Amphetamine",
+      "formula": "C9H13N",
+      "molecularWeight": "135.21",
+      "smiles": "",
+      "category": "amphetamine",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_446220",
+      "cid": 446220,
+      "name": "Cocaine",
+      "formula": "C17H21NO4",
+      "molecularWeight": "303.35",
+      "smiles": "",
+      "category": "cocaine",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_3821",
+      "cid": 3821,
+      "name": "Ketamine",
+      "formula": "C13H16ClNO",
+      "molecularWeight": "237.72",
+      "smiles": "",
+      "category": "ketamine",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_16078",
+      "cid": 16078,
+      "name": "Tetrahydrocannabinol",
+      "formula": "C21H30O2",
+      "molecularWeight": "314.5",
+      "smiles": "",
+      "category": "THC",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_644019",
+      "cid": 644019,
+      "name": "Cannabidiol",
+      "formula": "C21H30O2",
+      "molecularWeight": "314.5",
+      "smiles": "",
+      "category": "CBD",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5761",
+      "cid": 5761,
+      "name": "(+)-Lysergic acid diethylamide",
+      "formula": "C20H25N3O",
+      "molecularWeight": "323.4",
+      "smiles": "",
+      "category": "LSD",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10624",
+      "cid": 10624,
+      "name": "Psilocybin",
+      "formula": "C12H17N2O4P",
+      "molecularWeight": "284.25",
+      "smiles": "",
+      "category": "psilocybin",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_1615",
+      "cid": 1615,
+      "name": "3,4-Methylenedioxymethamphetamine",
+      "formula": "C11H15NO2",
+      "molecularWeight": "193.24",
+      "smiles": "",
+      "category": "MDMA",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_4076",
+      "cid": 4076,
+      "name": "Mescaline",
+      "formula": "C11H17NO3",
+      "molecularWeight": "211.26",
+      "smiles": "",
+      "category": "mescaline",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_10836",
+      "cid": 10836,
+      "name": "Methamphetamine",
+      "formula": "C10H15N",
+      "molecularWeight": "149.23",
+      "smiles": "",
+      "category": "methamphetamine",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284603",
+      "cid": 5284603,
+      "name": "Oxycodone",
+      "formula": "C18H21NO4",
+      "molecularWeight": "315.4",
+      "smiles": "",
+      "category": "oxycodone",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_5284569",
+      "cid": 5284569,
+      "name": "Hydrocodone",
+      "formula": "C18H21NO3",
+      "molecularWeight": "299.4",
+      "smiles": "",
+      "category": "hydrocodone",
+      "source": "PubChem"
+    },
+    {
+      "id": "pubchem_33741",
+      "cid": 33741,
+      "name": "Tramadol",
+      "formula": "C16H25NO2",
+      "molecularWeight": "263.37",
+      "smiles": "",
+      "category": "tramadol",
+      "source": "PubChem"
+    }
+  ],
+  "count": 18,
+  "source": "PubChem"
+}

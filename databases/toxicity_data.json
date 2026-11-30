@@ -1,0 +1,156 @@
+{
+  "toxicity_data": [
+    {
+      "id": "tox_1",
+      "compound": "Aspirin",
+      "ld50_oral_rat": "200 mg/kg",
+      "ld50_oral_mouse": "250 mg/kg",
+      "toxic_dose_human": ">150 mg/kg",
+      "effects": "GI bleeding, Reye syndrome (children)",
+      "antidote": "Activated charcoal, supportive care",
+      "source": "toxicity_database"
+    },
+    {
+      "id": "tox_2",
+      "compound": "Paracetamol",
+      "ld50_oral_rat": "1944 mg/kg",
+      "ld50_oral_mouse": "338 mg/kg",
+      "toxic_dose_human": ">150 mg/kg",
+      "effects": "Hepatotoxicity",
+      "antidote": "N-acetylcysteine",
+      "source": "toxicity_database"
+    },
+    {
+      "id": "tox_3",
+      "compound": "Ethanol",
+      "ld50_oral_rat": "7060 mg/kg",
+      "ld50_oral_mouse": "3450 mg/kg",
+      "toxic_dose_human": ">300 mg/dL blood",
+      "effects": "CNS depression, respiratory failure",
+      "antidote": "Supportive care, fomepizole",
+      "source": "toxicity_database"
+    },
+    {
+      "id": "tox_4",
+      "compound": "Methanol",
+      "ld50_oral_rat": "5628 mg/kg",
+      "ld50_oral_mouse": "7300 mg/kg",
+      "toxic_dose_human": ">20 mL",
+      "effects": "Blindness, metabolic acidosis",
+      "antidote": "Fomepizole, ethanol",
+      "source": "toxicity_database"
+    },
+    {
+      "id": "tox_5",
+      "compound": "Cyanide",
+      "ld50_oral_rat": "10 mg/kg",
+      "ld50_oral_mouse": "8.5 mg/kg",
+      "toxic_dose_human": "1-3 mg/kg",
+      "effects": "Cellular hypoxia",
+      "antidote": "Hydroxocobalamin, sodium thiosulfate",
+      "source": "toxicity_database"
+    },
+    {
+      "id": "tox_6",
+      "compound": "Lead",
+      "ld50_oral_rat": ">2000 mg/kg",
+      "ld50_oral_mouse": "N/A",
+      "toxic_dose_human": "Chronic >10 \u00b5g/dL blood",
+      "effects": "Neurotoxicity, nephrotoxicity",
+      "antidote": "Chelation (EDTA, DMSA)",
+      "source": "toxicity_database"
+    },
+    {
+      "id": "tox_7",
+      "compound": "Mercury (Hg2+)",
+      "ld50_oral_rat": "37 mg/kg",
+      "ld50_oral_mouse": "25 mg/kg",
+      "toxic_dose_human": "Variable",
+      "effects": "Neurotoxicity, nephrotoxicity",
+      "antidote": "Chelation (BAL, DMPS)",
+      "source": "toxicity_database"
+    },
+    {
+      "id": "tox_8",
+      "compound": "Arsenic",
+      "ld50_oral_rat": "15 mg/kg",
+      "ld50_oral_mouse": "22 mg/kg",
+      "toxic_dose_human": "1-3 mg/kg",
+      "effects": "Multi-organ failure",
+      "antidote": "BAL, DMSA",
+      "source": "toxicity_database"
+    },
+    {
+      "id": "tox_9",
+      "compound": "Digoxin",
+      "ld50_oral_rat": "28 mg/kg",
+      "ld50_oral_mouse": "22 mg/kg",
+      "toxic_dose_human": ">2 ng/mL serum",
+      "effects": "Cardiac arrhythmias",
+      "antidote": "Digoxin-specific Fab",
+      "source": "toxicity_database"
+    },
+    {
+      "id": "tox_10",
+      "compound": "Warfarin",
+      "ld50_oral_rat": "323 mg/kg",
+      "ld50_oral_mouse": "374 mg/kg",
+      "toxic_dose_human": ">INR 4.0",
+      "effects": "Hemorrhage",
+      "antidote": "Vitamin K, FFP, PCC",
+      "source": "toxicity_database"
+    },
+    {
+      "id": "tox_11",
+      "compound": "Opioids (general)",
+      "ld50_oral_rat": "Variable",
+      "ld50_oral_mouse": "Variable",
+      "toxic_dose_human": "Variable",
+      "effects": "Respiratory depression",
+      "antidote": "Naloxone",
+      "source": "toxicity_database"
+    },
+    {
+      "id": "tox_12",
+      "compound": "Benzodiazepines",
+      "ld50_oral_rat": ">1000 mg/kg",
+      "ld50_oral_mouse": ">1000 mg/kg",
+      "toxic_dose_human": "Rarely lethal alone",
+      "effects": "CNS depression",
+      "antidote": "Flumazenil",
+      "source": "toxicity_database"
+    },
+    {
+      "id": "tox_13",
+      "compound": "Organophosphates",
+      "ld50_oral_rat": "1-50 mg/kg",
+      "ld50_oral_mouse": "1-50 mg/kg",
+      "toxic_dose_human": "Variable",
+      "effects": "Cholinergic crisis",
+      "antidote": "Atropine, pralidoxime",
+      "source": "toxicity_database"
+    },
+    {
+      "id": "tox_14",
+      "compound": "Carbon monoxide",
+      "ld50_inhalation": "N/A",
+      "ld50_oral_mouse": "N/A",
+      "toxic_dose_human": ">25% COHb",
+      "effects": "Hypoxia",
+      "antidote": "100% O2, hyperbaric O2",
+      "source": "toxicity_database"
+    },
+    {
+      "id": "tox_15",
+      "compound": "Acetylcholinesterase inhibitors",
+      "ld50_oral_rat": "Variable",
+      "ld50_oral_mouse": "Variable",
+      "toxic_dose_human": "Variable",
+      "effects": "Cholinergic toxicity",
+      "antidote": "Atropine",
+      "source": "toxicity_database"
+    }
+  ],
+  "count": 15,
+  "source": "Toxicity Database"
+}

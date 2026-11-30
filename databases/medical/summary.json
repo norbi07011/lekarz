@@ -1,0 +1,21 @@
+{
+  "databases": {
+    "fda_drugs": 17518,
+    "rxnorm": 19766,
+    "icd10": 13000,
+    "bioactive": 2,
+    "pathogens": 80,
+    "trials": 1000,
+    "antibiotics": 79
+  },
+  "total": 51445,
+  "downloaded": "2026-01-20 06:11:27",
+  "sources": [
+    "FDA",
+    "RxNorm",
+    "ICD-10-CM",
+    "PubChem",
+    "NCBI",
+    "ClinicalTrials.gov"
+  ]
+}
