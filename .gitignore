@@ -33,5 +33,3 @@ venv/
 server_log.txt
 .env
 
-# Third-party PDFs (local only)
-public/databases/pdf/
